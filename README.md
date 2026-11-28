@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>396 tools</code> <code>308 reviewed</code> <code>88 draft</code> <code>18 active reviewed shelves</code></p>
+<p align="center"><code>397 tools</code> <code>308 reviewed</code> <code>89 draft</code> <code>18 active reviewed shelves</code></p>
 
 ## Why this exists
 
