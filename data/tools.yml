@@ -730,6 +730,28 @@
     - https://github.com/AIGNE-io/aigne-doc-smith
     - https://shyft.ai/skills/aigne-doc-smith
     - https://www.aigne.io
+- slug: alter-ego
+  name: Alter Ego
+  description: Hosted remote MCP server that keeps rules, profile and work history for AI chats as plain files in the user's own cloud storage.
+  website_url: https://cloudalterego.cafeboon.com
+  docs_url: https://cloudalterego.cafeboon.com/docs.html
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-11-29
+  last_checked: 2026-11-29
+  sources:
+    - https://cloudalterego.cafeboon.com
+    - https://cloudalterego.cafeboon.com/docs.html
 - slug: althar
   name: Althar
   description: Desktop ADE that turns requests into tasks, assigns coding agents, and sends their changes to another model for review.
