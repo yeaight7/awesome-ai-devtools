@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 309 reviewed tools.
+This is the complete comparison matrix for all 310 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -230,6 +230,7 @@ This is the complete comparison matrix for all 309 reviewed tools.
 | [OpenSearch GenAI Observability SDK](https://opensearch.org) | Agent observability | Yes | Yes | Yes | No | No | No | [Website](https://opensearch.org) / [Docs](https://github.com/opensearch-project/genai-observability-sdk-py#readme) / [Repo](https://github.com/opensearch-project/genai-observability-sdk-py) |
 | [Orbi](https://orbi.build/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://orbi.build/) / [Docs](https://docs.orbi.build/) / [Repo](https://github.com/orbi-build/orbi) |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
+| [Orkas](https://orkas.ai/?source=gh_yeaightdevtools) | Coding agents | Yes | Yes | No | No | No | Yes | [Website](https://orkas.ai/?source=gh_yeaightdevtools) / [Docs](https://orkas.ai/docs/) / [Repo](https://github.com/Orkas-AI/Orkas) |
 | [Paddler](https://github.com/intentee/paddler#readme) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/intentee/paddler#readme) / [Repo](https://github.com/intentee/paddler) |
 | [PlaceCall](https://voygr.tech/placecall/) | MCP servers | No | No | No | No | No | Yes | [Website](https://voygr.tech/placecall/) / [Docs](https://api.voygr.tech/docs) / [Repo](https://github.com/voygr-tech/placecall) |
 | [Plandex](https://plandex.ai/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://plandex.ai/) / [Docs](https://docs.plandex.ai/quick-start) / [Repo](https://github.com/plandex-ai/plandex) |
