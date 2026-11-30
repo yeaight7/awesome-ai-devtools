@@ -9356,6 +9356,35 @@
   sources:
     - https://github.com/FareedKhan-dev/scalable-rag-pipeline
     - https://github.com/FareedKhan-dev/scalable-rag-pipeline#readme
+- slug: scalekit
+  name: Scalekit
+  description: Hosted MCP gateway that serves agents tools from 1,100+ apps, runs each call with the end user's connected account, and limits each agent to the tools it is given.
+  website_url: https://www.scalekit.com
+  docs_url: https://docs.scalekit.com/agentkit/
+  categories:
+    - mcp-servers
+  tags:
+    - agents
+    - api
+    - gateway
+    - mcp
+    - model-context-protocol
+    - sdk
+    - tool-calling
+  interfaces:
+    - api
+    - library
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-01
+  last_checked: 2026-12-01
+  sources:
+    - https://docs.scalekit.com/agentkit/mcp/overview/
+    - https://pypi.org/project/scalekit-sdk-python/
+    - https://www.scalekit.com/agentkit
 - slug: self-hosted-ai-package
   name: Self-hosted AI Package
   description: Open-source Docker Compose starter kit bundling Ollama, n8n, Supabase, Open WebUI, Flowise, Neo4j, Langfuse, and related tools.
