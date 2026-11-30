@@ -11114,7 +11114,7 @@
     - testing
   interfaces:
     - cli
-    - mcp-server
+    - mcp
   deployment: local
   source_model: open-source
   license: ISC
