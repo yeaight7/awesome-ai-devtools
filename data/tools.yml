@@ -11097,3 +11097,30 @@
   sources:
     - https://zenity.io
     - https://zenity.io/platform/ai-observability
+- slug: soloknuckle
+  name: Soloknuckle
+  description: Local CLI and MCP server that scans staged diffs for secrets, gates destructive commands, and runs mutation and flaky-test checks.
+  website_url: https://github.com/z99wE/soloknuckle
+  repo_url: https://github.com/z99wE/soloknuckle
+  docs_url: https://github.com/z99wE/soloknuckle#readme
+  categories:
+    - ai-devtools-security
+  primary_category: ai-devtools-security
+  tags:
+    - cli
+    - mcp
+    - open-source
+    - security
+    - testing
+  interfaces:
+    - cli
+    - mcp-server
+  deployment: local
+  source_model: open-source
+  license: ISC
+  curation_status: reviewed
+  added: 2026-11-30
+  last_checked: 2026-11-30
+  sources:
+    - https://github.com/z99wE/soloknuckle
+    - https://www.npmjs.com/package/soloknuckle
