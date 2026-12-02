@@ -730,6 +730,28 @@
     - https://github.com/AIGNE-io/aigne-doc-smith
     - https://shyft.ai/skills/aigne-doc-smith
     - https://www.aigne.io
+- slug: alter-ego
+  name: Alter Ego
+  description: Hosted remote MCP server that keeps rules, profile and work history for AI chats as plain files in the user's own cloud storage.
+  website_url: https://cloudalterego.cafeboon.com
+  docs_url: https://cloudalterego.cafeboon.com/docs.html
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-11-29
+  last_checked: 2026-11-29
+  sources:
+    - https://cloudalterego.cafeboon.com
+    - https://cloudalterego.cafeboon.com/docs.html
 - slug: althar
   name: Althar
   description: Desktop ADE that turns requests into tasks, assigns coding agents, and sends their changes to another model for review.
@@ -7681,6 +7703,39 @@
     - https://developers.openai.com/api/docs/guides/agent-evals
     - https://platform.openai.com
     - https://www.youtube.com/watch?v=T2ytN20H-BQ
+- slug: openaidr
+  name: OpenAIDR
+  description: Inventories AI coding agents and MCP servers, enforces policies at supported hooks, and tracks usage and estimated cost; model-backed checks use a hosted service.
+  website_url: https://github.com/opensecurainc/openaidr
+  repo_url: https://github.com/opensecurainc/openaidr
+  docs_url: https://github.com/opensecurainc/openaidr/blob/main/docs/guide.md
+  categories:
+    - agent-observability
+    - ai-devtools-security
+  primary_category: ai-devtools-security
+  tags:
+    - cost-tracking
+    - desktop-app
+    - local-first
+    - monitoring
+    - observability
+    - security
+    - self-hosted
+  interfaces:
+    - desktop
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  review_notes: Apache-2.0 covers the client components; model-backed guardrail checks use OpenSecura's hosted Intelligence service.
+  added: 2026-11-10
+  last_checked: 2026-11-10
+  sources:
+    - https://github.com/opensecurainc/openaidr
+    - https://github.com/opensecurainc/openaidr/blob/main/docs/guide.md
+    - https://github.com/opensecurainc/openaidr/blob/main/docs/open-source-plan.md
+    - https://github.com/opensecurainc/openaidr/blob/main/LICENSE
 - slug: openclaw-monitor
   name: OpenClaw Monitor
   description: Real-time monitoring dashboard for OpenClaw agents — track task execution, token usage, and agent activity with an intuitive UI.
@@ -8086,6 +8141,34 @@
   sources:
     - https://github.com/Continuum-AI-Corp/OrcaReplay
     - https://www.npmjs.com/package/orcareplay
+- slug: orkas
+  name: Orkas
+  description: Open-source desktop AI workspace that coordinates coding and other project work and can run supported local agents such as Codex and Claude Code.
+  website_url: https://orkas.ai/?source=gh_yeaightdevtools
+  repo_url: https://github.com/Orkas-AI/Orkas
+  docs_url: https://orkas.ai/docs/
+  categories:
+    - coding-agents
+    - mcp-clients
+  primary_category: coding-agents
+  tags:
+    - agentic-coding
+    - desktop-app
+    - local-first
+    - mcp
+    - multi-agent
+    - open-source
+  interfaces:
+    - desktop
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-11-29
+  last_checked: 2026-11-29
+  sources:
+    - https://github.com/Orkas-AI/Orkas
+    - https://orkas.ai/docs/
 - slug: paddler
   name: Paddler
   description: Open-source LLMOps platform for hosting and scaling AI models in your own infrastructure.

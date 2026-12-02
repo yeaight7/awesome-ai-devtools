@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 309 reviewed tools.
+This is the complete comparison matrix for all 312 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ This is the complete comparison matrix for all 309 reviewed tools.
 | [ai-doc-gen](https://github.com/divar-ir/ai-doc-gen) | Documentation agents | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/divar-ir/ai-doc-gen) |
 | [Aider](https://aider.chat/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://aider.chat/) / [Docs](https://aider.chat/docs/) / [Repo](https://github.com/Aider-AI/aider) |
 | [AIGNE DocSmith](https://www.aigne.io) | Documentation agents | Yes | No | No | Yes | No | No | [Website](https://www.aigne.io) / [Repo](https://github.com/AIGNE-io/aigne-doc-smith) |
+| [Alter Ego](https://cloudalterego.cafeboon.com) | MCP servers | No | No | No | No | No | Yes | [Website](https://cloudalterego.cafeboon.com) / [Docs](https://cloudalterego.cafeboon.com/docs.html) |
 | [Althar](https://althar.ai/) | Coding agents | Yes | Yes | No | No | No | No | [Website](https://althar.ai/) / [Repo](https://github.com/AltharIDE/althar) |
 | [Amazon CloudWatch GenAI Observability](https://aws.amazon.com/cloudwatch/) | Agent observability | Yes | No | No | No | No | No | [Website](https://aws.amazon.com/cloudwatch/) / [Docs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html) / [Repo](https://github.com/aws-samples/sample-amazon-cloudwatch-generative-ai-observability) |
 | [Amazon Q Developer](https://aws.amazon.com/q/developer/) | Coding agents | No | No | No | Yes | Yes | No | [Website](https://aws.amazon.com/q/developer/) / [Docs](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html) |
@@ -218,6 +219,7 @@ This is the complete comparison matrix for all 309 reviewed tools.
 | [OpenAI Computer Use](https://developers.openai.com) | Browser agents | No | No | No | No | No | No | [Website](https://developers.openai.com) / [Docs](https://developers.openai.com/api/docs/guides/tools-computer-use) |
 | [OpenAI HumanEval Harness](https://github.com/openai/human-eval) | Agent evals | Yes | No | No | Yes | No | No | [Repo](https://github.com/openai/human-eval) |
 | [OpenAI Traces and Evals](https://platform.openai.com) | Agent observability | Yes | No | No | No | No | No | [Website](https://platform.openai.com) / [Docs](https://developers.openai.com/api/docs/guides/agent-evals) / [Repo](https://github.com/openai/evals) |
+| [OpenAIDR](https://github.com/opensecurainc/openaidr) | AI devtools security | Yes | Yes | Yes | No | No | No | [Docs](https://github.com/opensecurainc/openaidr/blob/main/docs/guide.md) / [Repo](https://github.com/opensecurainc/openaidr) |
 | [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) | Agent observability | Yes | Yes | Yes | No | No | No | [Repo](https://github.com/flik2002/openclaw-monitor) |
 | [OpenCode](https://opencode.ai/) | Coding agents | Yes | Yes | No | Yes | Yes | Yes | [Website](https://opencode.ai/) / [Docs](https://opencode.ai/docs/) / [Repo](https://github.com/anomalyco/opencode) |
 | [OpenHands](https://openhands.dev/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://openhands.dev/) / [Docs](https://docs.openhands.dev/overview/quickstart) / [Repo](https://github.com/OpenHands/OpenHands) |
@@ -229,6 +231,7 @@ This is the complete comparison matrix for all 309 reviewed tools.
 | [OpenSearch GenAI Observability SDK](https://opensearch.org) | Agent observability | Yes | Yes | Yes | No | No | No | [Website](https://opensearch.org) / [Docs](https://github.com/opensearch-project/genai-observability-sdk-py#readme) / [Repo](https://github.com/opensearch-project/genai-observability-sdk-py) |
 | [Orbi](https://orbi.build/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://orbi.build/) / [Docs](https://docs.orbi.build/) / [Repo](https://github.com/orbi-build/orbi) |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
+| [Orkas](https://orkas.ai/?source=gh_yeaightdevtools) | Coding agents | Yes | Yes | No | No | No | Yes | [Website](https://orkas.ai/?source=gh_yeaightdevtools) / [Docs](https://orkas.ai/docs/) / [Repo](https://github.com/Orkas-AI/Orkas) |
 | [Paddler](https://github.com/intentee/paddler#readme) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/intentee/paddler#readme) / [Repo](https://github.com/intentee/paddler) |
 | [PlaceCall](https://voygr.tech/placecall/) | MCP servers | No | No | No | No | No | Yes | [Website](https://voygr.tech/placecall/) / [Docs](https://api.voygr.tech/docs) / [Repo](https://github.com/voygr-tech/placecall) |
 | [Plandex](https://plandex.ai/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://plandex.ai/) / [Docs](https://docs.plandex.ai/quick-start) / [Repo](https://github.com/plandex-ai/plandex) |
