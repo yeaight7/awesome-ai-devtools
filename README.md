@@ -78,7 +78,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (48) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
+[Agent observability](#agent-observability) (48) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (2)
 
 ### Run locally/self-host
 
@@ -400,6 +400,7 @@ Security tools and guidance for AI-assisted software development systems.
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
 | [OpenAIDR](https://github.com/opensecurainc/openaidr) | Inventories AI coding agents and MCP servers, enforces policies at supported hooks, and tracks usage and estimated cost; model-backed checks use a hosted service. | Desktop · Web · Hybrid | [Docs](https://github.com/opensecurainc/openaidr/blob/main/docs/guide.md) / [Repo](https://github.com/opensecurainc/openaidr) |
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | Local CLI and MCP server that scans staged diffs for secrets, gates destructive commands, and runs mutation and flaky-test checks. | CLI · MCP · Local | [Docs](https://github.com/z99wE/soloknuckle#readme) / [Repo](https://github.com/z99wE/soloknuckle) |
 
 ### Agent observability
 
@@ -681,6 +682,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-11-30: [Soloknuckle](https://github.com/z99wE/soloknuckle)
 - 2026-11-29: [Alter Ego](https://cloudalterego.cafeboon.com)
 - 2026-11-29: [Orkas](https://orkas.ai/?source=gh_yeaightdevtools)
 - 2026-11-28: [Mercury CLI](https://mercury-cli.ai/)
@@ -734,7 +736,7 @@ Use official sources, keep descriptions factual, and leave uncertain metadata as
 ## Roadmap
 
 - Review and promote 88 queued draft entries, prioritising thin shelves.
-- Expand thin reviewed shelves: AI devtools security (1 reviewed), Data and ML coding assistants (1 reviewed), Registries and curated lists (4 reviewed).
+- Expand thin reviewed shelves: Data and ML coding assistants (1 reviewed), AI devtools security (2 reviewed), Registries and curated lists (4 reviewed).
 - Populate empty shelves when quality entries are found: Prompt and workflow libraries, DevOps and SRE agents.
 - Act on the weekly maintenance reports: fix confirmed-broken links and re-verify stale entries.
 - Improve generated filter views and category-level comparisons.
