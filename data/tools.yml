@@ -9384,6 +9384,42 @@
   sources:
     - https://github.com/FareedKhan-dev/scalable-rag-pipeline
     - https://github.com/FareedKhan-dev/scalable-rag-pipeline#readme
+- slug: sectr
+  name: Sectr
+  description: Open-source backend that stores, streams and resumes AI agent conversations, with human approvals, for OpenAI Agents SDK, LangGraph and Pydantic AI agents.
+  website_url: https://sectr.dev
+  repo_url: https://github.com/sectr-dev/sectr
+  docs_url: https://docs.sectr.dev
+  categories:
+    - agent-observability
+    - self-hosted-ai-dev-stacks
+  primary_category: self-hosted-ai-dev-stacks
+  tags:
+    - agents
+    - api
+    - cli
+    - debugging
+    - docker
+    - open-source
+    - orchestration
+    - python
+    - sdk
+    - self-hosted
+  interfaces:
+    - api
+    - cli
+    - library
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-04
+  last_checked: 2026-12-04
+  sources:
+    - https://docs.sectr.dev
+    - https://docs.sectr.dev/guides/self-hosting/
+    - https://github.com/sectr-dev/sectr
 - slug: self-hosted-ai-package
   name: Self-hosted AI Package
   description: Open-source Docker Compose starter kit bundling Ollama, n8n, Supabase, Open WebUI, Flowise, Neo4j, Langfuse, and related tools.
