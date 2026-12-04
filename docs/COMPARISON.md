@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 312 reviewed tools.
+This is the complete comparison matrix for all 313 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -266,6 +266,7 @@ This is the complete comparison matrix for all 312 reviewed tools.
 | [SandBase CLI](https://github.com/sandbaseai/cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/sandbaseai/cli#readme) / [Repo](https://github.com/sandbaseai/cli) |
 | [Sandscale](https://sandscale.dev) | MCP servers | No | No | No | Yes | No | Yes | [Website](https://sandscale.dev) / [Docs](https://sandscale.dev/docs) |
 | [Scalable Agentic RAG Platform (FareedKhan-dev)](https://github.com/FareedKhan-dev/scalable-rag-pipeline#readme) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/FareedKhan-dev/scalable-rag-pipeline#readme) / [Repo](https://github.com/FareedKhan-dev/scalable-rag-pipeline) |
+| [Sectr](https://sectr.dev) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Website](https://sectr.dev) / [Docs](https://docs.sectr.dev) / [Repo](https://github.com/sectr-dev/sectr) |
 | [Self-hosted AI Package](https://sourceforge.net/projects/self-hosted-ai-package.mirror/) | Self-hosted AI dev stacks | Yes | Yes | Yes | No | No | No | [Website](https://sourceforge.net/projects/self-hosted-ai-package.mirror/) / [Repo](https://github.com/coleam00/ai-agents-masterclass) |
 | [Self-hosted AI Starter Kit (n8n)](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) / [Repo](https://github.com/n8n-io/self-hosted-ai-starter-kit) |
 | [semantic-release](https://semantic-release.gitbook.io/semantic-release/recipes/ci-configurations/github-actions) | Repo automation tools | Yes | Yes | No | Yes | No | No | [Docs](https://semantic-release.gitbook.io/semantic-release/recipes/ci-configurations/github-actions) / [Repo](https://github.com/semantic-release/semantic-release) |
