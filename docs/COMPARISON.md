@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 312 reviewed tools.
+This is the complete comparison matrix for all 313 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -155,6 +155,7 @@ This is the complete comparison matrix for all 312 reviewed tools.
 | [KoboldCpp](https://koboldcpp.com) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Website](https://koboldcpp.com) / [Docs](https://github.com/LostRuins/koboldcpp/wiki) / [Repo](https://github.com/LostRuins/koboldcpp) |
 | [Kolega Code](https://github.com/kolega-ai/kolega-code) | Coding agents | Yes | Yes | No | Yes | No | No | [Docs](https://kolega-ai.github.io/kolega-code/) / [Repo](https://github.com/kolega-ai/kolega-code) |
 | [Komos](https://www.komos.ai/browser-automation-tools) | Browser agents | No | No | No | No | No | No | [Website](https://www.komos.ai/browser-automation-tools) / [Docs](https://docs.komos.ai/) |
+| [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Docs](https://github.com/cooldk/kunavo-mcp#readme) / [Repo](https://github.com/cooldk/kunavo-mcp) |
 | [LangChain OpenEvals](https://github.com/langchain-ai/openevals) | Agent evals | Yes | No | No | No | No | No | [Repo](https://github.com/langchain-ai/openevals) |
 | [LangFair](https://cvs-health.github.io/langfair/) | Agent evals | Yes | No | No | No | No | No | [Docs](https://cvs-health.github.io/langfair/) / [Repo](https://github.com/cvs-health/langfair) |
 | [Langfuse](https://langfuse.com/docs) | Agent observability | Yes | No | Yes | No | No | No | [Docs](https://langfuse.com/docs) / [Repo](https://github.com/langfuse/langfuse) |
