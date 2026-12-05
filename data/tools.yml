@@ -5215,6 +5215,30 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/Kong/ai-gateway
+- slug: kunavo-mcp
+  name: Kunavo MCP
+  description: MCP server exposing Kunavo model discovery, paid text and media generation, task polling, and per-key usage through a local Node.js process.
+  website_url: https://github.com/cooldk/kunavo-mcp
+  repo_url: https://github.com/cooldk/kunavo-mcp
+  docs_url: https://github.com/cooldk/kunavo-mcp#readme
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - mcp
+    - open-source
+  interfaces:
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-05
+  last_checked: 2026-12-05
+  sources:
+    - https://github.com/cooldk/kunavo-mcp
+    - https://github.com/cooldk/kunavo-mcp/blob/main/LICENSE
+    - https://github.com/cooldk/kunavo-mcp/blob/main/package.json
 - slug: langchain-openevals
   name: LangChain OpenEvals
   description: Open-source collection of ready-made evaluators for LLM applications in the LangChain ecosystem.
