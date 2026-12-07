@@ -10375,6 +10375,41 @@
     - https://www.ibm.com/granite/docs/use-cases/unitxt
     - https://www.unitxt.ai
     - https://www.unitxt.ai/en/main/docs/introduction.html
+- slug: universal-agent-plugins
+  name: Universal Agent Plugins
+  description: Cross-agent CLI and searchable directory for installing and managing Agent Plugins 1.0, Skills, and MCP across 20+ coding agents, with portable project manifests and lockfiles.
+  website_url: https://universal-agent-plugins.com/
+  repo_url: https://github.com/777genius/universal-agent-plugins
+  docs_url: https://universal-agent-plugins.com/docs/
+  categories:
+    - registries
+  primary_category: registries
+  tags:
+    - agent-skills
+    - cli
+    - developer-experience
+    - local-first
+    - mcp
+    - multi-agent
+    - open-source
+    - plugins
+    - registry
+    - sdk
+  interfaces:
+    - cli
+    - web
+    - library
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: draft
+  review_notes: "Draft: cross-agent package manager and searchable directory; registry is the closest existing category."
+  added: 2026-12-08
+  last_checked: 2026-12-08
+  sources:
+    - https://github.com/777genius/universal-agent-plugins
+    - https://github.com/777genius/universal-agent-plugins/blob/main/README.md
+    - https://universal-agent-plugins.com/docs/en/reference/client-compatibility.html
 - slug: untrace
   name: Untrace
   description: Trace-routing platform that captures LLM traces once and forwards them to multiple observability backends.
