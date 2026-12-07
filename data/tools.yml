@@ -10397,8 +10397,8 @@
     - sdk
   interfaces:
     - cli
-    - web
     - library
+    - web
   deployment: hybrid
   source_model: open-source
   license: Apache-2.0
