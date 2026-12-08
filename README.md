@@ -49,6 +49,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 - [Context7 MCP Server](https://context7.com) - MCP server for retrieving up-to-date library documentation and code examples for AI coding assistants.
 - [Browserbase MCP Server](https://browserbase.com) - MCP server that lets AI agents control cloud browsers through Browserbase and Stagehand.
 - [Agent Powerups](https://github.com/yeaight7/agent-powerups) - Curated skill packs, commands, MCP configs, hooks, templates, and workflows for coding agents.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless docs + `https://imbawallet.com/mcp/spend` Ed25519 prepaid spend) and OpenAPI 3.0.3 giving AI agents spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
 
 ### Observability and evals
 
