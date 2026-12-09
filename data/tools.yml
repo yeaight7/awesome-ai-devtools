@@ -10183,6 +10183,63 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/testcontainers/testcontainers-java
+- slug: testsprite
+  name: TestSprite
+  description: Hosted AI testing agent that generates and runs end-to-end and API tests against a running web app in cloud browsers and returns results to coding agents.
+  website_url: https://www.testsprite.com
+  docs_url: https://docs.testsprite.com
+  categories:
+    - test-generation-agents
+  tags:
+    - agent
+    - browser-automation
+    - cloud
+    - mcp
+    - regression-testing
+    - test-generation
+    - testing
+  interfaces:
+    - web
+    - cli
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-09
+  last_checked: 2026-12-09
+  sources:
+    - https://www.testsprite.com
+    - https://www.testsprite.com/pricing
+    - https://docs.testsprite.com
+    - https://www.npmjs.com/package/@testsprite/testsprite-mcp
+- slug: testsprite-cli
+  name: TestSprite CLI
+  description: Open-source CLI that starts TestSprite cloud test runs against a local or deployed app from a terminal, CI, or coding agent; requires a TestSprite API key.
+  website_url: https://github.com/TestSprite/testsprite-cli
+  repo_url: https://github.com/TestSprite/testsprite-cli
+  docs_url: https://github.com/TestSprite/testsprite-cli/blob/main/DOCUMENTATION.md
+  categories:
+    - test-generation-agents
+  tags:
+    - agent-skills
+    - ci
+    - cli
+    - open-source
+    - regression-testing
+    - testing
+  interfaces:
+    - cli
+    - skill-pack
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-09
+  last_checked: 2026-12-09
+  sources:
+    - https://github.com/TestSprite/testsprite-cli
+    - https://www.npmjs.com/package/@testsprite/testsprite-cli
 - slug: text-generation-inference
   name: Text Generation Inference
   description: High-performance Rust and Python server for deploying and serving open-source LLMs via HTTP and gRPC.
