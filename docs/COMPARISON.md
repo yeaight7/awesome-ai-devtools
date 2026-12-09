@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 314 reviewed tools.
+This is the complete comparison matrix for all 315 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ This is the complete comparison matrix for all 314 reviewed tools.
 | [Atomic Agent](https://atomicagent.io) | Terminal agents | Yes | Yes | No | Yes | No | Yes | [Website](https://atomicagent.io) / [Docs](https://atomicagent.io/docs) / [Repo](https://github.com/AtomicBot-ai/atomic-agent) |
 | [Augment Code](https://www.augmentcode.com/) | Coding agents | No | No | No | Yes | Yes | Yes | [Website](https://www.augmentcode.com/) / [Docs](https://docs.augmentcode.com/introduction) |
 | [auto-changelog (cookpete)](https://github.com/cookpete/auto-changelog) | Repo automation tools | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/cookpete/auto-changelog) |
+| [Autocode](https://github.com/myurasov/Autocode) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/myurasov/Autocode#readme) / [Repo](https://github.com/myurasov/Autocode) |
 | [AutoCodeDocs](https://autocodedocs.ai) | Documentation agents | No | No | No | No | No | No | [Docs](https://autocodedocs.ai) |
 | [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ#readme) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Docs](https://github.com/AutoGPTQ/AutoGPTQ#readme) / [Repo](https://github.com/AutoGPTQ/AutoGPTQ) |
 | [automerge-action](https://github.com/marketplace/actions/merge-pull-requests-automerge-action) | Repo automation tools | Yes | No | No | No | No | No | [Docs](https://github.com/marketplace/actions/merge-pull-requests-automerge-action) / [Repo](https://github.com/pascalgn/automerge-action) |
