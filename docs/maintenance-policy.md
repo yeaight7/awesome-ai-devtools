@@ -96,11 +96,15 @@ Missing labels are created using the default branch's trusted category taxonomy.
 
 Each workflow also provides **Run workflow** with a required `pr` number. Select the default branch and supply an open PR number; other selected branches are skipped. This can process existing PRs individually, but there is no automatic backfill. Closed PRs are skipped.
 
+**Greetings** also accepts an open PR number. To recover a missed welcome, select **Actions → Greetings → Run workflow**, choose the default branch, and enter the PR number. The workflow welcomes the author's first PR, including when their earlier contributions were issues. It skips a PR that already has the bot's welcome review. The repository's Actions event policy for `.github/workflows/greetings.yml` must allow `issues`, `pull_request_target`, and `workflow_dispatch`.
+
 These workflows use `pull_request_target` and the repository's `GITHUB_TOKEN` with explicit permissions. Author assignment and review requests execute inline trusted workflow code without checkout or installation. The labeler checks out the default branch, disables checkout credentials, and installs existing production dependencies with lifecycle scripts disabled. Proposed files are read through the GitHub API strictly as YAML data; PR code is never checked out or executed. Actions are pinned to commit SHAs.
 
 All classification completes before any label write. Invalid YAML, duplicate tool slugs, invalid category fields, custom YAML tags, aliases, incomplete file lists, and API failures during classification fail visibly without changing labels. Unexpected write failures also fail visibly; a subsequent run reconciles any partial update. If the PR changes during classification, the run skips writes so a subsequent event or manual run can reconcile its current state. Labels are serialized per PR. The workflows do not enforce review requirements, change branch protection, or replace the existing validation and maintenance workflows.
 
 ## Refreshing a PR Catalog
+
+When multiple catalog PRs regenerate the same files, merge them one at a time. After each merge, refresh the next PR from current `main` and verify that **Validate** passes on its updated head. A previous green run does not cover the regenerated output. If a fork’s run is awaiting maintainer approval, review its diff before approving the run; no tests have run yet.
 
 In GitHub, open **Actions → Refresh PR catalog → Run workflow**. Select `main` and enter the number of an open PR targeting `main`.
 
