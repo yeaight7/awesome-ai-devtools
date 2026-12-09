@@ -102,6 +102,8 @@ All classification completes before any label write. Invalid YAML, duplicate too
 
 ## Refreshing a PR Catalog
 
+When multiple catalog PRs regenerate the same files, merge them one at a time. After each merge, refresh the next PR from current `main` and verify that **Validate** passes on its updated head. A previous green run does not cover the regenerated output. If a fork’s run is awaiting maintainer approval, review its diff before approving the run; no tests have run yet.
+
 In GitHub, open **Actions → Refresh PR catalog → Run workflow**. Select `main` and enter the number of an open PR targeting `main`.
 
 The workflow merges `main` into the PR head, sorts the merged tool YAML, and regenerates `README.md` and `docs/COMPARISON.md` with the default branch's tooling. It resolves conflicts in those two generated files automatically. Resolve any other conflicts before retrying. PRs that change catalog tooling need to be regenerated with their reviewed tooling. If `main` is already merged, the workflow can refresh stale output in a regular commit. It pushes a fast-forward update to the PR branch after catalog validation passes.
