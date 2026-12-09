@@ -3696,6 +3696,30 @@
     - https://docs.ellipsis.dev/features/code-review
     - https://docs.ellipsis.dev/introduction
     - https://www.ellipsis.dev/
+- slug: eventtia-mcp
+  name: Eventtia MCP
+  description: Official remote MCP server for Eventtia that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments over OAuth.
+  website_url: https://www.eventtia.com/mcp-server/
+  repo_url: https://github.com/Eventtia/connect-mcp-server
+  docs_url: https://www.eventtia.com/mcp-server/
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-09
+  last_checked: 2026-12-09
+  sources:
+    - https://github.com/Eventtia/connect-mcp-server
+    - https://registry.modelcontextprotocol.io/v0.1/servers?search=com.eventtia
+    - https://www.eventtia.com/mcp-server/
 - slug: everything-claude-code
   name: Everything Claude Code
   description: Agent harness performance system with skills, hooks, MCP configs, memory optimization, and cross-harness workflows.
