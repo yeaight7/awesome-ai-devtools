@@ -3961,6 +3961,31 @@
   sources:
     - https://github.com/stevereiner/flexible-graphrag
     - https://github.com/stevereiner/flexible-graphrag/blob/main/docs/DEVELOPER/OBSERVABILITY/OBSERVABILITY.md
+- slug: free-llm-api-hub-mcp
+  name: Free LLM API Hub MCP
+  description: MCP server over a dated, sourced dataset of free-tier LLM APIs; it searches providers, checks entry freshness and returns OpenAI-client configs.
+  website_url: https://freellmapihub.com/
+  repo_url: https://github.com/pacocartones/free-llm-api-hub
+  docs_url: https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - datasets
+    - mcp
+    - openai-compatible
+  interfaces:
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-06
+  last_checked: 2026-12-06
+  sources:
+    - https://github.com/pacocartones/free-llm-api-hub/blob/main/LICENSE
+    - https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp
+    - https://www.npmjs.com/package/free-llm-api-hub-mcp
 - slug: galileo-ai
   name: Galileo AI
   description: Agent-centric observability and evaluation platform with tracing, guardrails, and Luna models for RAG and agents.
@@ -10402,6 +10427,41 @@
     - https://www.ibm.com/granite/docs/use-cases/unitxt
     - https://www.unitxt.ai
     - https://www.unitxt.ai/en/main/docs/introduction.html
+- slug: universal-agent-plugins
+  name: Universal Agent Plugins
+  description: Cross-agent CLI and searchable directory for installing and managing Agent Plugins 1.0, Skills, and MCP across 20+ coding agents, with portable project manifests and lockfiles.
+  website_url: https://universal-agent-plugins.com/
+  repo_url: https://github.com/777genius/universal-agent-plugins
+  docs_url: https://universal-agent-plugins.com/docs/
+  categories:
+    - registries
+  primary_category: registries
+  tags:
+    - agent-skills
+    - cli
+    - developer-experience
+    - local-first
+    - mcp
+    - multi-agent
+    - open-source
+    - plugins
+    - registry
+    - sdk
+  interfaces:
+    - cli
+    - library
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  review_notes: Reviewed by list owner. Entry has traction. Registry is the closest existing category.
+  added: 2026-12-08
+  last_checked: 2026-12-09
+  sources:
+    - https://github.com/777genius/universal-agent-plugins
+    - https://github.com/777genius/universal-agent-plugins/blob/main/README.md
+    - https://universal-agent-plugins.com/docs/en/reference/client-compatibility.html
 - slug: untrace
   name: Untrace
   description: Trace-routing platform that captures LLM traces once and forwards them to multiple observability backends.
