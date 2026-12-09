@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>402 tools</code> <code>314 reviewed</code> <code>88 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>403 tools</code> <code>315 reviewed</code> <code>88 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (29) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (30) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 314 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 315 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -298,6 +298,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [Concord](https://getconcord.ai) | MCP server and CLI that lets coding agents such as Claude Code, Codex, Cursor and Gemini CLI message each other, claim work, share task memory and hand off. | CLI · MCP · Hybrid | [Website](https://getconcord.ai) / [Repo](https://github.com/Get-Concord-AI/concord-mcp) |
 | [Context7 MCP Server](https://context7.com) | MCP server for retrieving up-to-date library documentation and code examples for AI coding assistants. | MCP · Hybrid | [Website](https://context7.com) / [Repo](https://github.com/upstash/context7) |
 | [e2b-mcp](https://e2b.dev) | CLI and API for running MCP servers inside isolated E2B cloud sandboxes. | CLI · Hosted | [Website](https://e2b.dev) / [Repo](https://github.com/cased/e2b-mcp) |
+| [Eventtia MCP](https://www.eventtia.com/mcp-server/) | Official remote MCP server for Eventtia that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments over OAuth. | MCP · Hosted | [Docs](https://www.eventtia.com/mcp-server/) / [Repo](https://github.com/Eventtia/connect-mcp-server) |
 | [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) | MCP server for connecting AI assistants to Exa web search, crawling, and research tools. | MCP · Hosted | [Repo](https://github.com/exa-labs/exa-mcp-server) |
 | [Free LLM API Hub MCP](https://freellmapihub.com/) | MCP server over a dated, sourced dataset of free-tier LLM APIs; it searches providers, checks entry freshness and returns OpenAI-client configs. | MCP · Local | [Website](https://freellmapihub.com/) / [Docs](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) / [Repo](https://github.com/pacocartones/free-llm-api-hub) |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official GitHub MCP server for repository access, issues, pull requests, code analysis, and workflow automation. | MCP · Hybrid | [Repo](https://github.com/github/github-mcp-server) |
@@ -683,6 +684,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-09: [Eventtia MCP](https://www.eventtia.com/mcp-server/)
 - 2026-12-08: [Universal Agent Plugins](https://universal-agent-plugins.com/)
 - 2026-12-06: [Free LLM API Hub MCP](https://freellmapihub.com/)
 - 2026-11-29: [Alter Ego](https://cloudalterego.cafeboon.com)
@@ -690,7 +692,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-11-28: [Mercury CLI](https://mercury-cli.ai/)
 - 2026-11-27: [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
 - 2026-11-27: [behave](https://github.com/emirmrkaljevic/behave)
-- 2026-11-27: [Sandscale](https://sandscale.dev)
 
 ## Needs review
 
