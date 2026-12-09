@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 314 reviewed tools.
+This is the complete comparison matrix for all 315 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,6 +270,7 @@ This is the complete comparison matrix for all 314 reviewed tools.
 | [Self-hosted AI Package](https://sourceforge.net/projects/self-hosted-ai-package.mirror/) | Self-hosted AI dev stacks | Yes | Yes | Yes | No | No | No | [Website](https://sourceforge.net/projects/self-hosted-ai-package.mirror/) / [Repo](https://github.com/coleam00/ai-agents-masterclass) |
 | [Self-hosted AI Starter Kit (n8n)](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) / [Repo](https://github.com/n8n-io/self-hosted-ai-starter-kit) |
 | [semantic-release](https://semantic-release.gitbook.io/semantic-release/recipes/ci-configurations/github-actions) | Repo automation tools | Yes | Yes | No | Yes | No | No | [Docs](https://semantic-release.gitbook.io/semantic-release/recipes/ci-configurations/github-actions) / [Repo](https://github.com/semantic-release/semantic-release) |
+| [SensAI GSC](https://sensai.io/gsc/) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Website](https://sensai.io/gsc/) / [Docs](https://github.com/sensai-academy/sensai-gsc#readme) / [Repo](https://github.com/sensai-academy/sensai-gsc) |
 | [ServiceGraph MCP](https://github.com/servicegraph/mcp-server) | MCP servers | Yes | No | No | No | No | Yes | [Repo](https://github.com/servicegraph/mcp-server) |
 | [Shelfi AI GitHub Bot](https://shelfi.sh/features/github-ai-bot/) | Repo automation tools | No | No | No | No | No | No | [Docs](https://shelfi.sh/features/github-ai-bot/) |
 | [Sillage](https://github.com/MarlBurroW/sillage) | Coding agents | Yes | No | Yes | Yes | No | Yes | [Repo](https://github.com/MarlBurroW/sillage) |
