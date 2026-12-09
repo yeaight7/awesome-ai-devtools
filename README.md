@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>402 tools</code> <code>313 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>402 tools</code> <code>314 reviewed</code> <code>88 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 313 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 314 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,9 +679,11 @@ Directories, curated lists, and registries of AI developer tools and resources.
 | [Awesome Cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | Community collection of configuration files that enhance Cursor AI editor with custom rules and behaviors. | Template · Local | [Repo](https://github.com/PatrickJS/awesome-cursorrules) |
 | [Awesome GitHub Copilot](https://github.com/github/awesome-copilot) | Community collection of custom agents, instructions, skills, hooks, workflows, and plugins for GitHub Copilot. | Skill Pack · Template | [Repo](https://github.com/github/awesome-copilot) |
 | [Awesome MCP Servers](https://github.com/appcypher/awesome-mcp-servers) | Community-curated list of Model Context Protocol servers, including official and community implementations for Claude Desktop and other MCP clients. | Template | [Repo](https://github.com/appcypher/awesome-mcp-servers) |
+| [Universal Agent Plugins](https://universal-agent-plugins.com/) | Cross-agent CLI and searchable directory for installing and managing Agent Plugins 1.0, Skills, and MCP across 20+ coding agents, with portable project manifests and lockfiles. | CLI · Library · Web · Hybrid | [Website](https://universal-agent-plugins.com/) / [Docs](https://universal-agent-plugins.com/docs/) / [Repo](https://github.com/777genius/universal-agent-plugins) |
 
 ## New Arrivals
 
+- 2026-12-08: [Universal Agent Plugins](https://universal-agent-plugins.com/)
 - 2026-12-06: [Free LLM API Hub MCP](https://freellmapihub.com/)
 - 2026-11-29: [Alter Ego](https://cloudalterego.cafeboon.com)
 - 2026-11-29: [Orkas](https://orkas.ai/?source=gh_yeaightdevtools)
@@ -689,7 +691,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-11-27: [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
 - 2026-11-27: [behave](https://github.com/emirmrkaljevic/behave)
 - 2026-11-27: [Sandscale](https://sandscale.dev)
-- 2026-11-27: [usb-rea](https://github.com/emirmrkaljevic/usb-rea)
 
 ## Needs review
 
@@ -718,7 +719,7 @@ Draft entries stay out of the main shelves until their metadata and sources are 
 | [Cline Prompts](https://github.com/cline/prompts) | Agent skill packs | Draft: source_model=not specified. | [Repo](https://github.com/cline/prompts) |
 | [Code Summarizer Action](https://github.com/marketplace/actions/code-summarizer) | Repo automation tools | Draft: verify current marketplace listing and name. | [Website](https://github.com/marketplace/actions/code-summarizer) / [Docs](https://github.com/kubescape/code-summarizer#readme) / [Repo](https://github.com/kubescape/code-summarizer) |
 
-_Showing 20 of 89 draft entries. Full queue in `data/tools.yml`._
+_Showing 20 of 88 draft entries. Full queue in `data/tools.yml`._
 
 ## Submit a tool
 
@@ -734,8 +735,8 @@ Use official sources, keep descriptions factual, and leave uncertain metadata as
 
 ## Roadmap
 
-- Review and promote 89 queued draft entries, prioritising thin shelves.
-- Expand thin reviewed shelves: AI devtools security (1 reviewed), Data and ML coding assistants (1 reviewed), Registries and curated lists (4 reviewed).
+- Review and promote 88 queued draft entries, prioritising thin shelves.
+- Expand thin reviewed shelves: AI devtools security (1 reviewed), Data and ML coding assistants (1 reviewed), Registries and curated lists (5 reviewed).
 - Populate empty shelves when quality entries are found: Prompt and workflow libraries, DevOps and SRE agents.
 - Act on the weekly maintenance reports: fix confirmed-broken links and re-verify stale entries.
 - Improve generated filter views and category-level comparisons.

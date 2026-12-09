@@ -10428,7 +10428,7 @@
   source_model: open-source
   license: Apache-2.0
   curation_status: reviewed
-  review_notes: "Reviewed by list owner. Entry has traction. Registry is the closest existing category."
+  review_notes: Reviewed by list owner. Entry has traction. Registry is the closest existing category.
   added: 2026-12-08
   last_checked: 2026-12-09
   sources:
