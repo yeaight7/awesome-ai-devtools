@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 312 reviewed tools.
+This is the complete comparison matrix for all 313 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -120,6 +120,7 @@ This is the complete comparison matrix for all 312 reviewed tools.
 | [Firecrawl](https://www.firecrawl.dev) | Browser agents | Yes | No | No | Yes | No | Yes | [Docs](https://www.firecrawl.dev) / [Repo](https://github.com/firecrawl/firecrawl) |
 | [Firecrawl Web Agent](https://github.com/firecrawl/web-agent) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/firecrawl/web-agent) |
 | [Flexible GraphRAG Observability Stack](https://github.com/stevereiner/flexible-graphrag) | Agent observability | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/stevereiner/flexible-graphrag/blob/main/docs/DEVELOPER/OBSERVABILITY/OBSERVABILITY.md) / [Repo](https://github.com/stevereiner/flexible-graphrag) |
+| [Free LLM API Hub MCP](https://freellmapihub.com/) | MCP servers | Yes | Yes | No | No | No | Yes | [Website](https://freellmapihub.com/) / [Docs](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) / [Repo](https://github.com/pacocartones/free-llm-api-hub) |
 | [Galileo AI](https://galileo.ai) | Agent observability | No | No | No | No | No | No | [Website](https://galileo.ai) / [Docs](https://docs.galileo.ai) |
 | [Gateway From Scratch](https://github.com/yingsuan-ai/gateway-from-scratch) | Self-hosted AI dev stacks | Yes | No | Yes | No | No | No | [Docs](https://github.com/yingsuan-ai/gateway-from-scratch/blob/main/docs/architecture.md) / [Repo](https://github.com/yingsuan-ai/gateway-from-scratch) |
 | [Gemini CLI](https://developers.google.com/gemini-code-assist/docs/gemini-cli) | Coding agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://developers.google.com/gemini-code-assist/docs/gemini-cli) / [Repo](https://github.com/google-gemini/gemini-cli) |
