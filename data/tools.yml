@@ -10427,10 +10427,10 @@
   deployment: hybrid
   source_model: open-source
   license: Apache-2.0
-  curation_status: draft
-  review_notes: "Draft: cross-agent package manager and searchable directory; registry is the closest existing category."
+  curation_status: reviewed
+  review_notes: "Reviewed by list owner. Entry has traction. Registry is the closest existing category."
   added: 2026-12-08
-  last_checked: 2026-12-08
+  last_checked: 2026-12-09
   sources:
     - https://github.com/777genius/universal-agent-plugins
     - https://github.com/777genius/universal-agent-plugins/blob/main/README.md
