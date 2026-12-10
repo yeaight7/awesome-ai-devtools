@@ -10660,6 +10660,33 @@
   sources:
     - https://github.com/vercel-labs/agent-eval
     - https://github.com/vercel-labs/agent-eval/releases
+- slug: vidmoat
+  name: Vidmoat
+  description: Hosted AI video editor exposed as a remote MCP server and REST API, so coding agents can edit, preview and render video projects on a timeline.
+  website_url: https://vidmoat.com
+  docs_url: https://developer.vidmoat.com/developer
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - cloud
+    - mcp
+    - server
+  interfaces:
+    - api
+    - mcp
+    - web-app
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: draft
+  review_notes: Submitted by the maker (Vidmoat). Test API keys are free on every plan; live keys need the paid Studio plan.
+  added: 2026-12-10
+  last_checked: 2026-12-10
+  sources:
+    - https://api.vidmoat.com/openapi.json
+    - https://developer.vidmoat.com/developer
+    - https://vidmoat.com
 - slug: vllm
   name: vLLM
   description: High-throughput LLM inference engine with an OpenAI-compatible HTTP server for serving models locally or on servers.
