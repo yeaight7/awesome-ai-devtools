@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>404 tools</code> <code>316 reviewed</code> <code>88 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>405 tools</code> <code>317 reviewed</code> <code>88 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -86,11 +86,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Automate repo work
 
-[Repo automation tools](#repo-automation-tools) (28) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
+[Repo automation tools](#repo-automation-tools) (29) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 316 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 317 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -140,10 +140,10 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
 | [mcp-cli (wong2)](https://www.npmjs.com/package/@wong2/mcp-cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Website](https://www.npmjs.com/package/@wong2/mcp-cli) / [Repo](https://github.com/wong2/mcp-cli) |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
+| [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
 | [Redis + Ollama RAG Stack](https://github.com/TtheBC01/redis-ollama-RAG#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/TtheBC01/redis-ollama-RAG#readme) / [Repo](https://github.com/TtheBC01/redis-ollama-RAG) |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Coding agents | Yes | No | Yes | Yes | No | Yes | [Docs](https://github.com/ruvnet/ruflo#readme) / [Repo](https://github.com/ruvnet/ruflo) |
 | [SandBase CLI](https://github.com/sandbaseai/cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/sandbaseai/cli#readme) / [Repo](https://github.com/sandbaseai/cli) |
-| [Self-hosted AI Starter Kit (n8n)](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) / [Repo](https://github.com/n8n-io/self-hosted-ai-starter-kit) |
 
 <p align="center"><img src="assets/awesome-ai-devtools-social-preview.gif" alt="Awesome AI Devtools ecosystem map" width="100%"></p>
 
@@ -582,6 +582,7 @@ AI tools that automate repository checks, changes, pull requests, or maintenance
 | [GitHub Stacked PRs (gh stack)](https://github.github.com/gh-stack/) | Native GitHub feature and gh CLI support for creating and managing stacked pull requests for large changes. | CLI · Local | [Docs](https://github.github.com/gh-stack/) |
 | [GitHub Stale Action](https://github.com/actions/stale) | Official GitHub Action that marks inactive issues and pull requests as stale and optionally closes them. | GitHub app | [Repo](https://github.com/actions/stale) |
 | [OpenCode](https://opencode.ai/) | Open-source AI coding agent for terminal, desktop, IDE, and GitHub repository workflows. | CLI · Desktop · GitHub app · IDE · MCP · Local | [Website](https://opencode.ai/) / [Docs](https://opencode.ai/docs/) / [Repo](https://github.com/anomalyco/opencode) |
+| [ProPR](https://propr.dev/) | Runs coding agents in parallel with a Docker container and Git worktree per task, turns labeled GitHub issues into PRs, and can attach visual previews. | CLI · GitHub app · MCP · Web · Self-hosted | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
 | [Pull Request Labeler (actions/labeler)](https://github.com/marketplace/actions/labeler) | GitHub Action that automatically labels pull requests based on changed file paths or branch names. | GitHub app | [Docs](https://github.com/marketplace/actions/labeler) / [Repo](https://github.com/actions/labeler) |
 | [Qodo-Cover](https://github.com/qodo-ai/qodo-cover) | AI-powered tool that automatically generates unit tests and improves code coverage, runnable as a CLI or in CI. | CLI · GitHub app · Hybrid | [Docs](https://github.com/qodo-ai/qodo-cover#readme) / [Repo](https://github.com/qodo-ai/qodo-cover) |
 | [Release Please](https://github.com/googleapis/release-please-action) | Tool and GitHub Action that automates changelog updates, GitHub releases, and version bumps using Conventional Commits. | CLI · GitHub app | [Docs](https://github.com/googleapis/release-please-action) / [Repo](https://github.com/googleapis/release-please) |
@@ -685,6 +686,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-10: [ProPR](https://propr.dev/)
 - 2026-12-09: [TestSprite](https://www.testsprite.com)
 - 2026-12-09: [TestSprite CLI](https://github.com/TestSprite/testsprite-cli)
 - 2026-12-08: [Universal Agent Plugins](https://universal-agent-plugins.com/)
@@ -692,7 +694,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-11-29: [Alter Ego](https://cloudalterego.cafeboon.com)
 - 2026-11-29: [Orkas](https://orkas.ai/?source=gh_yeaightdevtools)
 - 2026-11-28: [Mercury CLI](https://mercury-cli.ai/)
-- 2026-11-27: [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
 
 ## Needs review
 
