@@ -10199,9 +10199,9 @@
     - test-generation
     - testing
   interfaces:
-    - web
     - cli
     - mcp
+    - web
   deployment: hosted
   source_model: proprietary
   license: not specified
@@ -10209,10 +10209,10 @@
   added: 2026-12-09
   last_checked: 2026-12-09
   sources:
-    - https://www.testsprite.com
-    - https://www.testsprite.com/pricing
     - https://docs.testsprite.com
     - https://www.npmjs.com/package/@testsprite/testsprite-mcp
+    - https://www.testsprite.com
+    - https://www.testsprite.com/pricing
 - slug: testsprite-cli
   name: TestSprite CLI
   description: Open-source CLI that starts TestSprite cloud test runs against a local or deployed app from a terminal, CI, or coding agent; requires a TestSprite API key.
