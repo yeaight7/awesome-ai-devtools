@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>405 tools</code> <code>317 reviewed</code> <code>88 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>406 tools</code> <code>318 reviewed</code> <code>88 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -82,7 +82,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Run locally/self-host
 
-[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (27) · [Local LLM developer tools](#local-llm-developer-tools) (31)
+[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (28) · [Local LLM developer tools](#local-llm-developer-tools) (31)
 
 ### Automate repo work
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 317 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 318 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -497,6 +497,7 @@ Self-hostable platforms and infrastructure for AI developer workflows.
 | --- | --- | --- | --- |
 | [AnythingLLM](https://useanything.com) | Self-hosted RAG and agent platform with no-code agent builder and Docker Compose deployment options. | API · CLI · Web · Hybrid | [Website](https://useanything.com) / [Docs](https://docs.useanything.com) / [Repo](https://github.com/Mintplex-Labs/anything-llm) |
 | [Athenaeum](https://github.com/herakles-dev/athenaeum#readme) | Self-hosted semantic library platform with embeddings, chat UI, pgvector, and MCP server support. | API · MCP · Web · Self-hosted | [Docs](https://github.com/herakles-dev/athenaeum#readme) / [Repo](https://github.com/herakles-dev/athenaeum) |
+| [Autocode](https://github.com/myurasov/Autocode) | Self-hosted server and OpenCode plugin for long-running agents: scheduled and idle wakes, per-agent cost caps, cross-machine messages and locks, and an owner inbox. | CLI · Web · Self-hosted | [Docs](https://github.com/myurasov/Autocode#readme) / [Repo](https://github.com/myurasov/Autocode) |
 | [Clawix AI Platform](https://github.com/ClawixAI/clawix#readme) | Open-source, self-hosted multi-agent AI orchestration platform running agents in isolated Docker containers. | CLI · Web · Self-hosted | [Docs](https://github.com/ClawixAI/clawix#readme) / [Repo](https://github.com/ClawixAI/clawix) |
 | [DevBox AI Dev Stack](https://github.com/gl0bal01/devbox#readme) | Zero-trust dev environment repository including an AI dev stack installer for Docker-based tools on a VPS. | CLI · Self-hosted | [Docs](https://github.com/gl0bal01/devbox#readme) / [Repo](https://github.com/gl0bal01/devbox) |
 | [Dify](https://dify.ai) | Open-source LLMOps platform with visual studio for chatbots, workflows, agents, and RAG that supports self-hosted deployment. | API · Web · Hybrid | [Website](https://dify.ai) / [Docs](https://docs.dify.ai) / [Repo](https://github.com/langgenius/dify) |
@@ -687,13 +688,13 @@ Directories, curated lists, and registries of AI developer tools and resources.
 ## New Arrivals
 
 - 2026-12-10: [ProPR](https://propr.dev/)
+- 2026-12-09: [Autocode](https://github.com/myurasov/Autocode)
 - 2026-12-09: [TestSprite](https://www.testsprite.com)
 - 2026-12-09: [TestSprite CLI](https://github.com/TestSprite/testsprite-cli)
 - 2026-12-08: [Universal Agent Plugins](https://universal-agent-plugins.com/)
 - 2026-12-06: [Free LLM API Hub MCP](https://freellmapihub.com/)
 - 2026-11-29: [Alter Ego](https://cloudalterego.cafeboon.com)
 - 2026-11-29: [Orkas](https://orkas.ai/?source=gh_yeaightdevtools)
-- 2026-11-28: [Mercury CLI](https://mercury-cli.ai/)
 
 ## Needs review
 

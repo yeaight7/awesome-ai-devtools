@@ -1342,6 +1342,34 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/marketplace/actions/auto-merge-pull-request
+- slug: autocode
+  name: Autocode
+  description: "Self-hosted server and OpenCode plugin for long-running agents: scheduled and idle wakes, per-agent cost caps, cross-machine messages and locks, and an owner inbox."
+  website_url: https://github.com/myurasov/Autocode
+  repo_url: https://github.com/myurasov/Autocode
+  docs_url: https://github.com/myurasov/Autocode#readme
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - agentic-coding
+    - cost-tracking
+    - multi-agent
+    - open-source
+    - orchestration
+    - plugins
+    - self-hosted
+  interfaces:
+    - cli
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-09
+  last_checked: 2026-12-09
+  sources:
+    - https://github.com/myurasov/Autocode
+    - https://github.com/myurasov/Autocode/releases/tag/v1.4.4
 - slug: autocodedocs
   name: AutoCodeDocs
   description: Hosted tool that analyzes code and generates structured Markdown documentation, READMEs, and API references.
