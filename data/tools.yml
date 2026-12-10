@@ -2763,6 +2763,8 @@
   deployment: self-hosted
   source_model: open-source
   license: AGPL-3.0-only
+  curation_status: draft
+  review_notes: "Draft: submitted by the Coop team; sources are the official repo and site."
   added: 2026-12-10
   last_checked: 2026-12-10
   sources:
