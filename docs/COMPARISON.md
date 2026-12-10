@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 315 reviewed tools.
+This is the complete comparison matrix for all 318 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -242,6 +242,7 @@ This is the complete comparison matrix for all 315 reviewed tools.
 | [Pleng](https://pleng.dev) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Website](https://pleng.dev) / [Docs](https://github.com/mutonby/pleng#readme) / [Repo](https://github.com/mutonby/pleng) |
 | [PostHog LLM Analytics](https://posthog.com) | Agent observability | No | No | No | No | No | No | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Promptfoo](https://www.promptfoo.dev) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.promptfoo.dev) / [Docs](https://www.promptfoo.dev/docs) / [Repo](https://github.com/promptfoo/promptfoo) |
+| [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
 | [Pull Request Labeler (actions/labeler)](https://github.com/marketplace/actions/labeler) | Repo automation tools | Yes | No | No | No | No | No | [Docs](https://github.com/marketplace/actions/labeler) / [Repo](https://github.com/actions/labeler) |
 | [PulseMCP Registry](https://www.pulsemcp.com) | MCP tooling | No | No | No | No | No | Yes | [Website](https://www.pulsemcp.com) / [Docs](https://www.pulsemcp.com/api) |
 | [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/pulumi/agent-skills) |
@@ -294,6 +295,8 @@ This is the complete comparison matrix for all 315 reviewed tools.
 | [Tabby](https://www.tabbyml.com/) | Self-hosted AI dev stacks | Yes | No | Yes | No | Yes | No | [Website](https://www.tabbyml.com/) / [Docs](https://tabby.tabbyml.com/docs/) / [Repo](https://github.com/TabbyML/tabby) |
 | [TabbyAPI](https://github.com/theroyallab/tabbyAPI#readme) | Local LLM developer tools | Yes | No | Yes | No | No | No | [Docs](https://github.com/theroyallab/tabbyAPI#readme) / [Repo](https://github.com/theroyallab/tabbyAPI) |
 | [Tarsier](https://github.com/reworkd/tarsier) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/reworkd/tarsier) |
+| [TestSprite](https://www.testsprite.com) | Test generation agents | No | No | No | Yes | No | Yes | [Website](https://www.testsprite.com) / [Docs](https://docs.testsprite.com) |
+| [TestSprite CLI](https://github.com/TestSprite/testsprite-cli) | Test generation agents | Yes | No | No | Yes | No | No | [Docs](https://github.com/TestSprite/testsprite-cli/blob/main/DOCUMENTATION.md) / [Repo](https://github.com/TestSprite/testsprite-cli) |
 | [Text Generation Inference](https://huggingface.co/docs/text-generation-inference) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Website](https://huggingface.co/docs/text-generation-inference) / [Docs](https://huggingface.co/docs/text-generation-inference/index) / [Repo](https://github.com/huggingface/text-generation-inference) |
 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui#readme) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/oobabooga/text-generation-webui#readme) / [Repo](https://github.com/oobabooga/text-generation-webui) |
 | [Tokenade](https://tokenade.net/en) | Terminal agents | No | Yes | No | Yes | No | Yes | [Website](https://tokenade.net/en) / [Docs](https://github.com/pi-infected/tokenade-npm#readme) / [Repo](https://github.com/pi-infected/tokenade-npm) |

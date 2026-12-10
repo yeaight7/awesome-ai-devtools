@@ -8538,6 +8538,35 @@
     - https://www.promptfoo.dev/docs
     - https://www.promptfoo.dev/docs/integrations/ci-cd/
     - https://www.promptfoo.dev/docs/red-team/
+- slug: propr
+  name: ProPR
+  description: Runs coding agents in parallel with a Docker container and Git worktree per task, turns labeled GitHub issues into PRs, and can attach visual previews.
+  website_url: https://propr.dev/
+  repo_url: https://github.com/integry/propr
+  docs_url: https://docs.propr.dev/
+  categories:
+    - repo-automation-tools
+  tags:
+    - automation
+    - docker
+    - github
+    - mcp
+  interfaces:
+    - cli
+    - github-app
+    - mcp
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-10
+  last_checked: 2026-12-10
+  sources:
+    - https://docs.propr.dev/docs/features/mcp
+    - https://github.com/integry/propr
+    - https://propr.dev/
+    - https://propr.dev/features/visual-previews/
 - slug: pull-request-labeler-actions-labeler
   name: Pull Request Labeler (actions/labeler)
   description: GitHub Action that automatically labels pull requests based on changed file paths or branch names.
@@ -10211,6 +10240,63 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/testcontainers/testcontainers-java
+- slug: testsprite
+  name: TestSprite
+  description: Hosted AI testing agent that generates and runs end-to-end and API tests against a running web app in cloud browsers and returns results to coding agents.
+  website_url: https://www.testsprite.com
+  docs_url: https://docs.testsprite.com
+  categories:
+    - test-generation-agents
+  tags:
+    - agent
+    - browser-automation
+    - cloud
+    - mcp
+    - regression-testing
+    - test-generation
+    - testing
+  interfaces:
+    - cli
+    - mcp
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-09
+  last_checked: 2026-12-09
+  sources:
+    - https://docs.testsprite.com
+    - https://www.npmjs.com/package/@testsprite/testsprite-mcp
+    - https://www.testsprite.com
+    - https://www.testsprite.com/pricing
+- slug: testsprite-cli
+  name: TestSprite CLI
+  description: Open-source CLI that starts TestSprite cloud test runs against a local or deployed app from a terminal, CI, or coding agent; requires a TestSprite API key.
+  website_url: https://github.com/TestSprite/testsprite-cli
+  repo_url: https://github.com/TestSprite/testsprite-cli
+  docs_url: https://github.com/TestSprite/testsprite-cli/blob/main/DOCUMENTATION.md
+  categories:
+    - test-generation-agents
+  tags:
+    - agent-skills
+    - ci
+    - cli
+    - open-source
+    - regression-testing
+    - testing
+  interfaces:
+    - cli
+    - skill-pack
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-09
+  last_checked: 2026-12-09
+  sources:
+    - https://github.com/TestSprite/testsprite-cli
+    - https://www.npmjs.com/package/@testsprite/testsprite-cli
 - slug: text-generation-inference
   name: Text Generation Inference
   description: High-performance Rust and Python server for deploying and serving open-source LLMs via HTTP and gRPC.
