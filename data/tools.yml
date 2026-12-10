@@ -1100,7 +1100,7 @@
     - https://github.com/blazickjp/arxiv-mcp-server
 - slug: astreus
   name: Astreus
-  description: TypeScript framework for AI agents with memory, RAG, graph workflows, sub-agents, MCP and scheduling, supporting Ollama and hosted models.
+  description: TypeScript framework for AI agents with memory, RAG, graph workflows, sub-agents and MCP, supporting Ollama and hosted models.
   website_url: https://astreus.org
   repo_url: https://github.com/astreus-ai/astreus
   categories:

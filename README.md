@@ -531,7 +531,7 @@ Tools that help developers run or integrate local models in coding workflows.
 
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
-| [Astreus](https://astreus.org) | TypeScript framework for AI agents with memory, RAG, graph workflows, sub-agents, MCP and scheduling, supporting Ollama and hosted models. | Framework · Library · Local | [Website](https://astreus.org) / [Repo](https://github.com/astreus-ai/astreus) |
+| [Astreus](https://astreus.org) | TypeScript framework for AI agents with memory, RAG, graph workflows, sub-agents and MCP, supporting Ollama and hosted models. | Framework · Library · Local | [Website](https://astreus.org) / [Repo](https://github.com/astreus-ai/astreus) |
 | [Atomic Agent](https://atomicagent.io) | Local-first CLI and TUI coding agent that runs open-weight models on your machine via llama.cpp, with 56 built-in tools and MCP support. | CLI · MCP · Local | [Website](https://atomicagent.io) / [Docs](https://atomicagent.io/docs) / [Repo](https://github.com/AtomicBot-ai/atomic-agent) |
 | [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ#readme) | Python library for GPTQ weight-only quantization of Transformer language models for efficient local inference. | Library · Local | [Docs](https://github.com/AutoGPTQ/AutoGPTQ#readme) / [Repo](https://github.com/AutoGPTQ/AutoGPTQ) |
 | [ChromaDB](https://www.trychroma.com) | Lightweight vector database and Python library for local embeddings storage and RAG-style similarity search. | API · Library · Local | [Website](https://www.trychroma.com) / [Docs](https://docs.trychroma.com) / [Repo](https://github.com/chroma-core/chroma) |
