@@ -2742,6 +2742,34 @@
   sources:
     - https://docs.continue.dev/
     - https://github.com/continuedev/continue
+- slug: coop
+  name: Coop
+  description: Self-hosted MCP server where several people connect their own AI agents to one project, sharing files, tasks, notes and file-clash warnings.
+  website_url: https://coopwork.ai
+  repo_url: https://github.com/coopwork-ai/coop
+  docs_url: https://github.com/coopwork-ai/coop#readme
+  categories:
+    - mcp-servers
+    - self-hosted-ai-dev-stacks
+  primary_category: mcp-servers
+  tags:
+    - mcp
+    - multi-agent
+    - docker
+    - open-source
+  interfaces:
+    - web
+    - api
+  deployment: self-hosted
+  source_model: open-source
+  license: AGPL-3.0-only
+  curation_status: draft
+  review_notes: "Draft: submitted by the Coop team; sources are the official repo and site."
+  added: 2026-12-10
+  last_checked: 2026-12-10
+  sources:
+    - https://github.com/coopwork-ai/coop
+    - https://coopwork.ai
 - slug: crewai
   name: CrewAI
   description: Python framework for building multi-agent AI crews with role-based agents, tools, and process orchestration.
