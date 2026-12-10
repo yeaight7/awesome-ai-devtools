@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 316 reviewed tools.
+This is the complete comparison matrix for all 317 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -241,6 +241,7 @@ This is the complete comparison matrix for all 316 reviewed tools.
 | [Pleng](https://pleng.dev) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Website](https://pleng.dev) / [Docs](https://github.com/mutonby/pleng#readme) / [Repo](https://github.com/mutonby/pleng) |
 | [PostHog LLM Analytics](https://posthog.com) | Agent observability | No | No | No | No | No | No | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Promptfoo](https://www.promptfoo.dev) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.promptfoo.dev) / [Docs](https://www.promptfoo.dev/docs) / [Repo](https://github.com/promptfoo/promptfoo) |
+| [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
 | [Pull Request Labeler (actions/labeler)](https://github.com/marketplace/actions/labeler) | Repo automation tools | Yes | No | No | No | No | No | [Docs](https://github.com/marketplace/actions/labeler) / [Repo](https://github.com/actions/labeler) |
 | [PulseMCP Registry](https://www.pulsemcp.com) | MCP tooling | No | No | No | No | No | Yes | [Website](https://www.pulsemcp.com) / [Docs](https://www.pulsemcp.com/api) |
 | [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/pulumi/agent-skills) |
