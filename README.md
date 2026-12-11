@@ -287,6 +287,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
+| [500Toolbox MCP](https://www.500toolbox.com/api/mcp) | Hosted MCP server with 30 tools for network, SEO, hashing, PDF and image tasks, free tier of 100 credits a month plus 200 welcome credits. | MCP · Hosted | [Website](https://www.500toolbox.com/api/mcp) / [Docs](https://www.500toolbox.com/api) |
 | [Agent Notifications](https://agent-notifications.com/) | Local notification plugin and MCP server that sends desktop attention and progress alerts from Claude Code and Codex workflows. | CLI · MCP · Skill Pack · Local | [Website](https://agent-notifications.com/) / [Docs](https://github.com/777genius/agent-notifications/blob/main/docs/INSTALLATION.md) / [Repo](https://github.com/777genius/agent-notifications) |
 | [Agent QA](https://vostride.com/docs/agent-qa) | TypeScript QA agent that authors, runs, and repairs natural-language web and mobile tests through a CLI, dashboard, MCP server, and agent skills. | CLI · MCP · Skill Pack · Web · Local | [Website](https://vostride.com/docs/agent-qa) / [Docs](https://vostride.com/docs/agent-qa/quickstart) / [Repo](https://github.com/vostride/agent-qa) |
 | [Alter Ego](https://cloudalterego.cafeboon.com) | Hosted remote MCP server that keeps rules, profile and work history for AI chats as plain files in the user's own cloud storage. | MCP · Hosted | [Website](https://cloudalterego.cafeboon.com) / [Docs](https://cloudalterego.cafeboon.com/docs.html) |
