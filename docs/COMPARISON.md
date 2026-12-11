@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 318 reviewed tools.
+This is the complete comparison matrix for all 319 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -205,6 +205,7 @@ This is the complete comparison matrix for all 318 reviewed tools.
 | [Monocle](https://monocle2ai.org) | Agent observability | Yes | Yes | Yes | No | No | No | [Website](https://monocle2ai.org) / [Docs](https://docs.monocle.sh) / [Repo](https://github.com/monocle2ai/monocle) |
 | [mu](https://github.com/qybaihe/mu) | Coding agents | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/qybaihe/mu/tree/main/docs) / [Repo](https://github.com/qybaihe/mu) |
 | [Muxflow](https://gal064.github.io/muxflow/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://gal064.github.io/muxflow/) / [Docs](https://github.com/gal064/muxflow/blob/main/docs/remote-host.md) / [Repo](https://github.com/gal064/muxflow) |
+| [NeoMundi](https://neomundi.io/) | Agent observability | No | No | No | No | No | No | [Website](https://neomundi.io/) / [Docs](https://github.com/neomundi-io/neomundi-integrations) |
 | [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/vercel/next-devtools-mcp) |
 | [Nosia](https://nosia.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://nosia.ai) / [Docs](https://nosia.ai/readme/) |
 | [Nosia Installer Stack](https://get.nosia.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://get.nosia.ai) / [Docs](https://nosia.ai/readme/) |

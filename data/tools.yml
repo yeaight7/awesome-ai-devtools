@@ -7229,6 +7229,30 @@
     - https://github.com/gal064/muxflow
     - https://github.com/gal064/muxflow/blob/main/docs/remote-host.md
     - https://github.com/gal064/muxflow/blob/main/LICENSE
+- slug: neomundi
+  name: NeoMundi
+  description: Measures AI system behavior during instrumented runs and produces verifiable evidence with measurement versions and evaluator provenance.
+  website_url: https://neomundi.io/
+  docs_url: https://github.com/neomundi-io/neomundi-integrations
+  categories:
+    - agent-observability
+  tags:
+    - agents
+    - api
+    - observability
+  interfaces:
+    - api
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-11
+  last_checked: 2026-12-11
+  sources:
+    - https://github.com/neomundi-io
+    - https://github.com/neomundi-io/neomundi-evidence-gateway
+    - https://github.com/neomundi-io/neomundi-integrations
+    - https://neomundi.io/
 - slug: newrelic-ai-monitoring
   name: New Relic AI Monitoring
   description: Example instruments and quickstarts for sending LLM and agent telemetry into New Relic for tracing and dashboards.
