@@ -25,6 +25,28 @@
   last_checked: 2026-11-27
   sources:
     - https://github.com/DeadInternetStudios/100x-engineer-skill
+- slug: 500toolbox-mcp
+  name: 500Toolbox MCP
+  description: Hosted MCP server with 30 tools for network, SEO, hashing, PDF and image tasks, free tier of 100 credits a month plus 200 welcome credits.
+  website_url: https://www.500toolbox.com/api/mcp
+  docs_url: https://www.500toolbox.com/api
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-12
+  last_checked: 2026-12-12
+  sources:
+    - https://www.500toolbox.com/api/mcp
+    - https://www.500toolbox.com/api
 - slug: action-to-update-github-action-documentation
   name: Action to update GitHub Action documentation
   description: GitHub Action that updates action and workflow documentation files, such as README, from action.yml definitions.
