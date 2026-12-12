@@ -5492,6 +5492,35 @@
     - https://github.com/lavague-ai
     - https://github.com/lavague-ai/LaVague
     - https://sumbits.ai/links/176
+- slug: leevar-battery
+  name: LEEVAR Battery
+  description: Local CLI that grades recorded AI agent transcripts on 18 behavior tests with a judge model you pick, reports NOT TESTED instead of guessing, and explains how to fix failures.
+  website_url: https://github.com/forevercrab321-svg/leevar-battery
+  repo_url: https://github.com/forevercrab321-svg/leevar-battery
+  docs_url: https://github.com/forevercrab321-svg/leevar-battery/blob/main/README.md
+  categories:
+    - agent-evals
+  tags:
+    - agent-evals
+    - ci
+    - evals
+    - llm-evals
+    - local-first
+    - open-source
+    - testing
+  interfaces:
+    - cli
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-12
+  last_checked: 2026-12-12
+  sources:
+    - https://github.com/forevercrab321-svg/leevar-battery
+    - https://github.com/forevercrab321-svg/leevar-battery/blob/main/docs/code-check.md
+    - https://github.com/forevercrab321-svg/leevar-battery/blob/main/LICENSE
+    - https://github.com/forevercrab321-svg/leevar-battery/blob/main/README.md
 - slug: litellm
   name: LiteLLM
   description: LiteLLM OpenTelemetry/Gateway exporter for tracing LLM and agent calls across providers with standardized spans.
