@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>407 tools</code> <code>318 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>408 tools</code> <code>319 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -78,7 +78,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (48) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
+[Agent observability](#agent-observability) (48) · [Agent evals](#agent-evals) (26) · [AI devtools security](#ai-devtools-security) (1)
 
 ### Run locally/self-host
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 318 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 319 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,6 +476,7 @@ Evaluation frameworks and systems for agents, LLM apps, and developer workflows.
 | [LangFair](https://cvs-health.github.io/langfair/) | Python library for use-case level LLM bias and fairness assessment using bring-your-own-prompts workflows. | Framework · Library | [Docs](https://cvs-health.github.io/langfair/) / [Repo](https://github.com/cvs-health/langfair) |
 | [Langfuse](https://langfuse.com/docs) | Open-source LLM engineering platform for observability, tracing, prompt management, datasets, and evaluations. | API · Web · Hybrid | [Docs](https://langfuse.com/docs) / [Repo](https://github.com/langfuse/langfuse) |
 | [LangSmith Evaluations](https://www.langchain.com/langsmith/evaluation) | Hosted evaluation and tracing platform for LLM apps and agents with dataset-based and online eval workflows. | API · Framework · Web | [Website](https://www.langchain.com/langsmith/evaluation) / [Docs](https://docs.smith.langchain.com) |
+| [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) | Local CLI that grades recorded AI agent transcripts on 18 behavior tests with a judge model you pick, reports NOT TESTED instead of guessing, and explains how to fix failures. | CLI · Local | [Docs](https://github.com/forevercrab321-svg/leevar-battery/blob/main/README.md) / [Repo](https://github.com/forevercrab321-svg/leevar-battery) |
 | [LLM Evaluation Framework (Inference-Time)](https://github.com/mmjerge/LLM-Evaluation-Framework) | Research framework implementing multiple inference-time methods to evaluate LLM reliability across reasoning strategies. | Framework · Library | [Repo](https://github.com/mmjerge/LLM-Evaluation-Framework) |
 | [nuclia-eval](https://pypi.org/project/nuclia-eval/) | Python library for evaluating RAG experiences with Nuclia’s REMi models using RAG triad metrics. | Framework · Library | [Website](https://pypi.org/project/nuclia-eval/) / [Repo](https://github.com/nuclia/nuclia-eval) |
 | [Open RAG Eval](https://www.vectara.com/blog/introducing-open-rag-eval-the-open-source-framework-for-comparing-rag-solutions) | Python toolkit from Vectara for evaluating and comparing RAG pipelines using TREC-RAG style metrics. | CLI · Framework · Library | [Website](https://www.vectara.com/blog/introducing-open-rag-eval-the-open-source-framework-for-comparing-rag-solutions) / [Docs](https://docs.vectara.com/docs/hallucination-and-evaluation/open-eval-framework) / [Repo](https://github.com/vectara/open-rag-eval) |
@@ -687,6 +688,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-12: [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery)
 - 2026-12-10: [Muxflow](https://gal064.github.io/muxflow/)
 - 2026-12-10: [ProPR](https://propr.dev/)
 - 2026-12-09: [TestSprite](https://www.testsprite.com)
@@ -694,7 +696,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-08: [Universal Agent Plugins](https://universal-agent-plugins.com/)
 - 2026-12-06: [Free LLM API Hub MCP](https://freellmapihub.com/)
 - 2026-11-29: [Alter Ego](https://cloudalterego.cafeboon.com)
-- 2026-11-29: [Orkas](https://orkas.ai/?source=gh_yeaightdevtools)
 
 ## Needs review
 
