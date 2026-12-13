@@ -2769,6 +2769,36 @@
   sources:
     - https://docs.crewai.com
     - https://github.com/crewAIInc/crewAI
+- slug: ctxflow
+  name: ctxflow.sh
+  description: Records the document, version and chunk behind each AI agent retrieval and flags answers built on stale or deleted sources, using OpenTelemetry SDKs.
+  website_url: https://ctxflow.sh/
+  repo_url: https://github.com/ctxflow-sh/ctxflow-edge
+  docs_url: https://docs.ctxflow.sh/
+  categories:
+    - agent-observability
+  tags:
+    - agents
+    - debugging
+    - observability
+    - opentelemetry
+    - rag
+    - sdk
+    - tracing
+  interfaces:
+    - library
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-13
+  last_checked: 2026-12-13
+  sources:
+    - https://ctxflow.sh/
+    - https://docs.ctxflow.sh/
+    - https://github.com/ctxflow-sh/ctxflow-edge
+    - https://github.com/ctxflow-sh/ctxflow-edge/blob/main/LICENSE
 - slug: cursor
   name: Cursor
   description: AI code editor built around chat, codebase context, agents, rules, MCP, and terminal-assisted development workflows.
