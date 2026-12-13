@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>407 tools</code> <code>318 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>408 tools</code> <code>319 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -86,11 +86,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Automate repo work
 
-[Repo automation tools](#repo-automation-tools) (29) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
+[Repo automation tools](#repo-automation-tools) (30) · [AI code review tools](#ai-code-review-tools) (13) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 318 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 319 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,6 +570,7 @@ AI tools that automate repository checks, changes, pull requests, or maintenance
 | --- | --- | --- | --- |
 | [Amazon Q Developer](https://aws.amazon.com/q/developer/) | AWS coding assistant with IDE, CLI, and GitHub agents for coding, testing, review, and transformations. | CLI · GitHub app · IDE · Hybrid | [Website](https://aws.amazon.com/q/developer/) / [Docs](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html) |
 | [Amp](https://ampcode.com/) | Terminal-centric coding agent with deep codebase context, editor links, and automation-oriented SDK features. | API · CLI · Hybrid | [Website](https://ampcode.com/) / [Docs](https://ampcode.com/manual) |
+| [aops](https://kapilnchauhan77.github.io/aops/) | Routes coding tasks across accounts and CLIs such as Claude Code and Codex, saves progress between attempts, and sends Git diffs to a separate CLI for review. | CLI · Skill Pack · Local | [Website](https://kapilnchauhan77.github.io/aops/) / [Docs](https://github.com/kapilnchauhan77/aops#readme) / [Repo](https://github.com/kapilnchauhan77/aops) |
 | [auto-changelog (cookpete)](https://github.com/cookpete/auto-changelog) | CLI tool that generates a changelog from git tags and commit history for use in release workflows. | CLI · Local | [Repo](https://github.com/cookpete/auto-changelog) |
 | [automerge-action](https://github.com/marketplace/actions/merge-pull-requests-automerge-action) | GitHub Action that automatically merges pull requests labeled for automerge once checks and reviews pass. | GitHub app | [Docs](https://github.com/marketplace/actions/merge-pull-requests-automerge-action) / [Repo](https://github.com/pascalgn/automerge-action) |
 | [Bito AI Code Review Agent](https://bito.ai/product/ai-code-review-agent/) | Repository review agent for GitHub, GitLab, and Bitbucket pull or merge request workflows. | GitHub app · Hosted | [Website](https://bito.ai/product/ai-code-review-agent/) / [Docs](https://docs.bito.ai/ai-code-reviews-in-git/install-run-using-bito-cloud/guide-for-github) |
@@ -606,6 +607,7 @@ AI-assisted tools for reviewing changes, pull requests, and code quality.
 | --- | --- | --- | --- |
 | [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Skill and CLI for Claude Code, Cursor and Codex that checks formal properties and requires recorded review evidence before a run can finish. | CLI · Skill Pack · Local | [Docs](https://github.com/DeadInternetStudios/100x-engineer-skill#readme) / [Repo](https://github.com/DeadInternetStudios/100x-engineer-skill) |
 | [Amazon Q Developer](https://aws.amazon.com/q/developer/) | AWS coding assistant with IDE, CLI, and GitHub agents for coding, testing, review, and transformations. | CLI · GitHub app · IDE · Hybrid | [Website](https://aws.amazon.com/q/developer/) / [Docs](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html) |
+| [aops](https://kapilnchauhan77.github.io/aops/) | Routes coding tasks across accounts and CLIs such as Claude Code and Codex, saves progress between attempts, and sends Git diffs to a separate CLI for review. | CLI · Skill Pack · Local | [Website](https://kapilnchauhan77.github.io/aops/) / [Docs](https://github.com/kapilnchauhan77/aops#readme) / [Repo](https://github.com/kapilnchauhan77/aops) |
 | [Bito AI Code Review Agent](https://bito.ai/product/ai-code-review-agent/) | Repository review agent for GitHub, GitLab, and Bitbucket pull or merge request workflows. | GitHub app · Hosted | [Website](https://bito.ai/product/ai-code-review-agent/) / [Docs](https://docs.bito.ai/ai-code-reviews-in-git/install-run-using-bito-cloud/guide-for-github) |
 | [CodeRabbit](https://coderabbit.ai/) | AI code review agent for pull requests, local IDE review, and terminal-based review workflows. | CLI · GitHub app · IDE · Hybrid | [Website](https://coderabbit.ai/) / [Docs](https://docs.coderabbit.ai/) |
 | [Continue](https://docs.continue.dev/) | Open-source AI code assistant and CLI for IDE agents, source-controlled checks, and customizable development workflows. | CLI · IDE · Hybrid | [Docs](https://docs.continue.dev/) / [Repo](https://github.com/continuedev/continue) |
@@ -687,6 +689,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-13: [aops](https://kapilnchauhan77.github.io/aops/)
 - 2026-12-10: [Muxflow](https://gal064.github.io/muxflow/)
 - 2026-12-10: [ProPR](https://propr.dev/)
 - 2026-12-09: [TestSprite](https://www.testsprite.com)
@@ -694,7 +697,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-08: [Universal Agent Plugins](https://universal-agent-plugins.com/)
 - 2026-12-06: [Free LLM API Hub MCP](https://freellmapihub.com/)
 - 2026-11-29: [Alter Ego](https://cloudalterego.cafeboon.com)
-- 2026-11-29: [Orkas](https://orkas.ai/?source=gh_yeaightdevtools)
 
 ## Needs review
 
