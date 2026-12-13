@@ -5492,6 +5492,29 @@
     - https://github.com/lavague-ai
     - https://github.com/lavague-ai/LaVague
     - https://sumbits.ai/links/176
+- slug: lead-scorer-mcp
+  name: Lead Scorer MCP
+  description: OAuth MCP server for market monitoring, approved LinkedIn scheduling, prospect scoring, and sales opportunity tracking.
+  website_url: https://lead-scorer.com/mcp-server
+  repo_url: https://github.com/nymphar-ai/lead-scorer-plugin
+  docs_url: https://lead-scorer.com/docs/mcp
+  categories:
+    - mcp-servers
+  tags:
+    - mcp
+    - tool-calling
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-13
+  last_checked: 2026-12-13
+  sources:
+    - https://github.com/nymphar-ai/lead-scorer-plugin
+    - https://lead-scorer.com/docs/mcp
+    - https://lead-scorer.com/mcp-server
 - slug: litellm
   name: LiteLLM
   description: LiteLLM OpenTelemetry/Gateway exporter for tracing LLM and agent calls across providers with standardized spans.
