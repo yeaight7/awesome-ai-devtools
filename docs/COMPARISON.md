@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 318 reviewed tools.
+This is the complete comparison matrix for all 319 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -152,6 +152,7 @@ This is the complete comparison matrix for all 318 reviewed tools.
 | [Jan Server](https://jan.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://jan.ai) / [Docs](https://github.com/janhq/server#readme) / [Repo](https://github.com/janhq/server) |
 | [Jules](https://jules.google/) | Coding agents | No | No | No | No | No | No | [Website](https://jules.google/) / [Docs](https://jules.google/docs/) |
 | [Junie](https://www.jetbrains.com/junie/) | Coding agents | No | No | No | Yes | Yes | No | [Website](https://www.jetbrains.com/junie/) / [Docs](https://www.jetbrains.com/help/ai-assistant/junie-agent.html) / [Repo](https://github.com/JetBrains/junie) |
+| [Keenable MCP Server](https://keenable.ai) | MCP servers | No | No | No | No | No | Yes | [Website](https://keenable.ai) / [Docs](https://docs.keenable.ai/mcp-server) / [Repo](https://github.com/keenableai/keenable-mcp) |
 | [Keywords AI](https://keywordsai.co) | Agent observability | No | No | No | No | No | No | [Website](https://keywordsai.co) / [Docs](https://docs.keywordsai.co) |
 | [KoboldCpp](https://koboldcpp.com) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Website](https://koboldcpp.com) / [Docs](https://github.com/LostRuins/koboldcpp/wiki) / [Repo](https://github.com/LostRuins/koboldcpp) |
 | [Kolega Code](https://github.com/kolega-ai/kolega-code) | Coding agents | Yes | Yes | No | Yes | No | No | [Docs](https://kolega-ai.github.io/kolega-code/) / [Repo](https://github.com/kolega-ai/kolega-code) |

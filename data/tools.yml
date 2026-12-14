@@ -5093,6 +5093,31 @@
     - https://github.com/JetBrains/junie
     - https://www.jetbrains.com/help/ai-assistant/junie-agent.html
     - https://www.jetbrains.com/junie/
+- slug: keenable-mcp
+  name: Keenable MCP Server
+  description: Hosted MCP server for web search and page fetch over Keenable's own web index, returning ranked results and pages as clean markdown.
+  website_url: https://keenable.ai
+  repo_url: https://github.com/keenableai/keenable-mcp
+  docs_url: https://docs.keenable.ai/mcp-server
+  categories:
+    - mcp-servers
+  tags:
+    - ai-search
+    - api
+    - mcp
+    - search
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-14
+  last_checked: 2026-12-14
+  sources:
+    - https://docs.keenable.ai/mcp-server
+    - https://github.com/keenableai/keenable-mcp
+    - https://www.npmjs.com/package/@keenable/mcp
 - slug: keywords-ai
   name: Keywords AI
   description: LLM observability platform offering real-time traces, logs, metrics, and quality scores across many models.
