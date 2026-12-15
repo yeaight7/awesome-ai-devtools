@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 320 reviewed tools.
+This is the complete comparison matrix for all 321 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@ This is the complete comparison matrix for all 320 reviewed tools.
 | [Claude Code](https://code.claude.com/docs/en/setup) | Coding agents | No | No | No | Yes | No | Yes | [Docs](https://code.claude.com/docs/en/setup) |
 | [Claude Skills](https://github.com/alirezarezvani/claude-skills) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/alirezarezvani/claude-skills) |
 | [Clawix AI Platform](https://github.com/ClawixAI/clawix#readme) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/ClawixAI/clawix#readme) / [Repo](https://github.com/ClawixAI/clawix) |
+| [ClickHouse Loom](https://loom.clickhouse.com/docs/) | MCP servers | Yes | No | Yes | Yes | No | Yes | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
 | [Cline](https://docs.cline.bot/introduction/overview) | Coding agents | Yes | No | No | Yes | Yes | Yes | [Docs](https://docs.cline.bot/introduction/overview) / [Repo](https://github.com/cline/cline) |
 | [Code2Docs](https://github.com/code2docs-ai) | Documentation agents | Yes | No | No | Yes | No | No | [Docs](https://github.com/code2docs-ai) / [Repo](https://github.com/xKarinSan/Code2Docs) |
 | [CodeRabbit](https://coderabbit.ai/) | AI code review tools | No | No | No | Yes | Yes | No | [Website](https://coderabbit.ai/) / [Docs](https://docs.coderabbit.ai/) |
