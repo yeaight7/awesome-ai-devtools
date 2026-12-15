@@ -8625,6 +8625,31 @@
     - https://www.promptfoo.dev/docs
     - https://www.promptfoo.dev/docs/integrations/ci-cd/
     - https://www.promptfoo.dev/docs/red-team/
+- slug: promptsentinel
+  name: PromptSentinel
+  description: GitHub Action that filters issue and pull request text for possible prompt injection and flags risky use of event text in workflow YAML.
+  website_url: https://github.com/uniqueopensource/PromptSentinel
+  repo_url: https://github.com/uniqueopensource/PromptSentinel
+  docs_url: https://github.com/uniqueopensource/PromptSentinel#readme
+  categories:
+    - ai-devtools-security
+  tags:
+    - ci
+    - github
+    - open-source
+    - security
+  interfaces:
+    - github-app
+  deployment: not specified
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-15
+  last_checked: 2026-12-15
+  sources:
+    - https://github.com/uniqueopensource/PromptSentinel
+    - https://github.com/uniqueopensource/PromptSentinel/blob/main/action.yml
+    - https://github.com/uniqueopensource/PromptSentinel/blob/main/LICENSE
 - slug: propr
   name: ProPR
   description: Runs coding agents in parallel with a Docker container and Git worktree per task, turns labeled GitHub issues into PRs, and can attach visual previews.
