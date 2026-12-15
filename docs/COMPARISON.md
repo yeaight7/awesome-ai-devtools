@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 321 reviewed tools.
+This is the complete comparison matrix for all 322 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -205,6 +205,7 @@ This is the complete comparison matrix for all 321 reviewed tools.
 | [Model Context Protocol Specification Repo](https://modelcontextprotocol.io) | MCP tooling | Yes | No | No | No | No | Yes | [Website](https://modelcontextprotocol.io) / [Repo](https://github.com/modelcontextprotocol/modelcontextprotocol) |
 | [Model Context Protocol TypeScript SDK](https://modelcontextprotocol.io/docs/sdk) | MCP tooling | Yes | No | No | No | No | Yes | [Website](https://modelcontextprotocol.io/docs/sdk) / [Docs](https://www.npmjs.com/package/@modelcontextprotocol/sdk) / [Repo](https://github.com/modelcontextprotocol/typescript-sdk) |
 | [molt](https://solvyx.xyz/work/molt) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://solvyx.xyz/work/molt) / [Repo](https://github.com/solvyxtech/molt) |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
 | [Monocle](https://monocle2ai.org) | Agent observability | Yes | Yes | Yes | No | No | No | [Website](https://monocle2ai.org) / [Docs](https://docs.monocle.sh) / [Repo](https://github.com/monocle2ai/monocle) |
 | [mu](https://github.com/qybaihe/mu) | Coding agents | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/qybaihe/mu/tree/main/docs) / [Repo](https://github.com/qybaihe/mu) |
 | [Muxflow](https://gal064.github.io/muxflow/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://gal064.github.io/muxflow/) / [Docs](https://github.com/gal064/muxflow/blob/main/docs/remote-host.md) / [Repo](https://github.com/gal064/muxflow) |
