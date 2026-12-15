@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 319 reviewed tools.
+This is the complete comparison matrix for all 320 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -142,6 +142,7 @@ This is the complete comparison matrix for all 319 reviewed tools.
 | [Guardrails AI](https://github.com/ShreyaR/guardrails) | Agent evals | Yes | Yes | No | No | No | No | [Docs](https://www.guardrailsai.com) / [Repo](https://github.com/ShreyaR/guardrails) |
 | [Harbor CLI Stack](https://github.com/harbor-ai/harbor#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/harbor-ai/harbor#readme) / [Repo](https://github.com/harbor-ai/harbor) |
 | [Haystack](https://github.com/deepset-ai/haystack) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Docs](https://docs.haystack.deepset.ai) / [Repo](https://github.com/deepset-ai/haystack) |
+| [Health Vietnam MCP](https://healthvietnam.com/en/ai-agent) | MCP servers | Yes | No | No | No | No | Yes | [Website](https://healthvietnam.com/en/ai-agent) / [Docs](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) / [Repo](https://github.com/healthvietnam/healthvietnam.com) |
 | [helderberto/skills](https://github.com/helderberto/skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/helderberto/skills) |
 | [Helicone](https://www.helicone.ai) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://www.helicone.ai) / [Docs](https://docs.helicone.ai) / [Repo](https://github.com/Helicone/helicone) |
 | [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | Browser agents | Yes | No | No | Yes | No | No | [Repo](https://github.com/hyperbrowserai/HyperAgent) |

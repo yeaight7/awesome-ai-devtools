@@ -4733,6 +4733,34 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/deepset-ai/haystack
+- slug: health-vietnam-mcp
+  name: Health Vietnam MCP
+  description: Zero-auth Streamable HTTP MCP server, OpenAPI 3.1 REST API, and 5 SKILL.md agent skills exposing clinical calculators and multilingual health guides.
+  website_url: https://healthvietnam.com/en/ai-agent
+  repo_url: https://github.com/healthvietnam/healthvietnam.com
+  docs_url: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+  categories:
+    - mcp-servers
+  tags:
+    - agent-skills
+    - ai-search
+    - api
+    - datasets
+    - mcp
+    - open-source
+  interfaces:
+    - mcp
+    - skill-pack
+  deployment: hosted
+  source_model: open-source
+  license: CC-BY-4.0
+  curation_status: reviewed
+  added: 2026-12-15
+  last_checked: 2026-12-15
+  sources:
+    - https://github.com/healthvietnam/healthvietnam.com
+    - https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE
+    - https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
 - slug: helderberto-skills
   name: helderberto/skills
   description: Reusable AI agent skills for development workflows including code review, refactoring, TDD, security audit, and git automation.
