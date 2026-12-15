@@ -2330,6 +2330,41 @@
   sources:
     - https://github.com/ClawixAI/clawix
     - https://github.com/ClawixAI/clawix#readme
+- slug: clickhouse-loom
+  name: ClickHouse Loom
+  description: Self-hosted MCP server and HTTP API that gives coding agents shared memory linked to code, a code index, cited document search, decision records and run history.
+  website_url: https://loom.clickhouse.com/docs/
+  repo_url: https://github.com/ClickHouse/loom
+  docs_url: https://loom.clickhouse.com/docs/getting-started/quickstart
+  categories:
+    - mcp-servers
+    - self-hosted-ai-dev-stacks
+  primary_category: mcp-servers
+  tags:
+    - mcp
+    - open-source
+    - rag
+    - repo-analysis
+    - sdk
+    - self-hosted
+  interfaces:
+    - api
+    - cli
+    - library
+    - mcp
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-15
+  last_checked: 2026-12-15
+  sources:
+    - https://github.com/ClickHouse/loom
+    - https://github.com/ClickHouse/loom/blob/main/LICENSE
+    - https://github.com/ClickHouse/loom/blob/main/server.json
+    - https://loom.clickhouse.com/docs/features/integrations/mcp-clients
+    - https://loom.clickhouse.com/docs/getting-started/quickstart
 - slug: cline
   name: Cline
   description: Open-source coding agent for editor workflows with file edits, terminal commands, browser use, and MCP-based tool extension.
