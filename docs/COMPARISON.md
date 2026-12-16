@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 322 reviewed tools.
+This is the complete comparison matrix for all 323 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -299,6 +299,7 @@ This is the complete comparison matrix for all 322 reviewed tools.
 | [Tabby](https://www.tabbyml.com/) | Self-hosted AI dev stacks | Yes | No | Yes | No | Yes | No | [Website](https://www.tabbyml.com/) / [Docs](https://tabby.tabbyml.com/docs/) / [Repo](https://github.com/TabbyML/tabby) |
 | [TabbyAPI](https://github.com/theroyallab/tabbyAPI#readme) | Local LLM developer tools | Yes | No | Yes | No | No | No | [Docs](https://github.com/theroyallab/tabbyAPI#readme) / [Repo](https://github.com/theroyallab/tabbyAPI) |
 | [Tarsier](https://github.com/reworkd/tarsier) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/reworkd/tarsier) |
+| [TestMu Embody](https://www.testmuai.com/embody/) | MCP servers | No | No | No | No | No | Yes | [Website](https://www.testmuai.com/embody/) / [Repo](https://github.com/LambdaTest/embody) |
 | [TestSprite](https://www.testsprite.com) | Test generation agents | No | No | No | Yes | No | Yes | [Website](https://www.testsprite.com) / [Docs](https://docs.testsprite.com) |
 | [TestSprite CLI](https://github.com/TestSprite/testsprite-cli) | Test generation agents | Yes | No | No | Yes | No | No | [Docs](https://github.com/TestSprite/testsprite-cli/blob/main/DOCUMENTATION.md) / [Repo](https://github.com/TestSprite/testsprite-cli) |
 | [Text Generation Inference](https://huggingface.co/docs/text-generation-inference) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Website](https://huggingface.co/docs/text-generation-inference) / [Docs](https://huggingface.co/docs/text-generation-inference/index) / [Repo](https://github.com/huggingface/text-generation-inference) |
