@@ -10373,8 +10373,8 @@
     - skill-pack
   deployment: hosted
   source_model: proprietary
-  license: not specified
-  curation_status: draft
+  license: Apache-2.0
+  curation_status: reviewed
   review_notes: Submitted by a TestMu AI employee. The hosted service is proprietary; the client repository is Apache-2.0.
   added: 2026-12-16
   last_checked: 2026-12-16
