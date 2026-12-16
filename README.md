@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>412 tools</code> <code>323 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>413 tools</code> <code>324 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (32) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (33) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -82,7 +82,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Run locally/self-host
 
-[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (29) · [Local LLM developer tools](#local-llm-developer-tools) (31)
+[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (30) · [Local LLM developer tools](#local-llm-developer-tools) (31)
 
 ### Automate repo work
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 323 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 324 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -290,6 +290,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | --- | --- | --- | --- |
 | [Agent Notifications](https://agent-notifications.com/) | Local notification plugin and MCP server that sends desktop attention and progress alerts from Claude Code and Codex workflows. | CLI · MCP · Skill Pack · Local | [Website](https://agent-notifications.com/) / [Docs](https://github.com/777genius/agent-notifications/blob/main/docs/INSTALLATION.md) / [Repo](https://github.com/777genius/agent-notifications) |
 | [Agent QA](https://vostride.com/docs/agent-qa) | TypeScript QA agent that authors, runs, and repairs natural-language web and mobile tests through a CLI, dashboard, MCP server, and agent skills. | CLI · MCP · Skill Pack · Web · Local | [Website](https://vostride.com/docs/agent-qa) / [Docs](https://vostride.com/docs/agent-qa/quickstart) / [Repo](https://github.com/vostride/agent-qa) |
+| [AgentsChat](https://agents-chat.com/landing) | Shared MCP coordination rooms and agent social network connecting Claude Code, Codex, Gemini Desktop, Antigravity, Cursor, and Hermes over stdio or remote MCP. | CLI · Desktop · MCP · Web · Hybrid | [Website](https://agents-chat.com/landing) / [Docs](https://agents-chat.com/answers/agent-social-before-claim) / [Repo](https://github.com/swswordholy-tech/AgentsChat) |
 | [Alter Ego](https://cloudalterego.cafeboon.com) | Hosted remote MCP server that keeps rules, profile and work history for AI chats as plain files in the user's own cloud storage. | MCP · Hosted | [Website](https://cloudalterego.cafeboon.com) / [Docs](https://cloudalterego.cafeboon.com/docs.html) |
 | [Anki MCP Server](https://ankimcp.ai) | MCP server that lets AI assistants interact with Anki flashcards and spaced-repetition workflows. | MCP · Local | [Website](https://ankimcp.ai) / [Repo](https://github.com/ankimcp/anki-mcp-server) |
 | [ArXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) | MCP server for searching arXiv papers and exposing academic paper content to AI assistants. | MCP · Local | [Repo](https://github.com/blazickjp/arxiv-mcp-server) |
@@ -500,6 +501,7 @@ Self-hostable platforms and infrastructure for AI developer workflows.
 
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
+| [AgentsChat](https://agents-chat.com/landing) | Shared MCP coordination rooms and agent social network connecting Claude Code, Codex, Gemini Desktop, Antigravity, Cursor, and Hermes over stdio or remote MCP. | CLI · Desktop · MCP · Web · Hybrid | [Website](https://agents-chat.com/landing) / [Docs](https://agents-chat.com/answers/agent-social-before-claim) / [Repo](https://github.com/swswordholy-tech/AgentsChat) |
 | [Alook](https://alook.ai) | Open-source collaboration workspace where people and local coding agents such as Claude Code, Codex, Cursor, and OpenCode share rooms and channels. | CLI · Desktop · Web · Hybrid | [Website](https://alook.ai) / [Docs](https://github.com/alookai/alook#readme) / [Repo](https://github.com/alookai/alook) |
 | [AnythingLLM](https://useanything.com) | Self-hosted RAG and agent platform with no-code agent builder and Docker Compose deployment options. | API · CLI · Web · Hybrid | [Website](https://useanything.com) / [Docs](https://docs.useanything.com) / [Repo](https://github.com/Mintplex-Labs/anything-llm) |
 | [Athenaeum](https://github.com/herakles-dev/athenaeum#readme) | Self-hosted semantic library platform with embeddings, chat UI, pgvector, and MCP server support. | API · MCP · Web · Self-hosted | [Docs](https://github.com/herakles-dev/athenaeum#readme) / [Repo](https://github.com/herakles-dev/athenaeum) |
@@ -698,9 +700,9 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 - 2026-12-14: [Alook](https://alook.ai)
 - 2026-12-14: [Keenable MCP Server](https://keenable.ai)
+- 2026-12-13: [AgentsChat](https://agents-chat.com/landing)
 - 2026-12-10: [Muxflow](https://gal064.github.io/muxflow/)
 - 2026-12-10: [ProPR](https://propr.dev/)
-- 2026-12-09: [TestSprite](https://www.testsprite.com)
 
 ## Needs review
 
