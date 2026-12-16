@@ -730,6 +730,35 @@
     - https://github.com/AIGNE-io/aigne-doc-smith
     - https://shyft.ai/skills/aigne-doc-smith
     - https://www.aigne.io
+- slug: alook
+  name: Alook
+  description: Open-source collaboration workspace where people and local coding agents such as Claude Code, Codex, Cursor, and OpenCode share rooms and channels.
+  website_url: https://alook.ai
+  repo_url: https://github.com/alookai/alook
+  docs_url: https://github.com/alookai/alook#readme
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - cli
+    - desktop-app
+    - local-first
+    - multi-agent
+    - open-source
+    - self-hosted
+  interfaces:
+    - cli
+    - desktop
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-14
+  last_checked: 2026-12-14
+  sources:
+    - https://alook.ai
+    - https://github.com/alookai/alook
+    - https://github.com/alookai/alook/blob/main/LICENSE
 - slug: alter-ego
   name: Alter Ego
   description: Hosted remote MCP server that keeps rules, profile and work history for AI chats as plain files in the user's own cloud storage.
@@ -2331,6 +2360,41 @@
   sources:
     - https://github.com/ClawixAI/clawix
     - https://github.com/ClawixAI/clawix#readme
+- slug: clickhouse-loom
+  name: ClickHouse Loom
+  description: Self-hosted MCP server and HTTP API that gives coding agents shared memory linked to code, a code index, cited document search, decision records and run history.
+  website_url: https://loom.clickhouse.com/docs/
+  repo_url: https://github.com/ClickHouse/loom
+  docs_url: https://loom.clickhouse.com/docs/getting-started/quickstart
+  categories:
+    - mcp-servers
+    - self-hosted-ai-dev-stacks
+  primary_category: mcp-servers
+  tags:
+    - mcp
+    - open-source
+    - rag
+    - repo-analysis
+    - sdk
+    - self-hosted
+  interfaces:
+    - api
+    - cli
+    - library
+    - mcp
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-15
+  last_checked: 2026-12-15
+  sources:
+    - https://github.com/ClickHouse/loom
+    - https://github.com/ClickHouse/loom/blob/main/LICENSE
+    - https://github.com/ClickHouse/loom/blob/main/server.json
+    - https://loom.clickhouse.com/docs/features/integrations/mcp-clients
+    - https://loom.clickhouse.com/docs/getting-started/quickstart
 - slug: cline
   name: Cline
   description: Open-source coding agent for editor workflows with file edits, terminal commands, browser use, and MCP-based tool extension.
@@ -5123,6 +5187,31 @@
     - https://github.com/JetBrains/junie
     - https://www.jetbrains.com/help/ai-assistant/junie-agent.html
     - https://www.jetbrains.com/junie/
+- slug: keenable-mcp
+  name: Keenable MCP Server
+  description: Hosted MCP server for web search and page fetch over Keenable's own web index, returning ranked results and pages as clean markdown.
+  website_url: https://keenable.ai
+  repo_url: https://github.com/keenableai/keenable-mcp
+  docs_url: https://docs.keenable.ai/mcp-server
+  categories:
+    - mcp-servers
+  tags:
+    - ai-search
+    - api
+    - mcp
+    - search
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-14
+  last_checked: 2026-12-14
+  sources:
+    - https://docs.keenable.ai/mcp-server
+    - https://github.com/keenableai/keenable-mcp
+    - https://www.npmjs.com/package/@keenable/mcp
 - slug: keywords-ai
   name: Keywords AI
   description: LLM observability platform offering real-time traces, logs, metrics, and quality scores across many models.
@@ -7147,6 +7236,35 @@
   sources:
     - https://github.com/solvyxtech/molt
     - https://solvyx.xyz/work/molt
+- slug: moltskin-browser
+  name: Moltskin Browser
+  description: Chromium desktop browser with isolated profiles and configurable browser fingerprints for testing multi-user flows via a local MCP server, CLI or Playwright.
+  website_url: https://github.com/yushui2022/Moltskin-Browser
+  repo_url: https://github.com/yushui2022/Moltskin-Browser
+  docs_url: https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md
+  categories:
+    - browser-agents
+  tags:
+    - browser-automation
+    - desktop-app
+    - mcp
+    - playwright
+    - testing
+  interfaces:
+    - api
+    - cli
+    - desktop
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-15
+  last_checked: 2026-12-15
+  sources:
+    - https://github.com/yushui2022/Moltskin-Browser
+    - https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md
+    - https://github.com/yushui2022/Moltskin-Browser/blob/main/LICENSE
 - slug: monocle
   name: Monocle
   description: Linux Foundation project providing a framework to trace GenAI app code and agent workflows with minimal code changes.
