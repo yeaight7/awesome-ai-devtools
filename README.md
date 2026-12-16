@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>410 tools</code> <code>321 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>415 tools</code> <code>326 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -70,11 +70,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Build with agents
 
-[Coding agents](#coding-agents) (39) · [Terminal agents](#terminal-agents) (24) · [IDE assistants](#ide-assistants) (17) · [Browser agents](#browser-agents) (25)
+[Coding agents](#coding-agents) (39) · [Terminal agents](#terminal-agents) (24) · [IDE assistants](#ide-assistants) (17) · [Browser agents](#browser-agents) (26)
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (29) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (32) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -82,7 +82,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Run locally/self-host
 
-[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (27) · [Local LLM developer tools](#local-llm-developer-tools) (33)
+[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (29) · [Local LLM developer tools](#local-llm-developer-tools) (33)
 
 ### Automate repo work
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 321 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 326 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,9 +125,11 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [vLLM](https://vllm.ai) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Website](https://vllm.ai) / [Docs](https://docs.vllm.ai/en/stable/serving/openai_compatible_server.html) / [Repo](https://github.com/vllm-project/vllm) |
 | [Athenaeum](https://github.com/herakles-dev/athenaeum#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | No | No | Yes | [Docs](https://github.com/herakles-dev/athenaeum#readme) / [Repo](https://github.com/herakles-dev/athenaeum) |
 | [Agent Notifications](https://agent-notifications.com/) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Website](https://agent-notifications.com/) / [Docs](https://github.com/777genius/agent-notifications/blob/main/docs/INSTALLATION.md) / [Repo](https://github.com/777genius/agent-notifications) |
+| [Alook](https://alook.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://alook.ai) / [Docs](https://github.com/alookai/alook#readme) / [Repo](https://github.com/alookai/alook) |
 | [Atomic Agent](https://atomicagent.io) | Terminal agents | Yes | Yes | No | Yes | No | Yes | [Website](https://atomicagent.io) / [Docs](https://atomicagent.io/docs) / [Repo](https://github.com/AtomicBot-ai/atomic-agent) |
 | [ax](https://github.com/Necmttn/ax) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Necmttn/ax) |
 | [behave](https://github.com/emirmrkaljevic/behave) | Test generation agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/emirmrkaljevic/behave/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/behave) |
+| [ClickHouse Loom](https://loom.clickhouse.com/docs/) | MCP servers | Yes | No | Yes | Yes | No | Yes | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
 | [Gemini CLI](https://developers.google.com/gemini-code-assist/docs/gemini-cli) | Coding agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://developers.google.com/gemini-code-assist/docs/gemini-cli) / [Repo](https://github.com/google-gemini/gemini-cli) |
 | [Goose](https://goose-docs.ai/) | Coding agents | Yes | Yes | No | Yes | No | Yes | [Website](https://goose-docs.ai/) / [Docs](https://goose-docs.ai/docs/quickstart/) / [Repo](https://github.com/aaif-goose/goose) |
 | [Harbor CLI Stack](https://github.com/harbor-ai/harbor#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/harbor-ai/harbor#readme) / [Repo](https://github.com/harbor-ai/harbor) |
@@ -139,11 +141,9 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
 | [mcp-cli (wong2)](https://www.npmjs.com/package/@wong2/mcp-cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Website](https://www.npmjs.com/package/@wong2/mcp-cli) / [Repo](https://github.com/wong2/mcp-cli) |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 | [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
-| [Redis + Ollama RAG Stack](https://github.com/TtheBC01/redis-ollama-RAG#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/TtheBC01/redis-ollama-RAG#readme) / [Repo](https://github.com/TtheBC01/redis-ollama-RAG) |
-| [Ruflo](https://github.com/ruvnet/ruflo) | Coding agents | Yes | No | Yes | Yes | No | Yes | [Docs](https://github.com/ruvnet/ruflo#readme) / [Repo](https://github.com/ruvnet/ruflo) |
-| [SandBase CLI](https://github.com/sandbaseai/cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/sandbaseai/cli#readme) / [Repo](https://github.com/sandbaseai/cli) |
 
 <p align="center"><img src="assets/awesome-ai-devtools-social-preview.gif" alt="Awesome AI Devtools ecosystem map" width="100%"></p>
 
@@ -273,6 +273,7 @@ Tools that can inspect, drive, or test browser-based developer workflows.
 | [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | TypeScript SDK and CLI that layers AI commands like page.ai and executeTask on top of Playwright for intelligent browser automation. | CLI · Library | [Repo](https://github.com/hyperbrowserai/HyperAgent) |
 | [Komos](https://www.komos.ai/browser-automation-tools) | Hosted browser automation platform for reusable AI tasks that drive websites, call APIs, process files, and run operations workflows. | API · Browser · Web · Hybrid | [Website](https://www.komos.ai/browser-automation-tools) / [Docs](https://docs.komos.ai/) |
 | [LaVague](https://github.com/lavague-ai/LaVague) | Large Action Model framework that turns natural language instructions into Selenium-based browser interactions for AI web agents. | Framework · Library | [Repo](https://github.com/lavague-ai/LaVague) |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Chromium desktop browser with isolated profiles and configurable browser fingerprints for testing multi-user flows via a local MCP server, CLI or Playwright. | API · CLI · Desktop · MCP · Local | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
 | [OpenAgents Web Agent](https://openagents.org) | Web Agent inside the OpenAgents platform that performs autonomous web browsing with open-source code and UI for real-world tasks. | Framework · Web | [Website](https://openagents.org) / [Repo](https://github.com/xlang-ai/openagents) |
 | [OpenAI Computer Use](https://developers.openai.com) | OpenAI API capability that lets models operate software through the UI, including navigating and interacting with browser windows. | API · Hosted | [Website](https://developers.openai.com) / [Docs](https://developers.openai.com/api/docs/guides/tools-computer-use) |
 | [Skyvern](https://pypi.org/project/skyvern/0.1.70/) | AI browser automation framework that uses LLMs and computer vision to automate multi-step workflows across websites via an API and SDK. | API · Library · Hybrid | [Docs](https://pypi.org/project/skyvern/0.1.70/) / [Repo](https://github.com/Skyvern-AI/skyvern) |
@@ -297,6 +298,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [behave](https://github.com/emirmrkaljevic/behave) | CLI and MCP server that records a command-line tool as a black box (cases generated from --help and the man page) and diffs a rewrite or refactor against that recording. | CLI · MCP · Local | [Docs](https://github.com/emirmrkaljevic/behave/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/behave) |
 | [Browserbase MCP Server](https://browserbase.com) | MCP server that lets AI agents control cloud browsers through Browserbase and Stagehand. | MCP · Hybrid | [Website](https://browserbase.com) / [Repo](https://github.com/browserbase/mcp-server-browserbase) |
 | [Chrome DevTools MCP](https://developer.chrome.com/blog/chrome-devtools-mcp) | MCP server that gives AI agents Chrome DevTools debugging capabilities for web applications. | MCP · Local | [Docs](https://developer.chrome.com/blog/chrome-devtools-mcp) / [Repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| [ClickHouse Loom](https://loom.clickhouse.com/docs/) | Self-hosted MCP server and HTTP API that gives coding agents shared memory linked to code, a code index, cited document search, decision records and run history. | API · CLI · Library · MCP · Web · Self-hosted | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
 | [Concord](https://getconcord.ai) | MCP server and CLI that lets coding agents such as Claude Code, Codex, Cursor and Gemini CLI message each other, claim work, share task memory and hand off. | CLI · MCP · Hybrid | [Website](https://getconcord.ai) / [Repo](https://github.com/Get-Concord-AI/concord-mcp) |
 | [Context7 MCP Server](https://context7.com) | MCP server for retrieving up-to-date library documentation and code examples for AI coding assistants. | MCP · Hybrid | [Website](https://context7.com) / [Repo](https://github.com/upstash/context7) |
 | [e2b-mcp](https://e2b.dev) | CLI and API for running MCP servers inside isolated E2B cloud sandboxes. | CLI · Hosted | [Website](https://e2b.dev) / [Repo](https://github.com/cased/e2b-mcp) |
@@ -304,6 +306,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [Free LLM API Hub MCP](https://freellmapihub.com/) | MCP server over a dated, sourced dataset of free-tier LLM APIs; it searches providers, checks entry freshness and returns OpenAI-client configs. | MCP · Local | [Website](https://freellmapihub.com/) / [Docs](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) / [Repo](https://github.com/pacocartones/free-llm-api-hub) |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official GitHub MCP server for repository access, issues, pull requests, code analysis, and workflow automation. | MCP · Hybrid | [Repo](https://github.com/github/github-mcp-server) |
 | [Google MCP Servers](https://github.com/google/mcp) | Collection of Google MCP servers for Google Cloud services such as BigQuery, Maps, Cloud SQL, and Cloud Storage. | MCP · Hosted | [Repo](https://github.com/google/mcp) |
+| [Keenable MCP Server](https://keenable.ai) | Hosted MCP server for web search and page fetch over Keenable's own web index, returning ranked results and pages as clean markdown. | MCP · Hosted | [Website](https://keenable.ai) / [Docs](https://docs.keenable.ai/mcp-server) / [Repo](https://github.com/keenableai/keenable-mcp) |
 | [LogNorm](https://lognorm.com) | Hosted MCP server that hands a site's SEO and AI-visibility backlog (audits, fixes, content drafts) to coding agents. | MCP · Hosted | [Website](https://lognorm.com) / [Docs](https://lognorm.com/docs/agents) / [Repo](https://github.com/lognorm/lognorm-mcp) |
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | CLI tool for packaging local MCP servers into installable .mcpb files. | CLI · Local | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
 | [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) | MCP server for exposing Next.js development tools and diagnostics to coding agents. | MCP · Local | [Repo](https://github.com/vercel/next-devtools-mcp) |
@@ -315,6 +318,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [Sandscale](https://sandscale.dev) | Hosted Firecracker microVM sandboxes for AI coding agents, one per run, with a remote MCP server, REST API, SDK and CLI, plus policy controls, approvals and an audit log. | API · CLI · Library · MCP · Hosted | [Website](https://sandscale.dev) / [Docs](https://sandscale.dev/docs) |
 | [ServiceGraph MCP](https://github.com/servicegraph/mcp-server) | MCP server for exposing observability data such as service metrics and logs to AI agents. | MCP · Hosted | [Repo](https://github.com/servicegraph/mcp-server) |
 | [Supabase MCP Server](https://github.com/supabase-community/supabase-mcp) | Official Supabase MCP server for connecting AI assistants to Supabase projects and database operations. | MCP · Hosted | [Repo](https://github.com/supabase-community/supabase-mcp) |
+| [TestMu Embody](https://www.testmuai.com/embody/) | Hosted MCP server that leases macOS, Linux, iOS Simulator, Android emulator and real phone machines to AI coding agents. | MCP · Skill Pack · Hosted | [Website](https://www.testmuai.com/embody/) / [Repo](https://github.com/LambdaTest/embody) |
 | [UIZZE](https://uizze.com) | UI reference platform and agent skill providing web and iOS screen patterns, design contracts, and finish-gate reviews for coding agents. | MCP · Skill Pack · Web · Hosted | [Website](https://uizze.com) / [Docs](https://uizze.com/docs) |
 | [usb-rea](https://github.com/emirmrkaljevic/usb-rea) | CLI and MCP server that infers a USB device protocol from captured vendor-app traffic and generates a Python/libusb driver for Linux. | CLI · MCP · Local | [Docs](https://github.com/emirmrkaljevic/usb-rea/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/usb-rea) |
 
@@ -497,9 +501,11 @@ Self-hostable platforms and infrastructure for AI developer workflows.
 
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
+| [Alook](https://alook.ai) | Open-source collaboration workspace where people and local coding agents such as Claude Code, Codex, Cursor, and OpenCode share rooms and channels. | CLI · Desktop · Web · Hybrid | [Website](https://alook.ai) / [Docs](https://github.com/alookai/alook#readme) / [Repo](https://github.com/alookai/alook) |
 | [AnythingLLM](https://useanything.com) | Self-hosted RAG and agent platform with no-code agent builder and Docker Compose deployment options. | API · CLI · Web · Hybrid | [Website](https://useanything.com) / [Docs](https://docs.useanything.com) / [Repo](https://github.com/Mintplex-Labs/anything-llm) |
 | [Athenaeum](https://github.com/herakles-dev/athenaeum#readme) | Self-hosted semantic library platform with embeddings, chat UI, pgvector, and MCP server support. | API · MCP · Web · Self-hosted | [Docs](https://github.com/herakles-dev/athenaeum#readme) / [Repo](https://github.com/herakles-dev/athenaeum) |
 | [Clawix AI Platform](https://github.com/ClawixAI/clawix#readme) | Open-source, self-hosted multi-agent AI orchestration platform running agents in isolated Docker containers. | CLI · Web · Self-hosted | [Docs](https://github.com/ClawixAI/clawix#readme) / [Repo](https://github.com/ClawixAI/clawix) |
+| [ClickHouse Loom](https://loom.clickhouse.com/docs/) | Self-hosted MCP server and HTTP API that gives coding agents shared memory linked to code, a code index, cited document search, decision records and run history. | API · CLI · Library · MCP · Web · Self-hosted | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
 | [DevBox AI Dev Stack](https://github.com/gl0bal01/devbox#readme) | Zero-trust dev environment repository including an AI dev stack installer for Docker-based tools on a VPS. | CLI · Self-hosted | [Docs](https://github.com/gl0bal01/devbox#readme) / [Repo](https://github.com/gl0bal01/devbox) |
 | [Dify](https://dify.ai) | Open-source LLMOps platform with visual studio for chatbots, workflows, agents, and RAG that supports self-hosted deployment. | API · Web · Hybrid | [Website](https://dify.ai) / [Docs](https://docs.dify.ai) / [Repo](https://github.com/langgenius/dify) |
 | [Gateway From Scratch](https://github.com/yingsuan-ai/gateway-from-scratch) | A minimal OpenAI-compatible API gateway teaching scaffold with multi-provider fallback, written in Node.js for learning gateway internals. | API · Template · Self-hosted | [Docs](https://github.com/yingsuan-ai/gateway-from-scratch/blob/main/docs/architecture.md) / [Repo](https://github.com/yingsuan-ai/gateway-from-scratch) |
@@ -690,14 +696,14 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
+- 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
+- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
+- 2026-12-14: [Alook](https://alook.ai)
+- 2026-12-14: [Keenable MCP Server](https://keenable.ai)
 - 2026-12-10: [Astreus](https://astreus.org)
 - 2026-12-10: [Forgetless](https://forgetless.org)
 - 2026-12-10: [Muxflow](https://gal064.github.io/muxflow/)
-- 2026-12-10: [ProPR](https://propr.dev/)
-- 2026-12-10: [PzzaCode](https://code.pzza.works)
-- 2026-12-09: [TestSprite](https://www.testsprite.com)
-- 2026-12-09: [TestSprite CLI](https://github.com/TestSprite/testsprite-cli)
-- 2026-12-08: [Universal Agent Plugins](https://universal-agent-plugins.com/)
 
 ## Needs review
 
