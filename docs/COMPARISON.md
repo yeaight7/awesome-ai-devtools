@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 322 reviewed tools.
+This is the complete comparison matrix for all 323 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -36,6 +36,7 @@ This is the complete comparison matrix for all 322 reviewed tools.
 | [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | Agent skill packs | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/anthropics/knowledge-work-plugins) |
 | [Anthropic Skills](https://github.com/anthropics/skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/anthropics/skills) |
 | [AnythingLLM](https://useanything.com) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://useanything.com) / [Docs](https://docs.useanything.com) / [Repo](https://github.com/Mintplex-Labs/anything-llm) |
+| [aops](https://kapilnchauhan77.github.io/aops/) | Repo automation tools | Yes | Yes | No | Yes | No | No | [Website](https://kapilnchauhan77.github.io/aops/) / [Docs](https://github.com/kapilnchauhan77/aops#readme) / [Repo](https://github.com/kapilnchauhan77/aops) |
 | [Arize AX](https://arize.com/ai-agents/agent-observability/) | Agent observability | No | No | No | No | No | No | [Website](https://arize.com/ai-agents/agent-observability/) / [Docs](https://arize.com/docs/ax/observe/quickstart-llm) |
 | [Arize Phoenix](https://arize.com/phoenix) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://arize.com/phoenix) / [Docs](https://arize.com/docs/phoenix) / [Repo](https://github.com/arize-ai/phoenix) |
 | [ArXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/blazickjp/arxiv-mcp-server) |
