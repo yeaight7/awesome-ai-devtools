@@ -997,6 +997,31 @@
   last_checked: 2026-05-07
   sources:
     - https://github.com/anthropics/skills
+- slug: anyshare
+  name: AnyShare
+  description: Hosted service and remote MCP server that turns a file, folder or zip into a shareable page for people and AI coding agents.
+  website_url: https://anyshare.ai
+  docs_url: https://anyshare.ai/docs
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - mcp
+    - publishing
+  interfaces:
+    - api
+    - cli
+    - mcp
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://anyshare.ai
+    - https://anyshare.ai/docs
 - slug: anythingllm
   name: AnythingLLM
   description: Self-hosted RAG and agent platform with no-code agent builder and Docker Compose deployment options.
