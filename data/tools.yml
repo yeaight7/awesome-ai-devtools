@@ -3353,6 +3353,29 @@
   sources:
     - https://devin.ai/
     - https://docs.devin.ai/es/get-started/devin-intro
+- slug: diff-vet
+  name: diff-vet
+  description: Node CLI and GitHub Action that reviews both sides of a git diff for guards, validation, error handling and test assertions that AI coding tools removed.
+  website_url: https://github.com/angleCompany/diff-vet
+  repo_url: https://github.com/angleCompany/diff-vet
+  docs_url: https://github.com/angleCompany/diff-vet#readme
+  categories:
+    - ai-code-review-tools
+  primary_category: ai-code-review-tools
+  tags:
+    - cli
+    - code-review
+    - open-source
+  interfaces:
+    - cli
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-18
+  last_checked: 2026-12-18
+  sources:
+    - https://github.com/angleCompany/diff-vet
 - slug: diffblue-cover-community
   name: Diffblue Cover Community
   description: Java-focused AI unit test generator that integrates with Maven/Gradle and can run in CI pipelines.
