@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>412 tools</code> <code>323 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>413 tools</code> <code>324 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -78,7 +78,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (48) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
+[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (26) · [AI devtools security](#ai-devtools-security) (1)
 
 ### Run locally/self-host
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 323 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 324 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -416,6 +416,7 @@ Tools for tracing, monitoring, and debugging agent or LLM application behavior.
 | [Agent Island](https://agent-island.dev) | Local desktop companion that shows quota, cost, and live session state for Claude Code, Codex, Antigravity, Grok, and Cursor in the macOS notch or Windows tray. | Desktop · Local | [Website](https://agent-island.dev) / [Repo](https://github.com/tristan666666/agent-island) |
 | [agent-watch](https://github.com/soul-sol/agent-watch) | POSIX shell scripts that classify background coding-agent runs and distinguish transport failures from credential failures before launch. | CLI · Local | [Docs](https://github.com/soul-sol/agent-watch#readme) / [Repo](https://github.com/soul-sol/agent-watch) |
 | [agenttrace](https://luoyuctl.github.io/agenttrace/) | Local CLI/TUI that turns AI coding agent session logs into cost, token, latency, failure, and health reports. | CLI · Local | [Website](https://luoyuctl.github.io/agenttrace/) / [Docs](https://github.com/luoyuctl/agenttrace#readme) / [Repo](https://github.com/luoyuctl/agenttrace) |
+| [Agnost AI](https://agnost.ai) | Hosted evals for AI agents in production that judge every conversation with plain-English checks and turn failures into eval datasets run in CI. | API · Web · Hosted | [Website](https://agnost.ai) / [Docs](https://docs.agnost.ai) |
 | [Amazon CloudWatch GenAI Observability](https://aws.amazon.com/cloudwatch/) | CloudWatch capabilities for monitoring and tracing generative AI agents, workloads, and quality metrics on AWS. | API · Web · Hosted | [Website](https://aws.amazon.com/cloudwatch/) / [Docs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html) / [Repo](https://github.com/aws-samples/sample-amazon-cloudwatch-generative-ai-observability) |
 | [Arize AX](https://arize.com/ai-agents/agent-observability/) | Commercial agent and LLM observability platform built on Phoenix for tracing, evaluation, and monitoring production AI systems. | API · Web · Hosted | [Website](https://arize.com/ai-agents/agent-observability/) / [Docs](https://arize.com/docs/ax/observe/quickstart-llm) |
 | [Arize Phoenix](https://arize.com/phoenix) | Open-source AI observability platform with tracing, evals, datasets, and experiments for LLM, agent, and RAG systems. | API · Web · Self-hosted | [Website](https://arize.com/phoenix) / [Docs](https://arize.com/docs/phoenix) / [Repo](https://github.com/arize-ai/phoenix) |
@@ -470,6 +471,7 @@ Evaluation frameworks and systems for agents, LLM apps, and developer workflows.
 | --- | --- | --- | --- |
 | [Agent Eval Framework](https://github.com/goker/agent-eval-framework) | Python package for production-grade evaluation and continuous improvement of AI agents across multiple quality dimensions. | Framework · Library | [Repo](https://github.com/goker/agent-eval-framework) |
 | [Agentic Security](https://github.com/msoedov/agentic_security) | Open-source vulnerability scanner and red-teaming kit for LLM agents and workflows focused on security evaluation. | CLI · Framework · Library | [Repo](https://github.com/msoedov/agentic_security) |
+| [Agnost AI](https://agnost.ai) | Hosted evals for AI agents in production that judge every conversation with plain-English checks and turn failures into eval datasets run in CI. | API · Web · Hosted | [Website](https://agnost.ai) / [Docs](https://docs.agnost.ai) |
 | [Async Labs LLM Eval (PHP)](https://github.com/Aysnc-Labs/llm-eval) | PHP package for evaluating LLM outputs to test prompts and validate responses in PHP applications. | Framework · Library | [Repo](https://github.com/Aysnc-Labs/llm-eval) |
 | [AWS Agent Evaluation](https://awslabs.github.io/agent-evaluation/) | Generative AI-powered framework from AWS Labs to test virtual agents via multi-turn conversations and CI-friendly workflows. | CLI · Framework · Library | [Docs](https://awslabs.github.io/agent-evaluation/) / [Repo](https://github.com/awslabs/agent-evaluation) |
 | [cap-evolve](https://skillberry-ai.github.io/cap-evolve/) | Optimizes an agent's prompts, tool code, and skills from failed evaluation traces, gated by a held-out significance test. | CLI · Framework · Skill Pack · Local | [Docs](https://skillberry-ai.github.io/cap-evolve/) / [Repo](https://github.com/skillberry-ai/cap-evolve) |
@@ -693,6 +695,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-17: [Agnost AI](https://agnost.ai)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
 - 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
@@ -700,7 +703,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-14: [Keenable MCP Server](https://keenable.ai)
 - 2026-12-10: [Muxflow](https://gal064.github.io/muxflow/)
 - 2026-12-10: [ProPR](https://propr.dev/)
-- 2026-12-09: [TestSprite](https://www.testsprite.com)
 
 ## Needs review
 

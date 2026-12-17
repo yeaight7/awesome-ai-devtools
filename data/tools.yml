@@ -537,6 +537,35 @@
   sources:
     - https://github.com/luoyuctl/agenttrace
     - https://luoyuctl.github.io/agenttrace/
+- slug: agnost-ai
+  name: Agnost AI
+  description: Hosted evals for AI agents in production that judge every conversation with plain-English checks and turn failures into eval datasets run in CI.
+  website_url: https://agnost.ai
+  docs_url: https://docs.agnost.ai
+  categories:
+    - agent-evals
+    - agent-observability
+  primary_category: agent-observability
+  tags:
+    - ci
+    - evals
+    - llm-apps
+    - observability
+    - opentelemetry
+  interfaces:
+    - api
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://agnost.ai
+    - https://agnost.ai/pricing/
+    - https://docs.agnost.ai/experiments
+    - https://docs.agnost.ai/online-evals
 - slug: ai-document-creator
   name: AI Document Creator
   description: GitHub app that auto-generates and updates multi-level repository documentation via pull requests.
