@@ -1059,7 +1059,7 @@
   sources:
     - https://github.com/vishalbg02/AppWeft
     - https://github.com/vishalbg02/AppWeft/releases/tag/v0.4.1
-    - https://pypi.org/project/appweft/0.4.1/
+    - https://pypi.org/project/appweft/
     - https://www.npmjs.com/package/appweft/v/0.4.1
 - slug: arize-ax
   name: Arize AX
