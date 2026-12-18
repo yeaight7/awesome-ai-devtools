@@ -1058,9 +1058,9 @@
   last_checked: 2026-12-18
   sources:
     - https://github.com/vishalbg02/AppWeft
-    - https://github.com/vishalbg02/AppWeft/releases/tag/v0.4.1
+    - https://github.com/vishalbg02/AppWeft/releases/latest
     - https://pypi.org/project/appweft/
-    - https://www.npmjs.com/package/appweft/v/0.4.1
+    - https://www.npmjs.com/package/appweft
 - slug: arize-ax
   name: Arize AX
   description: Commercial agent and LLM observability platform built on Phoenix for tracing, evaluation, and monitoring production AI systems.
