@@ -10529,6 +10529,34 @@
     - https://github.com/pi-infected/tokenade-npm
     - https://tokenade.net/en
     - https://www.npmjs.com/package/@tokenade/cli
+- slug: traceroot
+  name: traceroot
+  description: Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, grouping repeated failures, and running evals.
+  website_url: https://traceroot.ai
+  repo_url: https://github.com/traceroot-ai/traceroot
+  docs_url: https://traceroot.ai/docs
+  categories:
+    - agent-observability
+  tags:
+    - agents
+    - evals
+    - monitoring
+    - observability
+    - open-source
+    - opentelemetry
+    - self-hosted
+    - tracing
+  interfaces:
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-18
+  last_checked: 2026-12-18
+  sources:
+    - https://github.com/traceroot-ai/traceroot
+    - https://traceroot.ai/docs
 - slug: tree-ring-memory
   name: Tree Ring Memory
   description: Local-first Rust CLI/TUI for agent memory lifecycle with SQLite/FTS recall, audit, forgetting, and source-linked evidence.
