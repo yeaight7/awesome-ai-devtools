@@ -3760,6 +3760,32 @@
     - https://docs.ellipsis.dev/features/code-review
     - https://docs.ellipsis.dev/introduction
     - https://www.ellipsis.dev/
+- slug: enhanciar
+  name: Enhanciar
+  description: Hosted pull-request review with codebase context, plus an MCP server for cited answers from team tools and code.
+  website_url: https://enhanciar.in/
+  repo_url: https://github.com/enhanciar/enhanciar-mcp
+  docs_url: https://enhanciar.in/mcp
+  categories:
+    - ai-code-review-tools
+    - mcp-servers
+  primary_category: ai-code-review-tools
+  tags:
+    - code-review
+    - mcp
+    - pull-requests
+  interfaces:
+    - mcp
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-19
+  last_checked: 2026-12-19
+  sources:
+    - https://enhanciar.in/
+    - https://enhanciar.in/mcp
 - slug: everything-claude-code
   name: Everything Claude Code
   description: Agent harness performance system with skills, hooks, MCP configs, memory optimization, and cross-harness workflows.
