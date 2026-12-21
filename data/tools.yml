@@ -9754,6 +9754,31 @@
   sources:
     - https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/
     - https://github.com/n8n-io/self-hosted-ai-starter-kit
+- slug: selvedge
+  name: Selvedge
+  description: Local MCP server and CLI for recording coding decisions, rationale, and rejected approaches in SQLite and retrieving them in later sessions.
+  website_url: https://selvedge.sh/
+  repo_url: https://github.com/masondelan/selvedge
+  categories:
+    - mcp-servers
+  tags:
+    - local-first
+    - mcp
+    - open-source
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: draft
+  review_notes: Maintainer submission with verified first-party sources; awaiting catalog review.
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://pypi.org/project/selvedge/0.3.20/
+    - https://selvedge.sh/guides/evaluate-decision-memory/#try-the-offline-decision-lab
+    - https://selvedge.sh/project/faq/
 - slug: semantic-release
   name: semantic-release
   description: CLI tool that automates semantic versioning, changelog generation, tagging, and publishing from commit history.
