@@ -6219,6 +6219,32 @@
     - https://docs.lunary.ai
     - https://github.com/lunary-ai/lunary
     - https://lunary.ai
+- slug: maestro-mcp
+  name: Maestro MCP
+  description: MCP adapter that turns a product demo brief into a narrated, captioned video and lets coding agents retrieve the render by task ID.
+  website_url: https://github.com/AceDataCloud/MaestroMCP
+  repo_url: https://github.com/AceDataCloud/MaestroMCP
+  docs_url: https://docs.acedata.cloud/en/mcp/maestro
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - mcp
+    - workflow-automation
+  interfaces:
+    - mcp
+  deployment: hybrid
+  source_model: open-source
+  license: MIT
+  curation_status: draft
+  review_notes: Submitted by the Ace Data Cloud team that maintains the MIT adapter; local and hosted connections use a metered video API.
+  added: 2026-12-21
+  last_checked: 2026-12-21
+  sources:
+    - https://docs.acedata.cloud/en/mcp/maestro
+    - https://github.com/AceDataCloud/MaestroMCP/blob/main/LICENSE
+    - https://github.com/AceDataCloud/MaestroMCP/releases/tag/v2026.12.15.0
+    - https://maestro.mcp.acedata.cloud/.well-known/mcp/server-card.json
 - slug: magnolia-mcp-framework
   name: Magnolia MCP Framework
   description: Forked TypeScript MCP framework adding features on top of mcp-framework for building MCP servers.
