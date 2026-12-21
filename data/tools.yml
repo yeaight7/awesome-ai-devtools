@@ -4229,6 +4229,29 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/marketplace/actions/generate-ai-documentation
+- slug: getyoutubetranscript-mcp
+  name: GetYouTubeTranscript MCP
+  description: Hosted remote MCP server that gives AI assistants YouTube transcripts, video search, and channel and playlist data through one URL.
+  website_url: https://getyoutubetranscript.com/youtube-mcp-server
+  repo_url: https://github.com/tubeagentkit/youtube-mcp
+  docs_url: https://getyoutubetranscript.com/docs
+  categories:
+    - mcp-servers
+  tags:
+    - data-extraction
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-19
+  last_checked: 2026-12-19
+  sources:
+    - https://getyoutubetranscript.com/docs
+    - https://getyoutubetranscript.com/youtube-mcp-server
 - slug: git-housekeeper
   name: git-housekeeper
   description: Node-based CLI utility that reviews remote branches, helps decide which to keep, and batch-deletes unused ones.

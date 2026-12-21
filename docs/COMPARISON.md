@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 325 reviewed tools.
+This is the complete comparison matrix for all 326 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -128,6 +128,7 @@ This is the complete comparison matrix for all 325 reviewed tools.
 | [Gateway From Scratch](https://github.com/yingsuan-ai/gateway-from-scratch) | Self-hosted AI dev stacks | Yes | No | Yes | No | No | No | [Docs](https://github.com/yingsuan-ai/gateway-from-scratch/blob/main/docs/architecture.md) / [Repo](https://github.com/yingsuan-ai/gateway-from-scratch) |
 | [Gemini CLI](https://developers.google.com/gemini-code-assist/docs/gemini-cli) | Coding agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://developers.google.com/gemini-code-assist/docs/gemini-cli) / [Repo](https://github.com/google-gemini/gemini-cli) |
 | [Gemini Code Assist](https://developers.google.com/gemini-code-assist) | Coding agents | No | No | No | No | Yes | No | [Website](https://developers.google.com/gemini-code-assist) / [Docs](https://developers.google.com/gemini-code-assist/docs/overview) |
+| [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server) | MCP servers | No | No | No | No | No | Yes | [Website](https://getyoutubetranscript.com/youtube-mcp-server) / [Docs](https://getyoutubetranscript.com/docs) / [Repo](https://github.com/tubeagentkit/youtube-mcp) |
 | [GitBook AI (Assistant & Agent)](https://www.gitbook.com) | Documentation agents | No | No | No | No | No | Yes | [Website](https://www.gitbook.com) / [Docs](https://gitbook.com/docs) |
 | [GitCrafts](https://gitcrafts.pro) | Documentation agents | No | No | No | No | No | No | [Docs](https://gitcrafts.pro) |
 | [Gitdocs AI](https://www.gitdocs.cloud) | Documentation agents | No | No | No | No | No | No | [Website](https://www.gitdocs.cloud) / [Docs](https://gitdocs.space) |
