@@ -6242,6 +6242,31 @@
     - https://docs.lunary.ai
     - https://github.com/lunary-ai/lunary
     - https://lunary.ai
+- slug: magic-hour-mcp
+  name: Magic Hour MCP Server
+  description: Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP.
+  website_url: https://magichour.ai/mcp
+  repo_url: https://github.com/magichourhq/magic-hour-mcp
+  docs_url: https://docs.magichour.ai/
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - automation
+    - cloud
+    - mcp
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://docs.magichour.ai/
+    - https://github.com/magichourhq/magic-hour-mcp
+    - https://magichour.ai/mcp
 - slug: magnolia-mcp-framework
   name: Magnolia MCP Framework
   description: Forked TypeScript MCP framework adding features on top of mcp-framework for building MCP servers.
