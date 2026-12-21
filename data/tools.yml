@@ -25,6 +25,38 @@
   last_checked: 2026-11-27
   sources:
     - https://github.com/DeadInternetStudios/100x-engineer-skill
+- slug: a7s-builder
+  name: A7s Builder
+  description: Open-source full-stack AI app stack on TanStack Start and Cloudflare Workers/D1/R2 (cf CLI) for coding agents, with payments, admin console, Admin MCP, and A7s Analytics.
+  website_url: https://builder.a7s.ai/
+  repo_url: https://github.com/A7s-AI/a7s-builder
+  docs_url: https://builder.a7s.ai/docs/
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - cli
+    - framework
+    - llm-apps
+    - mcp
+    - open-source
+    - self-hosted
+  interfaces:
+    - cli
+    - mcp
+    - template
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-20
+  last_checked: 2026-12-20
+  sources:
+    - https://builder.a7s.ai/
+    - https://builder.a7s.ai/docs/
+    - https://builder.a7s.ai/start.md
+    - https://github.com/A7s-AI/a7s-builder
+    - https://github.com/A7s-AI/a7s-builder/blob/main/LICENSE
 - slug: action-to-update-github-action-documentation
   name: Action to update GitHub Action documentation
   description: GitHub Action that updates action and workflow documentation files, such as README, from action.yml definitions.
@@ -4197,6 +4229,29 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/marketplace/actions/generate-ai-documentation
+- slug: getyoutubetranscript-mcp
+  name: GetYouTubeTranscript MCP
+  description: Hosted remote MCP server that gives AI assistants YouTube transcripts, video search, and channel and playlist data through one URL.
+  website_url: https://getyoutubetranscript.com/youtube-mcp-server
+  repo_url: https://github.com/tubeagentkit/youtube-mcp
+  docs_url: https://getyoutubetranscript.com/docs
+  categories:
+    - mcp-servers
+  tags:
+    - data-extraction
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-19
+  last_checked: 2026-12-19
+  sources:
+    - https://getyoutubetranscript.com/docs
+    - https://getyoutubetranscript.com/youtube-mcp-server
 - slug: git-housekeeper
   name: git-housekeeper
   description: Node-based CLI utility that reviews remote branches, helps decide which to keep, and batch-deletes unused ones.
@@ -6211,6 +6266,31 @@
     - https://docs.lunary.ai
     - https://github.com/lunary-ai/lunary
     - https://lunary.ai
+- slug: magic-hour-mcp
+  name: Magic Hour MCP Server
+  description: Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP.
+  website_url: https://magichour.ai/mcp
+  repo_url: https://github.com/magichourhq/magic-hour-mcp
+  docs_url: https://docs.magichour.ai/
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - automation
+    - cloud
+    - mcp
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://docs.magichour.ai/
+    - https://github.com/magichourhq/magic-hour-mcp
+    - https://magichour.ai/mcp
 - slug: magnolia-mcp-framework
   name: Magnolia MCP Framework
   description: Forked TypeScript MCP framework adding features on top of mcp-framework for building MCP servers.
@@ -10553,6 +10633,34 @@
     - https://github.com/pi-infected/tokenade-npm
     - https://tokenade.net/en
     - https://www.npmjs.com/package/@tokenade/cli
+- slug: traceroot
+  name: traceroot
+  description: Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, grouping repeated failures, and running evals.
+  website_url: https://traceroot.ai
+  repo_url: https://github.com/traceroot-ai/traceroot
+  docs_url: https://traceroot.ai/docs
+  categories:
+    - agent-observability
+  tags:
+    - agents
+    - evals
+    - monitoring
+    - observability
+    - open-source
+    - opentelemetry
+    - self-hosted
+    - tracing
+  interfaces:
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-18
+  last_checked: 2026-12-18
+  sources:
+    - https://github.com/traceroot-ai/traceroot
+    - https://traceroot.ai/docs
 - slug: tree-ring-memory
   name: Tree Ring Memory
   description: Local-first Rust CLI/TUI for agent memory lifecycle with SQLite/FTS recall, audit, forgetting, and source-linked evidence.
