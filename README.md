@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (35) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -307,6 +307,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official GitHub MCP server for repository access, issues, pull requests, code analysis, and workflow automation. | MCP · Hybrid | [Repo](https://github.com/github/github-mcp-server) |
 | [Google MCP Servers](https://github.com/google/mcp) | Collection of Google MCP servers for Google Cloud services such as BigQuery, Maps, Cloud SQL, and Cloud Storage. | MCP · Hosted | [Repo](https://github.com/google/mcp) |
 | [Keenable MCP Server](https://keenable.ai) | Hosted MCP server for web search and page fetch over Keenable's own web index, returning ranked results and pages as clean markdown. | MCP · Hosted | [Website](https://keenable.ai) / [Docs](https://docs.keenable.ai/mcp-server) / [Repo](https://github.com/keenableai/keenable-mcp) |
+| [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) | MCP server exposing Kunavo model discovery, paid text and media generation, task polling, and per-key usage through a local Node.js process. | MCP · Local | [Docs](https://github.com/cooldk/kunavo-mcp#readme) / [Repo](https://github.com/cooldk/kunavo-mcp) |
 | [LogNorm](https://lognorm.com) | Hosted MCP server that hands a site's SEO and AI-visibility backlog (audits, fixes, content drafts) to coding agents. | MCP · Hosted | [Website](https://lognorm.com) / [Docs](https://lognorm.com/docs/agents) / [Repo](https://github.com/lognorm/lognorm-mcp) |
 | [Magic Hour MCP Server](https://magichour.ai/mcp) | Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP. | MCP · Hosted | [Website](https://magichour.ai/mcp) / [Docs](https://docs.magichour.ai/) / [Repo](https://github.com/magichourhq/magic-hour-mcp) |
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | CLI tool for packaging local MCP servers into installable .mcpb files. | CLI · Local | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
