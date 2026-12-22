@@ -652,6 +652,33 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/divar-ir/ai-doc-gen
+- slug: ai-panel
+  name: ai-panel
+  description: MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and usage billing.
+  website_url: https://ai.dtok.io
+  repo_url: https://github.com/ai-dashboad/ai-panel
+  docs_url: https://docs.ai.dtok.io
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - api
+    - gateway
+    - open-source
+    - openai-compatible
+    - proxy
+    - self-hosted
+  interfaces:
+    - api
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://docs.ai.dtok.io
+    - https://github.com/ai-dashboad/ai-panel
 - slug: ai-smart-doc-generator
   name: ai-smart-doc-generator
   description: Production-ready app that analyzes uploaded project archives and generates functional, technical, or architecture docs.
