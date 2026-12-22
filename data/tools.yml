@@ -10989,6 +10989,36 @@
   sources:
     - https://github.com/vercel-labs/agent-eval
     - https://github.com/vercel-labs/agent-eval/releases
+- slug: veselo-mcp
+  name: Veselo MCP
+  description: Hosted OAuth 2.1 remote MCP server and unified OpenAI/Anthropic-compatible API across 205 AI models for video, image, voice, music, and chat, with official CLI and SDKs.
+  website_url: https://veselo.ai/connect
+  repo_url: https://github.com/KOLAYDER69/veselo-ai
+  docs_url: https://veselo.ai/docs
+  categories:
+    - mcp-servers
+  primary_category: mcp-servers
+  tags:
+    - agents
+    - api
+    - cli
+    - mcp
+  interfaces:
+    - api
+    - cli
+    - mcp
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/KOLAYDER69/veselo-ai
+    - https://veselo.ai/connect
+    - https://veselo.ai/models
+    - https://www.npmjs.com/package/veselo-ai
 - slug: vidmoat
   name: Vidmoat
   description: Hosted AI video editor exposed as a remote MCP server and REST API, so coding agents can edit, preview and render video projects on a timeline.
