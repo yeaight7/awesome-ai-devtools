@@ -1065,6 +1065,36 @@
     - https://docs.useanything.com
     - https://github.com/Mintplex-Labs/anything-llm
     - https://useanything.com
+- slug: aops
+  name: aops
+  description: Routes coding tasks across accounts and CLIs such as Claude Code and Codex, saves progress between attempts, and sends Git diffs to a separate CLI for review.
+  website_url: https://kapilnchauhan77.github.io/aops/
+  repo_url: https://github.com/kapilnchauhan77/aops
+  docs_url: https://github.com/kapilnchauhan77/aops#readme
+  categories:
+    - ai-code-review-tools
+    - repo-automation-tools
+  primary_category: repo-automation-tools
+  tags:
+    - cli
+    - code-review
+    - cost-tracking
+    - multi-agent
+    - orchestration
+  interfaces:
+    - cli
+    - skill-pack
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-13
+  last_checked: 2026-12-13
+  sources:
+    - https://github.com/kapilnchauhan77/aops
+    - https://github.com/kapilnchauhan77/aops/blob/main/LICENSE
+    - https://github.com/kapilnchauhan77/aops/blob/main/skills/distribute/SKILL.md
+    - https://kapilnchauhan77.github.io/aops/
 - slug: arize-ax
   name: Arize AX
   description: Commercial agent and LLM observability platform built on Phoenix for tracing, evaluation, and monitoring production AI systems.
