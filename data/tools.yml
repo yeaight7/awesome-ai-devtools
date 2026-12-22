@@ -4994,6 +4994,26 @@
     - https://github.com/IBM/mcp-cli
     - https://github.com/modelcontextprotocol
     - https://www.reddit.com/r/golang/comments/1jzbzyf/mcp_server_sdk_in_go/
+- slug: improvado-mcp
+  name: Improvado MCP
+  description: Hosted OAuth MCP server that lets AI assistants query connected advertising, web analytics, and CRM data for cross-channel reports.
+  website_url: https://improvado.io/docs-section-topic/improvado-mcp
+  categories:
+    - mcp-servers
+  tags:
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://improvado.io/docs-section-topic/improvado-mcp
+    - https://registry.modelcontextprotocol.io/v0.1/servers/io.improvado%2Fmcp/versions/latest
 - slug: intel-neural-compressor
   name: Intel Neural Compressor
   description: Open-source compression toolkit supporting quantization and pruning for deep learning and LLM workloads.
