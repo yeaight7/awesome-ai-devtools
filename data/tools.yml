@@ -11600,3 +11600,27 @@
   sources:
     - https://zenity.io
     - https://zenity.io/platform/ai-observability
+- slug: zerolog-infrastructure-reference-mcp
+  name: ZeroLog Infrastructure Reference MCP
+  description: Hosted read-only MCP server for deterministic SNMP OID, MIB, IANA Enterprise Number, and infrastructure error code lookups across 19 namespaces without an API key.
+  website_url: https://infrastructure-reference.zerolog.ch/
+  docs_url: https://infrastructure-reference.zerolog.ch/api-docs
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - devops
+    - mcp
+    - observability
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://infrastructure-reference.zerolog.ch/
+    - https://infrastructure-reference.zerolog.ch/api-docs
+    - https://infrastructure-reference.zerolog.ch/methodology
