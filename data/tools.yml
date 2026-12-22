@@ -1774,6 +1774,32 @@
   last_checked: 2026-05-07
   sources:
     - https://github.com/microsoft/azure-devops-skills
+- slug: batch-proof
+  name: Batch Proof
+  description: Matches OpenAI Batch results and errors to JSONL requests by custom_id and flags missing, duplicate, or conflicting records before evaluation.
+  website_url: https://shizhen-yi.github.io/shizhen-yi/batch-proof/receipts.html?case=errors
+  repo_url: https://github.com/shizhen-yi/batch-proof
+  docs_url: https://github.com/shizhen-yi/batch-proof/blob/main/docs/receipts.md
+  categories:
+    - agent-evals
+  tags:
+    - evals
+    - offline
+    - validation
+  interfaces:
+    - cli
+    - web
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/shizhen-yi/batch-proof
+    - https://github.com/shizhen-yi/batch-proof/blob/main/docs/receipts.md
+    - https://github.com/shizhen-yi/batch-proof/blob/main/LICENSE
+    - https://shizhen-yi.github.io/shizhen-yi/batch-proof/receipts.html?case=errors
 - slug: behave
   name: behave
   description: CLI and MCP server that records a command-line tool as a black box (cases generated from --help and the man page) and diffs a rewrite or refactor against that recording.
