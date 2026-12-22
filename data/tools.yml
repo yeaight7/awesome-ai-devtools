@@ -10756,6 +10756,81 @@
     - https://www.trulens.org
     - https://www.trulens.org/cookbook/frameworks/llamaindex/llama_index_evaluate_agent_workflow_multi/
     - https://www.trulens.org/docs
+- slug: trustabl-agent-reliability-analyzer
+  name: Trustabl Agent Reliability Analyzer
+  description: Deterministic static analysis for AI agent and MCP server code that reports reliability and security misconfigurations and applies suggested fixes as targeted edits.
+  website_url: https://github.com/trustabl/agent-reliability-analyzer
+  repo_url: https://github.com/trustabl/agent-reliability-analyzer
+  categories:
+    - ai-devtools-security
+    - mcp-tooling
+  primary_category: ai-devtools-security
+  tags:
+    - agentic-coding
+    - cli
+    - mcp
+    - open-source
+    - security
+    - validation
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/trustabl/agent-reliability-analyzer
+- slug: trustabl-forge
+  name: Trustabl Forge
+  description: MCP server that reads a repository's dependency manifests and generates a repo-specific SKILL.md of reliability rules for the agent SDKs the repository uses.
+  website_url: https://github.com/trustabl/agent-reliability-skills
+  repo_url: https://github.com/trustabl/agent-reliability-skills
+  categories:
+    - mcp-servers
+    - agent-skill-packs
+  primary_category: mcp-servers
+  tags:
+    - agent-skills
+    - mcp
+    - open-source
+    - security
+  interfaces:
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/trustabl/agent-reliability-skills
+- slug: trustabl-probe
+  name: Trustabl Probe
+  description: Runs an agent tool in an isolated sandbox, records the network destinations it reaches, and generates a least-privilege network policy draft from that evidence.
+  website_url: https://github.com/trustabl/agent-network-access-probe
+  repo_url: https://github.com/trustabl/agent-network-access-probe
+  categories:
+    - ai-devtools-security
+  tags:
+    - cli
+    - local-first
+    - open-source
+    - security
+    - testing
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/trustabl/agent-network-access-probe
 - slug: uizze
   name: UIZZE
   description: UI reference platform and agent skill providing web and iOS screen patterns, design contracts, and finish-gate reviews for coding agents.
