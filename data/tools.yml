@@ -2077,6 +2077,32 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/handrew/browserpilot
+- slug: can-mcp
+  name: Can MCP
+  description: Local-first infinite canvas for Web and macOS with a local MCP server and React SDK for notes, mind maps, and flowcharts.
+  website_url: https://can.zeeland.studio
+  docs_url: https://can.zeeland.studio/mcp
+  categories:
+    - mcp-servers
+  tags:
+    - desktop-app
+    - local-first
+    - mcp
+    - sdk
+    - web-app
+  interfaces:
+    - desktop
+    - mcp
+    - web
+  deployment: local
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-23
+  last_checked: 2026-12-23
+  sources:
+    - https://can.zeeland.studio/
+    - https://can.zeeland.studio/mcp
 - slug: cap-evolve
   name: cap-evolve
   description: Optimizes an agent's prompts, tool code, and skills from failed evaluation traces, gated by a held-out significance test.
