@@ -1801,6 +1801,33 @@
   last_checked: 2026-05-07
   sources:
     - https://github.com/microsoft/azure-devops-skills
+- slug: beacon-firewall
+  name: Beacon Firewall
+  description: Offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions before the agent acts.
+  website_url: https://beaconfirewall.com
+  repo_url: https://github.com/Beaconfirewall/beacon
+  docs_url: https://github.com/Beaconfirewall/beacon
+  categories:
+    - ai-devtools-security
+  primary_category: ai-devtools-security
+  tags:
+    - cli
+    - local-first
+    - mcp
+    - offline
+    - security
+  interfaces:
+    - cli
+  deployment: local
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  review_notes: Closed-source engine, free for individual developers. Public benchmark kit at https://github.com/Beaconfirewall/beacon/tree/main/verify.
+  added: 2026-12-23
+  last_checked: 2026-12-23
+  sources:
+    - https://beaconfirewall.com
+    - https://github.com/Beaconfirewall/beacon
 - slug: behave
   name: behave
   description: CLI and MCP server that records a command-line tool as a black box (cases generated from --help and the man page) and diffs a rewrite or refactor against that recording.
