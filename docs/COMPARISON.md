@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -151,6 +151,7 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [HyperAgent](https://github.com/hyperbrowserai/HyperAgent) | Browser agents | Yes | No | No | Yes | No | No | [Repo](https://github.com/hyperbrowserai/HyperAgent) |
 | [IBM Instana GenAI Observability](https://www.ibm.com/instana) | Agent observability | No | No | No | No | No | No | [Website](https://www.ibm.com/instana) / [Docs](https://www.ibm.com/docs/en/instana-observability) |
 | [IBM MCP CLI](https://github.com/IBM/mcp-cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/IBM/mcp-cli) |
+| [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) | MCP servers | No | No | No | No | No | Yes | [Website](https://improvado.io/docs-section-topic/improvado-mcp) |
 | [Intel Neural Compressor](https://github.com/intel/neural-compressor) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Docs](https://intel.github.io/neural-compressor) / [Repo](https://github.com/intel/neural-compressor) |
 | [Invariant Testing](https://github.com/invariantlabs-ai/testing) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/invariantlabs-ai/testing) |
 | [Ivy Tendril](https://tendril.ivy.app) | Coding agents | Yes | Yes | No | No | No | No | [Website](https://tendril.ivy.app) / [Docs](https://tendril.ivy.app/getting-started/installation) |
