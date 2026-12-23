@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>418 tools</code> <code>328 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (20) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 328 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -357,6 +357,7 @@ Developer tools for building, testing, debugging, or managing MCP systems.
 | [mcpscan.ai](https://mcpscan.ai) | Web-based security scanner for discovering vulnerabilities in MCP server implementations and configurations. | Web | [Docs](https://mcpscan.ai) |
 | [Model Context Protocol Specification Repo](https://modelcontextprotocol.io) | Official repository containing the MCP specification, schemas, and documentation website sources. | Library | [Website](https://modelcontextprotocol.io) / [Repo](https://github.com/modelcontextprotocol/modelcontextprotocol) |
 | [Model Context Protocol TypeScript SDK](https://modelcontextprotocol.io/docs/sdk) | Official TypeScript SDK for building MCP servers and clients with stdio and HTTP transports. | Library | [Website](https://modelcontextprotocol.io/docs/sdk) / [Docs](https://www.npmjs.com/package/@modelcontextprotocol/sdk) / [Repo](https://github.com/modelcontextprotocol/typescript-sdk) |
+| [Prowess](https://prowess.fabwaseem.com) | Open-source desktop app and CLI that manages skills, MCP servers, and plugins across 30 AI coding agents, with change previews. | CLI · Desktop · Local | [Website](https://prowess.fabwaseem.com) / [Docs](https://github.com/fabwaseem/prowess#readme) / [Repo](https://github.com/fabwaseem/prowess) |
 | [PulseMCP Registry](https://www.pulsemcp.com) | MCP-focused registry and API that aggregates, enriches, and exposes metadata about public MCP servers. | API · Web · Hosted | [Website](https://www.pulsemcp.com) / [Docs](https://www.pulsemcp.com/api) |
 | [SandBase CLI](https://github.com/sandbaseai/cli) | Local CLI and MCP bridge connecting 25 AI clients to 2,000+ models and APIs with OAuth onboarding, diagnostics, and rollback. | CLI · MCP · Local | [Docs](https://github.com/sandbaseai/cli#readme) / [Repo](https://github.com/sandbaseai/cli) |
 | [Smithery CLI](https://smithery.ai) | CLI to search, install, run, publish, and inspect MCP servers and skills across clients. | CLI · Local | [Website](https://smithery.ai) / [Docs](https://smithery.ai/docs/concepts/cli) / [Repo](https://github.com/smithery-ai/cli) |
@@ -698,6 +699,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-23: [Prowess](https://prowess.fabwaseem.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
 - 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
@@ -705,7 +707,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 ## Needs review
 

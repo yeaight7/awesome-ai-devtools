@@ -8790,6 +8790,33 @@
     - https://github.com/integry/propr
     - https://propr.dev/
     - https://propr.dev/features/visual-previews/
+- slug: prowess
+  name: Prowess
+  description: Open-source desktop app and CLI that manages skills, MCP servers, and plugins across 30 AI coding agents, with change previews.
+  website_url: https://prowess.fabwaseem.com
+  repo_url: https://github.com/fabwaseem/prowess
+  docs_url: https://github.com/fabwaseem/prowess#readme
+  categories:
+    - mcp-tooling
+  tags:
+    - cli
+    - desktop-app
+    - local-first
+    - mcp
+    - open-source
+    - plugins
+  interfaces:
+    - cli
+    - desktop
+  deployment: local
+  source_model: open-source
+  license: AGPL-3.0-only
+  curation_status: reviewed
+  added: 2026-12-23
+  last_checked: 2026-12-23
+  sources:
+    - https://github.com/fabwaseem/prowess
+    - https://prowess.fabwaseem.com
 - slug: pull-request-labeler-actions-labeler
   name: Pull Request Labeler (actions/labeler)
   description: GitHub Action that automatically labels pull requests based on changed file paths or branch names.
