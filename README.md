@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>418 tools</code> <code>328 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (35) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 328 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -131,6 +131,7 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [ax](https://github.com/Necmttn/ax) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Necmttn/ax) |
 | [behave](https://github.com/emirmrkaljevic/behave) | Test generation agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/emirmrkaljevic/behave/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/behave) |
 | [ClickHouse Loom](https://loom.clickhouse.com/docs/) | MCP servers | Yes | No | Yes | Yes | No | Yes | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
+| [Cublet](https://cublet.cc) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Website](https://cublet.cc) / [Docs](https://cublet.cc/mcp-disk-cleaner/) / [Repo](https://github.com/Undertone0809/Cublet) |
 | [Gemini CLI](https://developers.google.com/gemini-code-assist/docs/gemini-cli) | Coding agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://developers.google.com/gemini-code-assist/docs/gemini-cli) / [Repo](https://github.com/google-gemini/gemini-cli) |
 | [Goose](https://goose-docs.ai/) | Coding agents | Yes | Yes | No | Yes | No | Yes | [Website](https://goose-docs.ai/) / [Docs](https://goose-docs.ai/docs/quickstart/) / [Repo](https://github.com/aaif-goose/goose) |
 | [Harbor CLI Stack](https://github.com/harbor-ai/harbor#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/harbor-ai/harbor#readme) / [Repo](https://github.com/harbor-ai/harbor) |
@@ -143,7 +144,6 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
 | [mcp-cli (wong2)](https://www.npmjs.com/package/@wong2/mcp-cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Website](https://www.npmjs.com/package/@wong2/mcp-cli) / [Repo](https://github.com/wong2/mcp-cli) |
 | [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
-| [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 
 <p align="center"><img src="assets/awesome-ai-devtools-social-preview.gif" alt="Awesome AI Devtools ecosystem map" width="100%"></p>
 
@@ -300,6 +300,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [ClickHouse Loom](https://loom.clickhouse.com/docs/) | Self-hosted MCP server and HTTP API that gives coding agents shared memory linked to code, a code index, cited document search, decision records and run history. | API · CLI · Library · MCP · Web · Self-hosted | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
 | [Concord](https://getconcord.ai) | MCP server and CLI that lets coding agents such as Claude Code, Codex, Cursor and Gemini CLI message each other, claim work, share task memory and hand off. | CLI · MCP · Hybrid | [Website](https://getconcord.ai) / [Repo](https://github.com/Get-Concord-AI/concord-mcp) |
 | [Context7 MCP Server](https://context7.com) | MCP server for retrieving up-to-date library documentation and code examples for AI coding assistants. | MCP · Hybrid | [Website](https://context7.com) / [Repo](https://github.com/upstash/context7) |
+| [Cublet](https://cublet.cc) | Local macOS APFS disk space analyzer, scan-diff viewer, and standalone Rust MCP server for inspecting and reclaiming developer build caches. | CLI · Desktop · MCP · Local | [Website](https://cublet.cc) / [Docs](https://cublet.cc/mcp-disk-cleaner/) / [Repo](https://github.com/Undertone0809/Cublet) |
 | [e2b-mcp](https://e2b.dev) | CLI and API for running MCP servers inside isolated E2B cloud sandboxes. | CLI · Hosted | [Website](https://e2b.dev) / [Repo](https://github.com/cased/e2b-mcp) |
 | [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) | MCP server for connecting AI assistants to Exa web search, crawling, and research tools. | MCP · Hosted | [Repo](https://github.com/exa-labs/exa-mcp-server) |
 | [Free LLM API Hub MCP](https://freellmapihub.com/) | MCP server over a dated, sourced dataset of free-tier LLM APIs; it searches providers, checks entry freshness and returns OpenAI-client configs. | MCP · Local | [Website](https://freellmapihub.com/) / [Docs](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) / [Repo](https://github.com/pacocartones/free-llm-api-hub) |
@@ -698,6 +699,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-23: [Cublet](https://cublet.cc)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
 - 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
@@ -705,7 +707,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 ## Needs review
 

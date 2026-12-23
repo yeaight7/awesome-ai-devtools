@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -89,6 +89,7 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [Context Guru](https://rossoctl.github.io/context-guru/) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Docs](https://rossoctl.github.io/context-guru/) / [Repo](https://github.com/rossoctl/context-guru) |
 | [Context7 MCP Server](https://context7.com) | MCP servers | Yes | No | No | No | No | Yes | [Website](https://context7.com) / [Repo](https://github.com/upstash/context7) |
 | [Continue](https://docs.continue.dev/) | IDE assistants | Yes | No | No | Yes | Yes | No | [Docs](https://docs.continue.dev/) / [Repo](https://github.com/continuedev/continue) |
+| [Cublet](https://cublet.cc) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Website](https://cublet.cc) / [Docs](https://cublet.cc/mcp-disk-cleaner/) / [Repo](https://github.com/Undertone0809/Cublet) |
 | [Cursor](https://cursor.com/) | IDE assistants | No | No | No | Yes | Yes | Yes | [Website](https://cursor.com/) / [Docs](https://cursor.com/docs) |
 | [Cursor Rules](https://github.com/survivorforge/cursor-rules) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/survivorforge/cursor-rules) |
 | [cursor-bridge](https://github.com/hkc5/cursor-bridge) | Coding agents | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/hkc5/cursor-bridge) |

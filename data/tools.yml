@@ -2892,6 +2892,33 @@
   sources:
     - https://docs.crewai.com
     - https://github.com/crewAIInc/crewAI
+- slug: cublet
+  name: Cublet
+  description: Local macOS APFS disk space analyzer, scan-diff viewer, and standalone Rust MCP server for inspecting and reclaiming developer build caches.
+  website_url: https://cublet.cc
+  repo_url: https://github.com/Undertone0809/Cublet
+  docs_url: https://cublet.cc/mcp-disk-cleaner/
+  categories:
+    - mcp-servers
+  tags:
+    - agent-skills
+    - desktop-app
+    - devtools
+    - mcp
+    - open-source
+  interfaces:
+    - cli
+    - desktop
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-23
+  last_checked: 2026-12-23
+  sources:
+    - https://cublet.cc/mcp-disk-cleaner/
+    - https://github.com/Undertone0809/Cublet
 - slug: cursor
   name: Cursor
   description: AI code editor built around chat, codebase context, agents, rules, MCP, and terminal-assisted development workflows.
