@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -334,4 +334,5 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) | Agent evals | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/yylo-dev/yylo-benchmark#readme) / [Repo](https://github.com/yylo-dev/yylo-benchmark) |
 | [Zed](https://zed.dev/) | IDE assistants | Yes | Yes | No | No | Yes | Yes | [Website](https://zed.dev/) / [Docs](https://zed.dev/releases/stable/0.233.5) / [Repo](https://github.com/zed-industries/zed) |
 | [Zenity AI Observability Platform](https://zenity.io/platform/ai-observability) | Agent observability | No | No | No | No | No | No | [Website](https://zenity.io/platform/ai-observability) |
+| [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/) | MCP servers | No | No | No | No | No | Yes | [Website](https://infrastructure-reference.zerolog.ch/) / [Docs](https://infrastructure-reference.zerolog.ch/api-docs) |
 
