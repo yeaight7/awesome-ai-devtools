@@ -322,7 +322,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [TestMu Embody](https://www.testmuai.com/embody/) | Hosted MCP server that leases macOS, Linux, iOS Simulator, Android emulator and real phone machines to AI coding agents. | MCP · Skill Pack · Hosted | [Website](https://www.testmuai.com/embody/) / [Repo](https://github.com/LambdaTest/embody) |
 | [UIZZE](https://uizze.com) | UI reference platform and agent skill providing web and iOS screen patterns, design contracts, and finish-gate reviews for coding agents. | MCP · Skill Pack · Web · Hosted | [Website](https://uizze.com) / [Docs](https://uizze.com/docs) |
 | [usb-rea](https://github.com/emirmrkaljevic/usb-rea) | CLI and MCP server that infers a USB device protocol from captured vendor-app traffic and generates a Python/libusb driver for Linux. | CLI · MCP · Local | [Docs](https://github.com/emirmrkaljevic/usb-rea/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/usb-rea) |
-| [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/) | Hosted read-only MCP server for deterministic SNMP OID, MIB, IANA Enterprise Number, and infrastructure error code lookups across 19 namespaces without an API key. | MCP · Hosted | [Website](https://infrastructure-reference.zerolog.ch/) / [Docs](https://infrastructure-reference.zerolog.ch/api-docs) |
+| [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/) | Hosted read-only MCP server for SNMP OID, MIB, IANA Enterprise Number, and Dell iDRAC event code lookups without an API key. | MCP · Hosted | [Website](https://infrastructure-reference.zerolog.ch/) / [Docs](https://infrastructure-reference.zerolog.ch/api-docs) |
 
 ### MCP clients
 
