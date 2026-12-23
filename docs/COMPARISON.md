@@ -40,7 +40,7 @@ This is the complete comparison matrix for all 330 reviewed tools.
 | [Arize AX](https://arize.com/ai-agents/agent-observability/) | Agent observability | No | No | No | No | No | No | [Website](https://arize.com/ai-agents/agent-observability/) / [Docs](https://arize.com/docs/ax/observe/quickstart-llm) |
 | [Arize Phoenix](https://arize.com/phoenix) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://arize.com/phoenix) / [Docs](https://arize.com/docs/phoenix) / [Repo](https://github.com/arize-ai/phoenix) |
 | [ArXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/blazickjp/arxiv-mcp-server) |
-| [Astreus](https://astreus.org) | Local LLM developer tools | Yes | Yes | No | No | No | Yes | [Website](https://astreus.org) / [Repo](https://github.com/astreus-ai/astreus) |
+| [Astreus](https://astreus.pzza.works) | Local LLM developer tools | Yes | Yes | No | No | No | Yes | [Website](https://astreus.pzza.works) / [Repo](https://github.com/astreus-ai/astreus) |
 | [Astronomer Agents](https://github.com/astronomer/agents) | Agent skill packs | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/astronomer/agents) |
 | [Async Labs LLM Eval (PHP)](https://github.com/Aysnc-Labs/llm-eval) | Agent evals | Yes | No | No | No | No | No | [Repo](https://github.com/Aysnc-Labs/llm-eval) |
 | [Athenaeum](https://github.com/herakles-dev/athenaeum#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | No | No | Yes | [Docs](https://github.com/herakles-dev/athenaeum#readme) / [Repo](https://github.com/herakles-dev/athenaeum) |
@@ -124,7 +124,7 @@ This is the complete comparison matrix for all 330 reviewed tools.
 | [Firecrawl](https://www.firecrawl.dev) | Browser agents | Yes | No | No | Yes | No | Yes | [Docs](https://www.firecrawl.dev) / [Repo](https://github.com/firecrawl/firecrawl) |
 | [Firecrawl Web Agent](https://github.com/firecrawl/web-agent) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/firecrawl/web-agent) |
 | [Flexible GraphRAG Observability Stack](https://github.com/stevereiner/flexible-graphrag) | Agent observability | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/stevereiner/flexible-graphrag/blob/main/docs/DEVELOPER/OBSERVABILITY/OBSERVABILITY.md) / [Repo](https://github.com/stevereiner/flexible-graphrag) |
-| [Forgetless](https://forgetless.org) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Website](https://forgetless.org) / [Repo](https://github.com/pzzaworks/forgetless) |
+| [Forgetless](https://forgetless.pzza.works) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Website](https://forgetless.pzza.works) / [Repo](https://github.com/pzzaworks/forgetless) |
 | [Free LLM API Hub MCP](https://freellmapihub.com/) | MCP servers | Yes | Yes | No | No | No | Yes | [Website](https://freellmapihub.com/) / [Docs](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) / [Repo](https://github.com/pacocartones/free-llm-api-hub) |
 | [Galileo AI](https://galileo.ai) | Agent observability | No | No | No | No | No | No | [Website](https://galileo.ai) / [Docs](https://docs.galileo.ai) |
 | [Gateway From Scratch](https://github.com/yingsuan-ai/gateway-from-scratch) | Self-hosted AI dev stacks | Yes | No | Yes | No | No | No | [Docs](https://github.com/yingsuan-ai/gateway-from-scratch/blob/main/docs/architecture.md) / [Repo](https://github.com/yingsuan-ai/gateway-from-scratch) |

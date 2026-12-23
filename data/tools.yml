@@ -1162,7 +1162,7 @@
 - slug: astreus
   name: Astreus
   description: TypeScript framework for AI agents with memory, RAG, graph workflows, sub-agents and MCP, supporting Ollama and hosted models.
-  website_url: https://astreus.org
+  website_url: https://astreus.pzza.works
   repo_url: https://github.com/astreus-ai/astreus
   categories:
     - local-llm-developer-tools
@@ -1183,7 +1183,7 @@
   added: 2026-12-10
   last_checked: 2026-12-10
   sources:
-    - https://astreus.org
+    - https://astreus.pzza.works
     - https://github.com/astreus-ai/astreus
     - https://www.npmjs.com/package/@astreus-ai/astreus
 - slug: astronomer-agents
@@ -4087,7 +4087,7 @@
 - slug: forgetless
   name: Forgetless
   description: Rust library and HTTP server that packs documents and chat history into an LLM token budget using local embeddings and an optional local model.
-  website_url: https://forgetless.org
+  website_url: https://forgetless.pzza.works
   repo_url: https://github.com/pzzaworks/forgetless
   categories:
     - local-llm-developer-tools
@@ -4108,7 +4108,7 @@
   last_checked: 2026-12-10
   sources:
     - https://crates.io/crates/forgetless
-    - https://forgetless.org
+    - https://forgetless.pzza.works
     - https://github.com/pzzaworks/forgetless
 - slug: free-llm-api-hub-mcp
   name: Free LLM API Hub MCP
