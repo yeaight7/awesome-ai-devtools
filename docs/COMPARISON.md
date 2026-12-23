@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -211,6 +211,7 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [molt](https://solvyx.xyz/work/molt) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://solvyx.xyz/work/molt) / [Repo](https://github.com/solvyxtech/molt) |
 | [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
 | [Monocle](https://monocle2ai.org) | Agent observability | Yes | Yes | Yes | No | No | No | [Website](https://monocle2ai.org) / [Docs](https://docs.monocle.sh) / [Repo](https://github.com/monocle2ai/monocle) |
+| [Mova UI](https://mova-ui.com) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Website](https://mova-ui.com) / [Docs](https://mova-ui.com/skills) / [Repo](https://github.com/Undertone0809/mova-ui) |
 | [mu](https://github.com/qybaihe/mu) | Coding agents | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/qybaihe/mu/tree/main/docs) / [Repo](https://github.com/qybaihe/mu) |
 | [Muxflow](https://gal064.github.io/muxflow/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://gal064.github.io/muxflow/) / [Docs](https://github.com/gal064/muxflow/blob/main/docs/remote-host.md) / [Repo](https://github.com/gal064/muxflow) |
 | [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/vercel/next-devtools-mcp) |

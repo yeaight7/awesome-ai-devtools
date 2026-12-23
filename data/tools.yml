@@ -7399,6 +7399,32 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/monodoc-org/monodoc
+- slug: mova-ui
+  name: Mova UI
+  description: React motion component library (220+ components) paired with an offline CLI and agent skill for coding agents.
+  website_url: https://mova-ui.com
+  repo_url: https://github.com/Undertone0809/mova-ui
+  docs_url: https://mova-ui.com/skills
+  categories:
+    - agent-skill-packs
+  tags:
+    - agent-skills
+    - cli
+    - developer-experience
+    - open-source
+  interfaces:
+    - cli
+    - library
+    - skill-pack
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-23
+  last_checked: 2026-12-23
+  sources:
+    - https://github.com/Undertone0809/mova-ui
+    - https://mova-ui.com/skills
 - slug: mu
   name: mu
   description: Open-source coding agent built on pi in which a small judge model answers routine decisions, such as which tool output enters the context.

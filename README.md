@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>418 tools</code> <code>328 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (31)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 328 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -392,6 +392,7 @@ Reusable instruction, workflow, or capability packs for coding agents.
 | [helderberto/skills](https://github.com/helderberto/skills) | Reusable AI agent skills for development workflows including code review, refactoring, TDD, security audit, and git automation. | Skill Pack · Local | [Repo](https://github.com/helderberto/skills) |
 | [Invariant Testing](https://github.com/invariantlabs-ai/testing) | Lightweight library for writing debuggable unit tests for AI agent applications with localized assertions. | Library · Skill Pack · Local | [Repo](https://github.com/invariantlabs-ai/testing) |
 | [Microsoft Skills](https://github.com/microsoft/skills) | Skills, custom agents, AGENTS.md templates, and MCP configurations for AI coding agents working with Azure SDKs and Microsoft AI Foundry. | MCP · Local | [Repo](https://github.com/microsoft/skills) |
+| [Mova UI](https://mova-ui.com) | React motion component library (220+ components) paired with an offline CLI and agent skill for coding agents. | CLI · Library · Skill Pack · Local | [Website](https://mova-ui.com) / [Docs](https://mova-ui.com/skills) / [Repo](https://github.com/Undertone0809/mova-ui) |
 | [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) | Agent Skills for infrastructure-as-code workflows teaching AI assistants Pulumi migrations, components, and secrets management. | Skill Pack · Template · Local | [Repo](https://github.com/pulumi/agent-skills) |
 | [roomode](https://github.com/upamune/roomode) | CLI tool to create, list, export, and import custom modes for RooCode defined in markdown files. | CLI · Local | [Repo](https://github.com/upamune/roomode) |
 | [Superpowers](https://github.com/obra/superpowers) | Core skills library for Claude Code with TDD, debugging, collaboration patterns, and systematic problem-solving techniques. | Skill Pack · Local | [Repo](https://github.com/obra/superpowers) |
@@ -698,6 +699,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-23: [Mova UI](https://mova-ui.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
 - 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
@@ -705,7 +707,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 ## Needs review
 
