@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 330 reviewed tools.
+This is the complete comparison matrix for all 331 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ This is the complete comparison matrix for all 330 reviewed tools.
 | [agenttrace](https://luoyuctl.github.io/agenttrace/) | Agent observability | Yes | Yes | No | Yes | No | No | [Website](https://luoyuctl.github.io/agenttrace/) / [Docs](https://github.com/luoyuctl/agenttrace#readme) / [Repo](https://github.com/luoyuctl/agenttrace) |
 | [AI Document Creator](https://woden-ai.com) | Documentation agents | No | No | No | No | No | No | [Website](https://woden-ai.com) / [Docs](https://github.com/marketplace/ai-document-creator) |
 | [ai-doc-gen](https://github.com/divar-ir/ai-doc-gen) | Documentation agents | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/divar-ir/ai-doc-gen) |
+| [ai-panel](https://ai.dtok.io) | Self-hosted AI dev stacks | Yes | No | Yes | No | No | No | [Website](https://ai.dtok.io) / [Docs](https://docs.ai.dtok.io) / [Repo](https://github.com/ai-dashboad/ai-panel) |
 | [Aider](https://aider.chat/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://aider.chat/) / [Docs](https://aider.chat/docs/) / [Repo](https://github.com/Aider-AI/aider) |
 | [AIGNE DocSmith](https://www.aigne.io) | Documentation agents | Yes | No | No | Yes | No | No | [Website](https://www.aigne.io) / [Repo](https://github.com/AIGNE-io/aigne-doc-smith) |
 | [Alook](https://alook.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://alook.ai) / [Docs](https://github.com/alookai/alook#readme) / [Repo](https://github.com/alookai/alook) |
