@@ -652,6 +652,33 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/divar-ir/ai-doc-gen
+- slug: ai-panel
+  name: ai-panel
+  description: MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and usage billing.
+  website_url: https://ai.dtok.io
+  repo_url: https://github.com/ai-dashboad/ai-panel
+  docs_url: https://docs.ai.dtok.io
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - api
+    - gateway
+    - open-source
+    - openai-compatible
+    - proxy
+    - self-hosted
+  interfaces:
+    - api
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://docs.ai.dtok.io
+    - https://github.com/ai-dashboad/ai-panel
 - slug: ai-smart-doc-generator
   name: ai-smart-doc-generator
   description: Production-ready app that analyzes uploaded project archives and generates functional, technical, or architecture docs.
@@ -4257,6 +4284,29 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/marketplace/actions/generate-ai-documentation
+- slug: getyoutubetranscript-mcp
+  name: GetYouTubeTranscript MCP
+  description: Hosted remote MCP server that gives AI assistants YouTube transcripts, video search, and channel and playlist data through one URL.
+  website_url: https://getyoutubetranscript.com/youtube-mcp-server
+  repo_url: https://github.com/tubeagentkit/youtube-mcp
+  docs_url: https://getyoutubetranscript.com/docs
+  categories:
+    - mcp-servers
+  tags:
+    - data-extraction
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-19
+  last_checked: 2026-12-19
+  sources:
+    - https://getyoutubetranscript.com/docs
+    - https://getyoutubetranscript.com/youtube-mcp-server
 - slug: git-housekeeper
   name: git-housekeeper
   description: Node-based CLI utility that reviews remote branches, helps decide which to keep, and batch-deletes unused ones.
@@ -6247,6 +6297,31 @@
     - https://docs.lunary.ai
     - https://github.com/lunary-ai/lunary
     - https://lunary.ai
+- slug: magic-hour-mcp
+  name: Magic Hour MCP Server
+  description: Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP.
+  website_url: https://magichour.ai/mcp
+  repo_url: https://github.com/magichourhq/magic-hour-mcp
+  docs_url: https://docs.magichour.ai/
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - automation
+    - cloud
+    - mcp
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://docs.magichour.ai/
+    - https://github.com/magichourhq/magic-hour-mcp
+    - https://magichour.ai/mcp
 - slug: magnolia-mcp-framework
   name: Magnolia MCP Framework
   description: Forked TypeScript MCP framework adding features on top of mcp-framework for building MCP servers.
@@ -9710,6 +9785,31 @@
   sources:
     - https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/
     - https://github.com/n8n-io/self-hosted-ai-starter-kit
+- slug: selvedge
+  name: Selvedge
+  description: Local MCP server and CLI for recording coding decisions, rationale, and rejected approaches in SQLite and retrieving them in later sessions.
+  website_url: https://selvedge.sh/
+  repo_url: https://github.com/masondelan/selvedge
+  categories:
+    - mcp-servers
+  tags:
+    - local-first
+    - mcp
+    - open-source
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: draft
+  review_notes: Maintainer submission with verified first-party sources; awaiting catalog review.
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://pypi.org/project/selvedge/0.3.20/
+    - https://selvedge.sh/guides/evaluate-decision-memory/#try-the-offline-decision-lab
+    - https://selvedge.sh/project/faq/
 - slug: semantic-release
   name: semantic-release
   description: CLI tool that automates semantic versioning, changelog generation, tagging, and publishing from commit history.
@@ -10589,6 +10689,34 @@
     - https://github.com/pi-infected/tokenade-npm
     - https://tokenade.net/en
     - https://www.npmjs.com/package/@tokenade/cli
+- slug: traceroot
+  name: traceroot
+  description: Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, grouping repeated failures, and running evals.
+  website_url: https://traceroot.ai
+  repo_url: https://github.com/traceroot-ai/traceroot
+  docs_url: https://traceroot.ai/docs
+  categories:
+    - agent-observability
+  tags:
+    - agents
+    - evals
+    - monitoring
+    - observability
+    - open-source
+    - opentelemetry
+    - self-hosted
+    - tracing
+  interfaces:
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-18
+  last_checked: 2026-12-18
+  sources:
+    - https://github.com/traceroot-ai/traceroot
+    - https://traceroot.ai/docs
 - slug: tree-ring-memory
   name: Tree Ring Memory
   description: Local-first Rust CLI/TUI for agent memory lifecycle with SQLite/FTS recall, audit, forgetting, and source-linked evidence.

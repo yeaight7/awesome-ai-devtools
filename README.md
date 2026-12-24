@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>414 tools</code> <code>325 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,15 +74,15 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (33) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (35) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (48) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
+[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
 
 ### Run locally/self-host
 
-[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (30) · [Local LLM developer tools](#local-llm-developer-tools) (31)
+[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (31) · [Local LLM developer tools](#local-llm-developer-tools) (31)
 
 ### Automate repo work
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 325 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -304,10 +304,12 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [e2b-mcp](https://e2b.dev) | CLI and API for running MCP servers inside isolated E2B cloud sandboxes. | CLI · Hosted | [Website](https://e2b.dev) / [Repo](https://github.com/cased/e2b-mcp) |
 | [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) | MCP server for connecting AI assistants to Exa web search, crawling, and research tools. | MCP · Hosted | [Repo](https://github.com/exa-labs/exa-mcp-server) |
 | [Free LLM API Hub MCP](https://freellmapihub.com/) | MCP server over a dated, sourced dataset of free-tier LLM APIs; it searches providers, checks entry freshness and returns OpenAI-client configs. | MCP · Local | [Website](https://freellmapihub.com/) / [Docs](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) / [Repo](https://github.com/pacocartones/free-llm-api-hub) |
+| [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server) | Hosted remote MCP server that gives AI assistants YouTube transcripts, video search, and channel and playlist data through one URL. | MCP · Hosted | [Website](https://getyoutubetranscript.com/youtube-mcp-server) / [Docs](https://getyoutubetranscript.com/docs) / [Repo](https://github.com/tubeagentkit/youtube-mcp) |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official GitHub MCP server for repository access, issues, pull requests, code analysis, and workflow automation. | MCP · Hybrid | [Repo](https://github.com/github/github-mcp-server) |
 | [Google MCP Servers](https://github.com/google/mcp) | Collection of Google MCP servers for Google Cloud services such as BigQuery, Maps, Cloud SQL, and Cloud Storage. | MCP · Hosted | [Repo](https://github.com/google/mcp) |
 | [Keenable MCP Server](https://keenable.ai) | Hosted MCP server for web search and page fetch over Keenable's own web index, returning ranked results and pages as clean markdown. | MCP · Hosted | [Website](https://keenable.ai) / [Docs](https://docs.keenable.ai/mcp-server) / [Repo](https://github.com/keenableai/keenable-mcp) |
 | [LogNorm](https://lognorm.com) | Hosted MCP server that hands a site's SEO and AI-visibility backlog (audits, fixes, content drafts) to coding agents. | MCP · Hosted | [Website](https://lognorm.com) / [Docs](https://lognorm.com/docs/agents) / [Repo](https://github.com/lognorm/lognorm-mcp) |
+| [Magic Hour MCP Server](https://magichour.ai/mcp) | Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP. | MCP · Hosted | [Website](https://magichour.ai/mcp) / [Docs](https://docs.magichour.ai/) / [Repo](https://github.com/magichourhq/magic-hour-mcp) |
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | CLI tool for packaging local MCP servers into installable .mcpb files. | CLI · Local | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
 | [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) | MCP server for exposing Next.js development tools and diagnostics to coding agents. | MCP · Local | [Repo](https://github.com/vercel/next-devtools-mcp) |
 | [Oh My Android](https://royan.se/work/oh-my-android/) | macOS app with a stdio MCP server that lets AI agents control Android emulators and phones over adb, including screenshots, UI tree in dp, taps, and logcat. | Desktop · MCP · Local | [Website](https://royan.se/work/oh-my-android/) / [Docs](https://github.com/ateymoori/oh-my-android#readme) / [Repo](https://github.com/ateymoori/oh-my-android) |
@@ -458,6 +460,7 @@ Tools for tracing, monitoring, and debugging agent or LLM application behavior.
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records the prompts, tool calls, responses, and raw bytes exchanged between a coding agent and its model provider, then replays the run offline. | CLI · MCP · Local | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 | [PostHog LLM Analytics](https://posthog.com) | LLM observability product in PostHog that captures traces, spans, and sessions for AI-powered applications. | API · Web · Hosted | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Respan](https://respan.ai) | LLM engineering platform that unifies observability, evals, prompt optimization, and gateway for AI applications. | API · Web · Hosted | [Website](https://respan.ai) |
+| [traceroot](https://traceroot.ai) | Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, grouping repeated failures, and running evals. | Web · Hybrid | [Website](https://traceroot.ai) / [Docs](https://traceroot.ai/docs) / [Repo](https://github.com/traceroot-ai/traceroot) |
 | [TruLens](https://www.trulens.org) | Open-source library for tracing and evaluating AI agents, RAG systems, and LLM applications with feedback functions. | Web · Local | [Website](https://www.trulens.org) / [Docs](https://www.trulens.org/docs) / [Repo](https://github.com/truera/trulens) |
 | [Weights & Biases Weave](https://wandb.ai) | Framework and UI for debugging, tracing, and monitoring LLM applications with W&B observability. | API · Web · Hybrid | [Website](https://wandb.ai) / [Docs](https://docs.wandb.ai/guides/weave) / [Repo](https://github.com/wandb/weave) |
 | [WhyLabs OpenLLMTelemetry](https://whylabs.ai) | Python library that instruments LLM calls and sends OpenTelemetry traces and safeguards data to WhyLabs. | API · Local | [Website](https://whylabs.ai) / [Docs](https://docs.whylabs.ai/docs/openllmtelemetry) / [Repo](https://github.com/whylabs/openllmtelemetry) |
@@ -502,6 +505,7 @@ Self-hostable platforms and infrastructure for AI developer workflows.
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
 | [A7s Builder](https://builder.a7s.ai/) | Open-source full-stack AI app stack on TanStack Start and Cloudflare Workers/D1/R2 (cf CLI) for coding agents, with payments, admin console, Admin MCP, and A7s Analytics. | CLI · MCP · Template · Web · Self-hosted | [Website](https://builder.a7s.ai/) / [Docs](https://builder.a7s.ai/docs/) / [Repo](https://github.com/A7s-AI/a7s-builder) |
+| [ai-panel](https://ai.dtok.io) | MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and usage billing. | API · Web · Self-hosted | [Website](https://ai.dtok.io) / [Docs](https://docs.ai.dtok.io) / [Repo](https://github.com/ai-dashboad/ai-panel) |
 | [Alook](https://alook.ai) | Open-source collaboration workspace where people and local coding agents such as Claude Code, Codex, Cursor, and OpenCode share rooms and channels. | CLI · Desktop · Web · Hybrid | [Website](https://alook.ai) / [Docs](https://github.com/alookai/alook#readme) / [Repo](https://github.com/alookai/alook) |
 | [AnythingLLM](https://useanything.com) | Self-hosted RAG and agent platform with no-code agent builder and Docker Compose deployment options. | API · CLI · Web · Hybrid | [Website](https://useanything.com) / [Docs](https://docs.useanything.com) / [Repo](https://github.com/Mintplex-Labs/anything-llm) |
 | [Athenaeum](https://github.com/herakles-dev/athenaeum#readme) | Self-hosted semantic library platform with embeddings, chat UI, pgvector, and MCP server support. | API · MCP · Web · Self-hosted | [Docs](https://github.com/herakles-dev/athenaeum#readme) / [Repo](https://github.com/herakles-dev/athenaeum) |
@@ -695,14 +699,14 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
+- 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
 - 2026-12-18: [App Weft](https://vishalbg02.github.io/AppWeft/)
+- 2026-12-18: [traceroot](https://traceroot.ai)
+- 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
-- 2026-12-14: [Alook](https://alook.ai)
-- 2026-12-14: [Keenable MCP Server](https://keenable.ai)
-- 2026-12-10: [Muxflow](https://gal064.github.io/muxflow/)
 
 ## Needs review
 
@@ -731,7 +735,7 @@ Draft entries stay out of the main shelves until their metadata and sources are 
 | [Cline Prompts](https://github.com/cline/prompts) | Agent skill packs | Draft: source_model=not specified. | [Repo](https://github.com/cline/prompts) |
 | [Code Summarizer Action](https://github.com/marketplace/actions/code-summarizer) | Repo automation tools | Draft: verify current marketplace listing and name. | [Website](https://github.com/marketplace/actions/code-summarizer) / [Docs](https://github.com/kubescape/code-summarizer#readme) / [Repo](https://github.com/kubescape/code-summarizer) |
 
-_Showing 20 of 89 draft entries. Full queue in `data/tools.yml`._
+_Showing 20 of 90 draft entries. Full queue in `data/tools.yml`._
 
 ## Submit a tool
 
@@ -747,7 +751,7 @@ Use official sources, keep descriptions factual, and leave uncertain metadata as
 
 ## Roadmap
 
-- Review and promote 89 queued draft entries, prioritising thin shelves.
+- Review and promote 90 queued draft entries, prioritising thin shelves.
 - Expand thin reviewed shelves: AI devtools security (1 reviewed), Data and ML coding assistants (1 reviewed), Registries and curated lists (5 reviewed).
 - Populate empty shelves when quality entries are found: Prompt and workflow libraries, DevOps and SRE agents.
 - Act on the weekly maintenance reports: fix confirmed-broken links and re-verify stale entries.
