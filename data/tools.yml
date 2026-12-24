@@ -1092,6 +1092,34 @@
     - https://docs.useanything.com
     - https://github.com/Mintplex-Labs/anything-llm
     - https://useanything.com
+- slug: appweft
+  name: App Weft
+  description: Local MCP server that shares review threads between Claude Code and Codex, with model and reasoning effort controls for each request.
+  website_url: https://vishalbg02.github.io/AppWeft/
+  repo_url: https://github.com/vishalbg02/AppWeft
+  docs_url: https://github.com/vishalbg02/AppWeft#quick-start
+  categories:
+    - mcp-servers
+  tags:
+    - code-review
+    - mcp
+    - open-source
+    - orchestration
+  interfaces:
+    - cli
+    - desktop
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-18
+  last_checked: 2026-12-18
+  sources:
+    - https://github.com/vishalbg02/AppWeft
+    - https://github.com/vishalbg02/AppWeft/releases/latest
+    - https://pypi.org/project/appweft/
+    - https://www.npmjs.com/package/appweft
 - slug: arize-ax
   name: Arize AX
   description: Commercial agent and LLM observability platform built on Phoenix for tracing, evaluation, and monitoring production AI systems.
