@@ -9988,6 +9988,34 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/smol-ai/developer
+- slug: sophon-mcp
+  name: Sophon MCP
+  description: Zero-dependency MIT local MCP server, Agent Skill, CLI, GitHub Action, and pre-commit hook for offline PDF redaction-leak and metadata auditing.
+  website_url: https://sophon-mcp.readthedocs.io/en/latest/
+  repo_url: https://github.com/Sophon-LLC/sophon-mcp
+  docs_url: https://sophon-mcp.readthedocs.io/en/latest/
+  categories:
+    - ai-devtools-security
+    - mcp-servers
+  primary_category: mcp-servers
+  tags:
+    - cli
+    - mcp
+    - open-source
+    - security
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-24
+  last_checked: 2026-12-24
+  sources:
+    - https://github.com/Sophon-LLC/sophon-mcp
+    - https://registry.modelcontextprotocol.io/v0/servers?search=sophon-mcp
+    - https://sophon-mcp.readthedocs.io/en/latest/
 - slug: source-trace
   name: Source Trace
   description: AI git blame for every commit. See which lines came from AI and which model wrote them. Compare models by code survival rate. Team dashboard for adoption and AI metrics.
