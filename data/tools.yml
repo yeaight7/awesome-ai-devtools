@@ -6906,6 +6906,29 @@
   last_checked: 2026-05-15
   sources:
     - https://posit-dev.github.io/mcptools/
+- slug: memory-cloud
+  name: Memory Cloud
+  description: Hosted cloud memory shared across Claude Code, Cursor, Codex and other coding Agents through MCP, lifecycle hooks, and a CLI.
+  website_url: https://www.memcloud.app
+  repo_url: https://github.com/DomiAi2026/memory-cloud
+  categories:
+    - mcp-servers
+  tags:
+    - cli
+    - cloud
+    - mcp
+  interfaces:
+    - cli
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-25
+  last_checked: 2026-12-25
+  sources:
+    - https://github.com/DomiAi2026/memory-cloud
+    - https://www.memcloud.app
 - slug: mercury-cli
   name: Mercury CLI
   description: Open-source terminal coding agent with a built-in debugger (bundled Python and JavaScript adapters) and 57-language syntax-tree search and rewrite, on cloud or local models.
