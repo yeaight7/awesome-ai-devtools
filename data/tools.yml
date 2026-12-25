@@ -9689,6 +9689,33 @@
   sources:
     - https://github.com/FareedKhan-dev/scalable-rag-pipeline
     - https://github.com/FareedKhan-dev/scalable-rag-pipeline#readme
+- slug: sclaude
+  name: SClaude
+  description: Open-source harness for AI development with Claude Code. Scripts, not instructions, take each feature from issue to production, with AI review, demo videos and metrics.
+  website_url: https://sclaude.dev/
+  repo_url: https://github.com/personalautomation/SClaude
+  docs_url: https://github.com/personalautomation/SClaude/wiki
+  categories:
+    - coding-agents
+    - repo-automation-tools
+  primary_category: coding-agents
+  tags:
+    - agentic-coding
+    - code-review
+    - workflow-automation
+  interfaces:
+    - cli
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-25
+  last_checked: 2026-12-25
+  sources:
+    - https://github.com/personalautomation/SClaude
+    - https://github.com/personalautomation/SClaude/blob/main/LICENSE
+    - https://github.com/personalautomation/SClaude/wiki
+    - https://sclaude.dev/
 - slug: self-hosted-ai-package
   name: Self-hosted AI Package
   description: Open-source Docker Compose starter kit bundling Ollama, n8n, Supabase, Open WebUI, Flowise, Neo4j, Langfuse, and related tools.
