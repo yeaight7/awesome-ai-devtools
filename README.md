@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>418 tools</code> <code>328 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -78,7 +78,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
+[Agent observability](#agent-observability) (50) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
 
 ### Run locally/self-host
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 328 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -459,6 +459,7 @@ Tools for tracing, monitoring, and debugging agent or LLM application behavior.
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records the prompts, tool calls, responses, and raw bytes exchanged between a coding agent and its model provider, then replays the run offline. | CLI · MCP · Local | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 | [PostHog LLM Analytics](https://posthog.com) | LLM observability product in PostHog that captures traces, spans, and sessions for AI-powered applications. | API · Web · Hosted | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Respan](https://respan.ai) | LLM engineering platform that unifies observability, evals, prompt optimization, and gateway for AI applications. | API · Web · Hosted | [Website](https://respan.ai) |
+| [rigdiff](https://github.com/Sabdikay/rigdiff) | Local CLI that compares coding agent instructions, skills, and settings against Git history or a saved snapshot to show what changed. | CLI · Local | [Repo](https://github.com/Sabdikay/rigdiff) |
 | [traceroot](https://traceroot.ai) | Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, grouping repeated failures, and running evals. | Web · Hybrid | [Website](https://traceroot.ai) / [Docs](https://traceroot.ai/docs) / [Repo](https://github.com/traceroot-ai/traceroot) |
 | [TruLens](https://www.trulens.org) | Open-source library for tracing and evaluating AI agents, RAG systems, and LLM applications with feedback functions. | Web · Local | [Website](https://www.trulens.org) / [Docs](https://www.trulens.org/docs) / [Repo](https://github.com/truera/trulens) |
 | [Weights & Biases Weave](https://wandb.ai) | Framework and UI for debugging, tracing, and monitoring LLM applications with W&B observability. | API · Web · Hybrid | [Website](https://wandb.ai) / [Docs](https://docs.wandb.ai/guides/weave) / [Repo](https://github.com/wandb/weave) |
@@ -698,6 +699,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-25: [rigdiff](https://github.com/Sabdikay/rigdiff)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
 - 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
@@ -705,7 +707,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 ## Needs review
 

@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -271,6 +271,7 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [RepoMix](https://github.com/microsoft/repomix) | Documentation agents | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/microsoft/repomix#readme) / [Repo](https://github.com/microsoft/repomix) |
 | [Respan](https://respan.ai) | Agent observability | No | No | No | No | No | No | [Website](https://respan.ai) |
 | [Rhesis AI](https://www.rhesis.ai) | Agent evals | Yes | No | Yes | Yes | No | No | [Website](https://www.rhesis.ai) / [Docs](https://docs.rhesis.ai) / [Repo](https://github.com/rhesis-ai/rhesis) |
+| [rigdiff](https://github.com/Sabdikay/rigdiff) | Agent observability | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/Sabdikay/rigdiff) |
 | [Roo Code](https://roocode.com/) | Coding agents | Yes | No | No | Yes | Yes | Yes | [Website](https://roocode.com/) / [Docs](https://docs.roocode.com/) / [Repo](https://github.com/RooCodeInc/Roo-Code) |
 | [roomode](https://github.com/upamune/roomode) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/upamune/roomode) |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Coding agents | Yes | No | Yes | Yes | No | Yes | [Docs](https://github.com/ruvnet/ruflo#readme) / [Repo](https://github.com/ruvnet/ruflo) |

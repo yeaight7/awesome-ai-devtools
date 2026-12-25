@@ -9487,6 +9487,29 @@
     - https://docs.rhesis.ai
     - https://github.com/rhesis-ai/rhesis
     - https://www.rhesis.ai
+- slug: rigdiff
+  name: rigdiff
+  description: Local CLI that compares coding agent instructions, skills, and settings against Git history or a saved snapshot to show what changed.
+  website_url: https://github.com/Sabdikay/rigdiff
+  repo_url: https://github.com/Sabdikay/rigdiff
+  categories:
+    - agent-observability
+  tags:
+    - cli
+    - debugging
+    - local-first
+    - observability
+  interfaces:
+    - cli
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-25
+  last_checked: 2026-12-25
+  sources:
+    - https://github.com/Sabdikay/rigdiff
+    - https://www.npmjs.com/package/rigdiff
 - slug: roo-code
   name: Roo Code
   description: Open-source coding agent for VS Code and cloud agents that can code, review, and automate repository tasks.
