@@ -11266,6 +11266,26 @@
     - https://docs.mcp-b.ai/explanation/webmcp-vs-mcp
     - https://github.com/webmachinelearning/webmcp
     - https://webmcp.dev
+- slug: webmcply-free-webmcp-tools
+  name: WebMCPly Free WebMCP Tools
+  description: Free browser-based suite of 15 WebMCP tools for schema validation, form conversion, compatibility checks, security review, and starter code generation.
+  website_url: https://webmcply.com/tools
+  categories:
+    - mcp-tooling
+  tags:
+    - devtools
+    - mcp
+  interfaces:
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-25
+  last_checked: 2026-12-25
+  sources:
+    - https://webmcply.com/
+    - https://webmcply.com/tools
 - slug: webvoyager
   name: WebVoyager
   description: LMM-powered web agent that completes end-to-end tasks on real websites using visual and textual signals in a Selenium environment.

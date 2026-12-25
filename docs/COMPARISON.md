@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -322,6 +322,7 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [Webagent (webagent-cloud)](https://github.com/webagent-cloud/webagent) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/webagent-cloud/webagent) |
 | [WebLLM](https://webllm.mlc.ai) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Website](https://webllm.mlc.ai) / [Docs](https://github.com/mlc-ai/web-llm#readme) / [Repo](https://github.com/mlc-ai/web-llm) |
 | [WebMCP JavaScript Library](https://webmcp.dev) | MCP tooling | Yes | Yes | No | No | No | Yes | [Website](https://webmcp.dev) / [Docs](https://docs.mcp-b.ai/explanation/webmcp-vs-mcp) / [Repo](https://github.com/webmachinelearning/webmcp) |
+| [WebMCPly Free WebMCP Tools](https://webmcply.com/tools) | MCP tooling | No | No | No | No | No | Yes | [Website](https://webmcply.com/tools) |
 | [WebVoyager](https://github.com/MinorJerry/WebVoyager) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/MinorJerry/WebVoyager) |
 | [Weights & Biases Weave](https://wandb.ai) | Agent observability | Yes | No | No | No | No | No | [Website](https://wandb.ai) / [Docs](https://docs.wandb.ai/guides/weave) / [Repo](https://github.com/wandb/weave) |
 | [whatbroke](https://github.com/arthi-arumugam-git/whatbroke) | Agent evals | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/arthi-arumugam-git/whatbroke) |
