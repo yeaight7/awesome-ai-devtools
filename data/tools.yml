@@ -789,6 +789,41 @@
     - https://github.com/AIGNE-io/aigne-doc-smith
     - https://shyft.ai/skills/aigne-doc-smith
     - https://www.aigne.io
+- slug: aigov-core
+  name: AIGov Core
+  description: Self-hostable governance runtime with a hash-linked evidence ledger, deterministic verdicts and authorization checks for registered smolagents tools.
+  website_url: https://github.com/AIGovDev/aigov-core
+  repo_url: https://github.com/AIGovDev/aigov-core
+  docs_url: https://github.com/AIGovDev/aigov-core/blob/60328855582a928d02c798187dbea35e42cdfa20/docs/quickstart-5min.md
+  categories:
+    - ai-devtools-security
+  primary_category: ai-devtools-security
+  tags:
+    - api
+    - cli
+    - mcp
+    - open-source
+    - security
+    - self-hosted
+    - tool-calling
+    - verification
+  interfaces:
+    - api
+    - cli
+    - library
+    - mcp
+  deployment: self-hosted
+  source_model: open-source
+  license: AGPL-3.0
+  curation_status: reviewed
+  review_notes: Authorization is scoped to registered wrappers; the general runtime endpoint does not intercept every agent action.
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/AIGovDev/aigov-core/blob/60328855582a928d02c798187dbea35e42cdfa20/docs/integrations/smolagents-trusted-execution.md
+    - https://github.com/AIGovDev/aigov-core/blob/60328855582a928d02c798187dbea35e42cdfa20/docs/quickstart-5min.md
+    - https://github.com/AIGovDev/aigov-core/blob/60328855582a928d02c798187dbea35e42cdfa20/LICENSE
+    - https://github.com/AIGovDev/aigov-core/tree/60328855582a928d02c798187dbea35e42cdfa20
 - slug: alook
   name: Alook
   description: Open-source collaboration workspace where people and local coding agents such as Claude Code, Codex, Cursor, and OpenCode share rooms and channels.
