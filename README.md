@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>418 tools</code> <code>328 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -70,7 +70,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Build with agents
 
-[Coding agents](#coding-agents) (38) · [Terminal agents](#terminal-agents) (24) · [IDE assistants](#ide-assistants) (17) · [Browser agents](#browser-agents) (26)
+[Coding agents](#coding-agents) (39) · [Terminal agents](#terminal-agents) (24) · [IDE assistants](#ide-assistants) (17) · [Browser agents](#browser-agents) (26)
 
 ### Extend agents
 
@@ -86,11 +86,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Automate repo work
 
-[Repo automation tools](#repo-automation-tools) (29) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
+[Repo automation tools](#repo-automation-tools) (30) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 328 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,6 +189,7 @@ Agentic tools that can inspect, modify, and reason about source code.
 | [Refact.ai](https://refact.ai/) | Coding agent for IDEs and enterprises that can automate coding, debugging, testing, and documentation tasks. | IDE · Web · Hybrid | [Website](https://refact.ai/) / [Docs](https://docs.refact.ai/) / [Repo](https://github.com/smallcloudai/refact-vscode) |
 | [Roo Code](https://roocode.com/) | Open-source coding agent for VS Code and cloud agents that can code, review, and automate repository tasks. | CLI · IDE · Web · Hybrid | [Website](https://roocode.com/) / [Docs](https://docs.roocode.com/) / [Repo](https://github.com/RooCodeInc/Roo-Code) |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Enterprise-grade multi-agent orchestration framework for Claude that deploys 60+ specialized AI agents with shared memory, RAG, and swarm coordination across machines and teams. | API · CLI · Web · Self-hosted | [Docs](https://github.com/ruvnet/ruflo#readme) / [Repo](https://github.com/ruvnet/ruflo) |
+| [SClaude](https://sclaude.dev/) | Open-source harness for AI development with Claude Code. Scripts, not instructions, take each feature from issue to production, with AI review, demo videos and metrics. | CLI · Local | [Website](https://sclaude.dev/) / [Docs](https://github.com/personalautomation/SClaude/wiki) / [Repo](https://github.com/personalautomation/SClaude) |
 | [Sillage](https://github.com/MarlBurroW/sillage) | Self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your machine, with server-side session journals, worktrees, and full-text search. | CLI · MCP · Web · Self-hosted | [Repo](https://github.com/MarlBurroW/sillage) |
 | [SWE-agent](https://swe-agent.com/) | Open-source agent for resolving real repository issues and automating software engineering tasks. | CLI · Local | [Website](https://swe-agent.com/) / [Docs](https://swe-agent.com/latest/) / [Repo](https://github.com/swe-agent/swe-agent) |
 | [Sweep](https://sweep.dev/) | JetBrains-focused coding assistant with agent mode, repo edits, AI code review, and MCP integration. | IDE · Hybrid | [Website](https://sweep.dev/) / [Docs](https://docs.sweep.dev/) / [Repo](https://github.com/sweepai/sweep) |
@@ -601,6 +602,7 @@ AI tools that automate repository checks, changes, pull requests, or maintenance
 | [release-it](https://github.com/release-it/release-it) | Generic CLI tool to automate versioning, tagging, changelog, and package publishing as part of release workflows. | CLI · Local | [Repo](https://github.com/release-it/release-it) |
 | [Renovate](https://docs.renovatebot.com) | Automated dependency update bot that scans repositories and opens pull requests to keep dependencies up to date. | CLI · GitHub app · Hybrid | [Docs](https://docs.renovatebot.com) / [Repo](https://github.com/renovatebot/renovate) |
 | [Roo Code](https://roocode.com/) | Open-source coding agent for VS Code and cloud agents that can code, review, and automate repository tasks. | CLI · IDE · Web · Hybrid | [Website](https://roocode.com/) / [Docs](https://docs.roocode.com/) / [Repo](https://github.com/RooCodeInc/Roo-Code) |
+| [SClaude](https://sclaude.dev/) | Open-source harness for AI development with Claude Code. Scripts, not instructions, take each feature from issue to production, with AI review, demo videos and metrics. | CLI · Local | [Website](https://sclaude.dev/) / [Docs](https://github.com/personalautomation/SClaude/wiki) / [Repo](https://github.com/personalautomation/SClaude) |
 | [semantic-release](https://semantic-release.gitbook.io/semantic-release/recipes/ci-configurations/github-actions) | CLI tool that automates semantic versioning, changelog generation, tagging, and publishing from commit history. | CLI · Local | [Docs](https://semantic-release.gitbook.io/semantic-release/recipes/ci-configurations/github-actions) / [Repo](https://github.com/semantic-release/semantic-release) |
 | [Shelfi AI GitHub Bot](https://shelfi.sh/features/github-ai-bot/) | AI-powered GitHub bot that analyzes pull requests and suggests documentation updates tied to code changes. | GitHub app · Web · Hosted | [Docs](https://shelfi.sh/features/github-ai-bot/) |
 | [stack-attack](https://github.com/taneliang/stack-attack) | CLI tool that helps developers create, manipulate, and land stacks of pull requests instead of single large PRs. | CLI · Local | [Repo](https://github.com/taneliang/stack-attack) |
@@ -698,6 +700,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-25: [SClaude](https://sclaude.dev/)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
 - 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
@@ -705,7 +708,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 ## Needs review
 
