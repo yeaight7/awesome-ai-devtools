@@ -6320,6 +6320,31 @@
     - https://github.com/QuantGeekDev/mcp-framework
     - https://lobehub.com/nl/mcp/quantgeekdev-mcp-framework
     - https://www.npmjs.com/package/@magnolia-solutions/mcp-framework
+- slug: martllm
+  name: MartLLM
+  description: Hosted market and MCP server that returns the price per call for 1,400+ chat, image, video and speech models, so an agent picks an already-priced one.
+  website_url: https://martllm.com
+  repo_url: https://github.com/al-global-tech/martllm
+  docs_url: https://martllm.com/docs/mcp
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - model-context-protocol
+    - model-pricing
+  interfaces:
+    - api
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: draft
+  review_notes: "Draft: categories and tags assigned by submitter, hosted proprietary service."
+  added: 2026-12-25
+  last_checked: 2026-12-25
+  sources:
+    - https://martllm.com
+    - https://martllm.com/docs/mcp
 - slug: mastra-observability
   name: Mastra Observability
   description: Observability module in Mastra for tracing, monitoring, and evaluating LLM agents and workflows via OpenTelemetry.
