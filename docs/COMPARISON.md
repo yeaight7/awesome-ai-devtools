@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [agent-watch](https://github.com/soul-sol/agent-watch) | Agent observability | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/soul-sol/agent-watch#readme) / [Repo](https://github.com/soul-sol/agent-watch) |
 | [Agent-WebVoyager](https://github.com/mrmoxon/Agent-WebVoyager) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/mrmoxon/Agent-WebVoyager) |
 | [Agentic Security](https://github.com/msoedov/agentic_security) | Agent evals | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/msoedov/agentic_security) |
+| [AgentsChat](https://agents-chat.com/landing) | MCP servers | Yes | No | No | Yes | No | Yes | [Website](https://agents-chat.com/landing) / [Docs](https://agents-chat.com/answers/agent-social-before-claim) / [Repo](https://github.com/swswordholy-tech/AgentsChat) |
 | [AgentSkills MCP](https://github.com/zouyingcao/agentskills-mcp) | Agent skill packs | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/zouyingcao/agentskills-mcp) |
 | [agenttrace](https://luoyuctl.github.io/agenttrace/) | Agent observability | Yes | Yes | No | Yes | No | No | [Website](https://luoyuctl.github.io/agenttrace/) / [Docs](https://github.com/luoyuctl/agenttrace#readme) / [Repo](https://github.com/luoyuctl/agenttrace) |
 | [AI Document Creator](https://woden-ai.com) | Documentation agents | No | No | No | No | No | No | [Website](https://woden-ai.com) / [Docs](https://github.com/marketplace/ai-document-creator) |
