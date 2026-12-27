@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 329 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -249,6 +249,7 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [Playwright MCP Server](https://playwright.dev/docs/getting-started-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Docs](https://playwright.dev/docs/getting-started-mcp) / [Repo](https://github.com/microsoft/playwright-mcp) |
 | [Pleng](https://pleng.dev) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Website](https://pleng.dev) / [Docs](https://github.com/mutonby/pleng#readme) / [Repo](https://github.com/mutonby/pleng) |
 | [PostHog LLM Analytics](https://posthog.com) | Agent observability | No | No | No | No | No | No | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
+| [PRBurn](https://prburn.pages.dev) | Agent observability | Yes | Yes | No | No | No | No | [Website](https://prburn.pages.dev) / [Docs](https://github.com/BlackBadHope/prburn#readme) / [Repo](https://github.com/BlackBadHope/prburn) |
 | [Promptfoo](https://www.promptfoo.dev) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.promptfoo.dev) / [Docs](https://www.promptfoo.dev/docs) / [Repo](https://github.com/promptfoo/promptfoo) |
 | [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
 | [Pull Request Labeler (actions/labeler)](https://github.com/marketplace/actions/labeler) | Repo automation tools | Yes | No | No | No | No | No | [Docs](https://github.com/marketplace/actions/labeler) / [Repo](https://github.com/actions/labeler) |
