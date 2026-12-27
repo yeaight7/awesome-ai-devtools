@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>418 tools</code> <code>328 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (20) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 328 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,9 +141,9 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/master/examples) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/ggml-org/llama.cpp/tree/master/examples) / [Repo](https://github.com/ggml-org/llama.cpp) |
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
+| [MCP OAuth Preflight](https://github.com/yahelamos1811-maker/mcp-oauth-preflight) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yahelamos1811-maker/mcp-oauth-preflight#readme) / [Repo](https://github.com/yahelamos1811-maker/mcp-oauth-preflight) |
 | [mcp-cli (wong2)](https://www.npmjs.com/package/@wong2/mcp-cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Website](https://www.npmjs.com/package/@wong2/mcp-cli) / [Repo](https://github.com/wong2/mcp-cli) |
 | [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
-| [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 
 <p align="center"><img src="assets/awesome-ai-devtools-social-preview.gif" alt="Awesome AI Devtools ecosystem map" width="100%"></p>
 
@@ -350,6 +350,7 @@ Developer tools for building, testing, debugging, or managing MCP systems.
 | [MCP Clients Registry](https://github.com/TianqiZhang/mcp-client-registry) | Community-maintained registry mapping MCP client identifiers to official client names and metadata. | Library | [Repo](https://github.com/TianqiZhang/mcp-client-registry) |
 | [MCP Framework (QuantGeekDev)](https://mcp-framework.com/) | TypeScript-first framework and CLI for building MCP servers with automatic discovery and multi-transport support. | CLI · Framework | [Docs](https://mcp-framework.com/) / [Repo](https://github.com/QuantGeekDev/mcp-framework) |
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | Official visual and command-line testing tool for developing, inspecting, and debugging Model Context Protocol servers. | CLI · MCP · Web · Local | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
+| [MCP OAuth Preflight](https://github.com/yahelamos1811-maker/mcp-oauth-preflight) | Python CLI for validating remote MCP OAuth discovery metadata from local JSON, with optional credential-free HTTPS metadata retrieval. | CLI · Local | [Docs](https://github.com/yahelamos1811-maker/mcp-oauth-preflight#readme) / [Repo](https://github.com/yahelamos1811-maker/mcp-oauth-preflight) |
 | [MCP Registry](https://registry.modelcontextprotocol.io) | Community-driven registry service and REST API for publishing and discovering Model Context Protocol servers. | API · Hybrid | [Website](https://registry.modelcontextprotocol.io) / [Docs](https://modelcontextprotocol.io/registry/about) / [Repo](https://github.com/modelcontextprotocol/registry) |
 | [MCP Registry Server (KBB99)](https://mcpservers.org/servers/KBB99/mcp-registry-server) | MCP server that exposes semantic search and retrieval over an MCP registry for discovering other servers. | MCP · Self-hosted | [Website](https://mcpservers.org/servers/KBB99/mcp-registry-server) / [Repo](https://github.com/KBB99/mcp-registry-server) |
 | [MCP Rust SDK (rmcp)](https://crates.io/crates/rmcp) | Rust SDK for implementing MCP clients and servers, published as the rmcp crate. | Library | [Docs](https://crates.io/crates/rmcp) / [Repo](https://github.com/modelcontextprotocol/rust-sdk) |
@@ -698,6 +699,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-27: [MCP OAuth Preflight](https://github.com/yahelamos1811-maker/mcp-oauth-preflight)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
 - 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
@@ -705,7 +707,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 ## Needs review
 

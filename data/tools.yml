@@ -6593,6 +6593,29 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/marcosnils/mcp-kubernetes
+- slug: mcp-oauth-preflight
+  name: MCP OAuth Preflight
+  description: Python CLI for validating remote MCP OAuth discovery metadata from local JSON, with optional credential-free HTTPS metadata retrieval.
+  website_url: https://github.com/yahelamos1811-maker/mcp-oauth-preflight
+  repo_url: https://github.com/yahelamos1811-maker/mcp-oauth-preflight
+  docs_url: https://github.com/yahelamos1811-maker/mcp-oauth-preflight#readme
+  categories:
+    - mcp-tooling
+  tags:
+    - cli
+    - mcp
+    - validation
+  interfaces:
+    - cli
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-27
+  last_checked: 2026-12-27
+  sources:
+    - https://github.com/yahelamos1811-maker/mcp-oauth-preflight/blob/3ee1549019da80c1fcb712be0bdeb44faf7a2d4f/LICENSE
+    - https://github.com/yahelamos1811-maker/mcp-oauth-preflight/blob/3ee1549019da80c1fcb712be0bdeb44faf7a2d4f/README.md
 - slug: mcp-openapi
   name: MCP OpenAPI Bridge
   description: MCP server that generates tools from OpenAPI specs so AI assistants can call arbitrary REST APIs.
