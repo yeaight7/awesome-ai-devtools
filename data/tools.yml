@@ -8698,6 +8698,33 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/Codium-ai/pr-agent
+- slug: prburn
+  name: PRBurn
+  description: Client-side GitHub PR forensics and CI burn auditor with an 800-PR coding-agent benchmark, offline JSON mode, and generated CI guardrails.
+  website_url: https://prburn.pages.dev
+  repo_url: https://github.com/BlackBadHope/prburn
+  docs_url: https://github.com/BlackBadHope/prburn#readme
+  categories:
+    - agent-observability
+    - repo-automation-tools
+  primary_category: agent-observability
+  tags:
+    - benchmarking
+    - ci
+    - code-review
+    - cost-tracking
+    - open-source
+  interfaces:
+    - web
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-27
+  last_checked: 2026-12-27
+  sources:
+    - https://github.com/BlackBadHope/prburn
+    - https://prburn.pages.dev
 - slug: proactive-documentation-assistant
   name: Proactive Documentation Assistant
   description: Agent that monitors Git repos and suggests README and docstring updates based on code changes.
