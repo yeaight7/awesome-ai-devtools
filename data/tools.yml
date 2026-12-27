@@ -9577,6 +9577,29 @@
     - https://github.com/ruvnet/ruflo
     - https://myaiguide.co/repos/ruflo
     - https://www.agentupdate.ai/product/ruflo/
+- slug: run-ledger
+  name: Run Ledger
+  description: Compares up to eight scored CSV files offline and shows which LLM test cases gained or lost a passing result under a time limit.
+  website_url: https://anonark.com/run-ledger
+  docs_url: https://anonark.com/run-ledger-sharing
+  categories:
+    - agent-evals
+  tags:
+    - evals
+    - experiments
+    - offline
+    - regression-testing
+  interfaces:
+    - browser
+  deployment: local
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-27
+  last_checked: 2026-12-27
+  sources:
+    - https://anonark.com/run-ledger
+    - https://anonark.com/run-ledger-sharing
 - slug: sanctum
   name: Sanctum
   description: Self-hosted AI coding agent that runs inside your infra with filesystem, git, and shell access to implement changes securely.
