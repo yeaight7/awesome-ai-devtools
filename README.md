@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>418 tools</code> <code>328 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (35) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
 
 ### Operate agents
 
@@ -86,11 +86,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Automate repo work
 
-[Repo automation tools](#repo-automation-tools) (29) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
+[Repo automation tools](#repo-automation-tools) (29) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (11)
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 328 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -142,8 +142,8 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
 | [mcp-cli (wong2)](https://www.npmjs.com/package/@wong2/mcp-cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Website](https://www.npmjs.com/package/@wong2/mcp-cli) / [Repo](https://github.com/wong2/mcp-cli) |
+| [MiniPerf](https://miniperf.io/) | Test generation agents | Yes | Yes | No | Yes | No | Yes | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 | [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
-| [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Agent observability | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 
 <p align="center"><img src="assets/awesome-ai-devtools-social-preview.gif" alt="Awesome AI Devtools ecosystem map" width="100%"></p>
 
@@ -310,6 +310,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [LogNorm](https://lognorm.com) | Hosted MCP server that hands a site's SEO and AI-visibility backlog (audits, fixes, content drafts) to coding agents. | MCP · Hosted | [Website](https://lognorm.com) / [Docs](https://lognorm.com/docs/agents) / [Repo](https://github.com/lognorm/lognorm-mcp) |
 | [Magic Hour MCP Server](https://magichour.ai/mcp) | Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP. | MCP · Hosted | [Website](https://magichour.ai/mcp) / [Docs](https://docs.magichour.ai/) / [Repo](https://github.com/magichourhq/magic-hour-mcp) |
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | CLI tool for packaging local MCP servers into installable .mcpb files. | CLI · Local | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
+| [MiniPerf](https://miniperf.io/) | TypeScript CLI and local MCP server that writes, runs, and debugs API, browser, and load tests from YAML and plain-English browser steps. | CLI · MCP · Local | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 | [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) | MCP server for exposing Next.js development tools and diagnostics to coding agents. | MCP · Local | [Repo](https://github.com/vercel/next-devtools-mcp) |
 | [Oh My Android](https://royan.se/work/oh-my-android/) | macOS app with a stdio MCP server that lets AI agents control Android emulators and phones over adb, including screenshots, UI tree in dp, taps, and logcat. | Desktop · MCP · Local | [Website](https://royan.se/work/oh-my-android/) / [Docs](https://github.com/ateymoori/oh-my-android#readme) / [Repo](https://github.com/ateymoori/oh-my-android) |
 | [PlaceCall](https://voygr.tech/placecall/) | Remote MCP server and REST API that let AI agents phone US businesses and return the call outcome and transcript. | API · MCP · Hosted | [Website](https://voygr.tech/placecall/) / [Docs](https://api.voygr.tech/docs) / [Repo](https://github.com/voygr-tech/placecall) |
@@ -677,6 +678,7 @@ AI tools that create, improve, or maintain automated tests.
 | [Amazon Q Developer](https://aws.amazon.com/q/developer/) | AWS coding assistant with IDE, CLI, and GitHub agents for coding, testing, review, and transformations. | CLI · GitHub app · IDE · Hybrid | [Website](https://aws.amazon.com/q/developer/) / [Docs](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html) |
 | [behave](https://github.com/emirmrkaljevic/behave) | CLI and MCP server that records a command-line tool as a black box (cases generated from --help and the man page) and diffs a rewrite or refactor against that recording. | CLI · MCP · Local | [Docs](https://github.com/emirmrkaljevic/behave/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/behave) |
 | [Junie](https://www.jetbrains.com/junie/) | JetBrains coding agent for IDEs and terminal that plans, edits, tests, and reviews project changes. | CLI · IDE · Hybrid | [Website](https://www.jetbrains.com/junie/) / [Docs](https://www.jetbrains.com/help/ai-assistant/junie-agent.html) / [Repo](https://github.com/JetBrains/junie) |
+| [MiniPerf](https://miniperf.io/) | TypeScript CLI and local MCP server that writes, runs, and debugs API, browser, and load tests from YAML and plain-English browser steps. | CLI · MCP · Local | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 | [Qodo](https://www.qodo.ai/) | Code review and IDE assistant product focused on reviewing diffs, tests, and repository context. | GitHub app · IDE · Hosted | [Website](https://www.qodo.ai/) / [Docs](https://docs.qodo.ai/) |
 | [Qodo-Cover](https://github.com/qodo-ai/qodo-cover) | AI-powered tool that automatically generates unit tests and improves code coverage, runnable as a CLI or in CI. | CLI · GitHub app · Hybrid | [Docs](https://github.com/qodo-ai/qodo-cover#readme) / [Repo](https://github.com/qodo-ai/qodo-cover) |
 | [Refact.ai](https://refact.ai/) | Coding agent for IDEs and enterprises that can automate coding, debugging, testing, and documentation tasks. | IDE · Web · Hybrid | [Website](https://refact.ai/) / [Docs](https://docs.refact.ai/) / [Repo](https://github.com/smallcloudai/refact-vscode) |
@@ -698,6 +700,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
 - 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
@@ -705,7 +708,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
 - 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
 - 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
-- 2026-12-15: [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)
 
 ## Needs review
 

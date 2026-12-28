@@ -6957,6 +6957,38 @@
   last_checked: 2026-05-07
   sources:
     - https://github.com/microsoft/skills
+- slug: miniperf
+  name: MiniPerf
+  description: TypeScript CLI and local MCP server that writes, runs, and debugs API, browser, and load tests from YAML and plain-English browser steps.
+  website_url: https://miniperf.io/
+  repo_url: https://github.com/MaxoPerf/miniperf
+  docs_url: https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md
+  categories:
+    - mcp-servers
+    - test-generation-agents
+  primary_category: test-generation-agents
+  tags:
+    - browser-automation
+    - ci
+    - cli
+    - mcp
+    - open-source
+    - playwright
+    - testing
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-28
+  last_checked: 2026-12-28
+  sources:
+    - https://github.com/MaxoPerf/miniperf
+    - https://github.com/MaxoPerf/miniperf/blob/main/LICENSE
+    - https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md
+    - https://www.npmjs.com/package/@maxoperf/miniperf
 - slug: mintlify
   name: Mintlify
   description: AI-native documentation platform that generates and maintains docs and API references from repositories.
