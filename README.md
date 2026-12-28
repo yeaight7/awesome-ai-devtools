@@ -100,6 +100,7 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [Anthropic Skills](https://github.com/anthropics/skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/anthropics/skills) |
 | [Superpowers](https://github.com/obra/superpowers) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/obra/superpowers) |
 | [Aider](https://aider.chat/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://aider.chat/) / [Docs](https://aider.chat/docs/) / [Repo](https://github.com/Aider-AI/aider) |
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | Local CLI and MCP server that scans staged diffs for secrets, gates destructive commands, and runs mutation and flaky-test checks. | CLI · MCP · Local | [Docs](https://github.com/z99wE/soloknuckle#readme) / [Repo](https://github.com/z99wE/soloknuckle) |
 | [Cline](https://docs.cline.bot/introduction/overview) | Coding agents | Yes | No | No | Yes | Yes | Yes | [Docs](https://docs.cline.bot/introduction/overview) / [Repo](https://github.com/cline/cline) |
 | [OpenCode](https://opencode.ai/) | Coding agents | Yes | Yes | No | Yes | Yes | Yes | [Website](https://opencode.ai/) / [Docs](https://opencode.ai/docs/) / [Repo](https://github.com/anomalyco/opencode) |
 | [OpenHands](https://openhands.dev/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://openhands.dev/) / [Docs](https://docs.openhands.dev/overview/quickstart) / [Repo](https://github.com/OpenHands/OpenHands) |
@@ -757,3 +758,5 @@ Use official sources, keep descriptions factual, and leave uncertain metadata as
 - Improve generated filter views and category-level comparisons.
 - Keep the schema small and strict as the catalog grows.
 
+
+- 2026-11-30: [Soloknuckle](https://github.com/z99wE/soloknuckle)
