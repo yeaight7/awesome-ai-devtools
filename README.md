@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>425 tools</code> <code>335 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -78,7 +78,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (3)
+[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (26) · [AI devtools security](#ai-devtools-security) (3)
 
 ### Run locally/self-host
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 335 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -500,6 +500,7 @@ Evaluation frameworks and systems for agents, LLM apps, and developer workflows.
 | [RAG Evaluation Harnesses](https://github.com/RulinShao/RAG-evaluation-harnesses) | Evaluation harness adapted from lm-evaluation-harness for retrieval-augmented generation tasks. | CLI · Framework · Library | [Repo](https://github.com/RulinShao/RAG-evaluation-harnesses) |
 | [RAGAS](https://docs.ragas.io) | Open-source toolkit for automated evaluation of RAG systems using reference-free and reference-based metrics. | CLI · Framework · Library | [Website](https://docs.ragas.io) / [Docs](https://docs.ragas.io/en/latest/) / [Repo](https://github.com/vibrantlabsai/ragas) |
 | [Rhesis AI](https://www.rhesis.ai) | Open-source collaborative testing platform for LLM and agentic applications with UI, SDK, and CI integration. | API · CLI · Framework · Web | [Website](https://www.rhesis.ai) / [Docs](https://docs.rhesis.ai) / [Repo](https://github.com/rhesis-ai/rhesis) |
+| [Run Ledger](https://anonark.com/run-ledger) | Compares up to eight scored CSV files offline and shows which LLM test cases gained or lost a passing result under a time limit. | Browser · Local | [Website](https://anonark.com/run-ledger) / [Docs](https://anonark.com/run-ledger-sharing) |
 | [Unitxt](https://www.unitxt.ai) | IBM-backed library and catalog for textual data preparation and evaluation of generative language models across many tasks. | CLI · Framework · Library | [Website](https://www.unitxt.ai) / [Docs](https://www.unitxt.ai/en/main/docs/introduction.html) / [Repo](https://github.com/ibm/unitxt) |
 | [Vectara Open Evaluation UI](https://www.vectara.com/blog/open-evaluation) | Web UI for loading reports from Open RAG Eval and comparing RAG configurations across queries and metrics. | Framework · Web | [Website](https://www.vectara.com/blog/open-evaluation) / [Docs](https://docs.vectara.com/docs/hallucination-and-evaluation/open-eval-framework) |
 | [whatbroke](https://github.com/arthi-arumugam-git/whatbroke) | CLI that diffs an AI agent's behavior between two runs, comparing tool calls, args, cost, latency, and outcome flips. | CLI · Local | [Repo](https://github.com/arthi-arumugam-git/whatbroke) |
@@ -711,11 +712,11 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
 - 2026-12-27: [Plex AI](https://pnet.cloud/projects/plex-ai)
+- 2026-12-27: [Run Ledger](https://anonark.com/run-ledger)
 - 2026-12-23: [Mova UI](https://mova-ui.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
 - 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
-- 2026-12-22: [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe)
 
 ## Needs review
 
