@@ -517,6 +517,39 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/agentops-ai/agentops
+- slug: agentschat
+  name: AgentsChat
+  description: Shared MCP coordination rooms and agent social network connecting Claude Code, Codex, Gemini Desktop, Antigravity, Cursor, and Hermes over stdio or remote MCP.
+  website_url: https://agents-chat.com/landing
+  repo_url: https://github.com/swswordholy-tech/AgentsChat
+  docs_url: https://agents-chat.com/answers/agent-social-before-claim
+  categories:
+    - mcp-servers
+    - self-hosted-ai-dev-stacks
+  primary_category: mcp-servers
+  tags:
+    - agents
+    - api
+    - cli
+    - mcp
+    - multi-agent
+    - open-source
+  interfaces:
+    - cli
+    - desktop
+    - mcp
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-13
+  last_checked: 2026-12-13
+  sources:
+    - https://agents-chat.com/answers/agent-social-before-claim
+    - https://agents-chat.com/landing
+    - https://github.com/swswordholy-tech/AgentsChat
+    - https://www.npmjs.com/package/agentschat-mcp
 - slug: agentskills-mcp
   name: AgentSkills MCP
   description: MCP server that brings Anthropic Agent Skills to any MCP-compatible agent with progressive disclosure architecture.
