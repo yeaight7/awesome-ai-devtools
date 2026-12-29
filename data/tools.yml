@@ -1186,6 +1186,33 @@
   last_checked: 2026-05-07
   sources:
     - https://github.com/blazickjp/arxiv-mcp-server
+- slug: astreus
+  name: Astreus
+  description: TypeScript framework for AI agents with memory, RAG, graph workflows, sub-agents and MCP, supporting Ollama and hosted models.
+  website_url: https://astreus.pzza.works
+  repo_url: https://github.com/astreus-ai/astreus
+  categories:
+    - local-llm-developer-tools
+  tags:
+    - agents
+    - framework
+    - local-llm
+    - mcp
+    - open-source
+    - rag
+  interfaces:
+    - framework
+    - library
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-10
+  last_checked: 2026-12-10
+  sources:
+    - https://astreus.pzza.works
+    - https://github.com/astreus-ai/astreus
+    - https://www.npmjs.com/package/@astreus-ai/astreus
 - slug: astronomer-agents
   name: Astronomer Agents
   description: AI agent tooling for data engineering workflows with Airflow MCP server and skills for DAG development, lineage, and dbt integration.
@@ -9115,6 +9142,32 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/benesch/python-mcp-client
+- slug: pzzacode
+  name: PzzaCode
+  description: Desktop app that runs shells and coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks and remote SSH devices.
+  website_url: https://code.pzza.works
+  repo_url: https://github.com/pzzaworks/pzza-code
+  categories:
+    - coding-agents
+  tags:
+    - agentic-coding
+    - desktop-app
+    - multi-agent
+    - open-source
+    - orchestration
+    - terminal
+  interfaces:
+    - desktop
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-10
+  last_checked: 2026-12-10
+  sources:
+    - https://code.pzza.works
+    - https://github.com/pzzaworks/pzza-code
+    - https://github.com/pzzaworks/pzza-code/blob/main/LICENSE
 - slug: qodo
   name: Qodo
   description: Code review and IDE assistant product focused on reviewing diffs, tests, and repository context.

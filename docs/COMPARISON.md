@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 338 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -41,6 +41,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [Arize AX](https://arize.com/ai-agents/agent-observability/) | Agent observability | No | No | No | No | No | No | [Website](https://arize.com/ai-agents/agent-observability/) / [Docs](https://arize.com/docs/ax/observe/quickstart-llm) |
 | [Arize Phoenix](https://arize.com/phoenix) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://arize.com/phoenix) / [Docs](https://arize.com/docs/phoenix) / [Repo](https://github.com/arize-ai/phoenix) |
 | [ArXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/blazickjp/arxiv-mcp-server) |
+| [Astreus](https://astreus.pzza.works) | Local LLM developer tools | Yes | Yes | No | No | No | Yes | [Website](https://astreus.pzza.works) / [Repo](https://github.com/astreus-ai/astreus) |
 | [Astronomer Agents](https://github.com/astronomer/agents) | Agent skill packs | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/astronomer/agents) |
 | [Async Labs LLM Eval (PHP)](https://github.com/Aysnc-Labs/llm-eval) | Agent evals | Yes | No | No | No | No | No | [Repo](https://github.com/Aysnc-Labs/llm-eval) |
 | [Athenaeum](https://github.com/herakles-dev/athenaeum#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | No | No | Yes | [Docs](https://github.com/herakles-dev/athenaeum#readme) / [Repo](https://github.com/herakles-dev/athenaeum) |
@@ -261,6 +262,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/pulumi/agent-skills) |
 | [PydanticAI](https://github.com/pydantic/pydantic-ai) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Docs](https://ai.pydantic.dev) / [Repo](https://github.com/pydantic/pydantic-ai) |
 | [PyHDL-Eval](https://github.com/cornell-brg/pyhdl-eval) | Agent evals | Yes | No | No | Yes | No | No | [Repo](https://github.com/cornell-brg/pyhdl-eval) |
+| [PzzaCode](https://code.pzza.works) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://code.pzza.works) / [Repo](https://github.com/pzzaworks/pzza-code) |
 | [Qodo](https://www.qodo.ai/) | Test generation agents | No | No | No | No | Yes | No | [Website](https://www.qodo.ai/) / [Docs](https://docs.qodo.ai/) |
 | [Qodo-Cover](https://github.com/qodo-ai/qodo-cover) | Test generation agents | Yes | No | No | Yes | No | No | [Docs](https://github.com/qodo-ai/qodo-cover#readme) / [Repo](https://github.com/qodo-ai/qodo-cover) |
 | [Qwen Code](https://qwen.ai/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://qwen.ai/) / [Repo](https://github.com/QwenLM/qwen-code) |

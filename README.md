@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>428 tools</code> <code>338 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -70,7 +70,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Build with agents
 
-[Coding agents](#coding-agents) (38) · [Terminal agents](#terminal-agents) (24) · [IDE assistants](#ide-assistants) (17) · [Browser agents](#browser-agents) (26)
+[Coding agents](#coding-agents) (39) · [Terminal agents](#terminal-agents) (24) · [IDE assistants](#ide-assistants) (17) · [Browser agents](#browser-agents) (26)
 
 ### Extend agents
 
@@ -82,7 +82,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Run locally/self-host
 
-[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (32) · [Local LLM developer tools](#local-llm-developer-tools) (31)
+[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (32) · [Local LLM developer tools](#local-llm-developer-tools) (32)
 
 ### Automate repo work
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 338 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,6 +185,7 @@ Agentic tools that can inspect, modify, and reason about source code.
 | [Orbi](https://orbi.build/) | Open-source agent that takes labeled GitHub issues to reviewed pull requests, merges only reviewed work, and cuts tagged releases. | CLI · Web · Hybrid | [Website](https://orbi.build/) / [Docs](https://docs.orbi.build/) / [Repo](https://github.com/orbi-build/orbi) |
 | [Orkas](https://orkas.ai/?source=gh_yeaightdevtools) | Open-source desktop AI workspace that coordinates coding and other project work and can run supported local agents such as Codex and Claude Code. | Desktop · Local | [Website](https://orkas.ai/?source=gh_yeaightdevtools) / [Docs](https://orkas.ai/docs/) / [Repo](https://github.com/Orkas-AI/Orkas) |
 | [Plandex](https://plandex.ai/) | Open-source terminal agent for long-running tasks across large projects and real repositories. | CLI · Local | [Website](https://plandex.ai/) / [Docs](https://docs.plandex.ai/quick-start) / [Repo](https://github.com/plandex-ai/plandex) |
+| [PzzaCode](https://code.pzza.works) | Desktop app that runs shells and coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks and remote SSH devices. | Desktop · Local | [Website](https://code.pzza.works) / [Repo](https://github.com/pzzaworks/pzza-code) |
 | [Qwen Code](https://qwen.ai/) | Open-source terminal coding agent optimized for Qwen models and large repository tasks. | CLI · Local | [Website](https://qwen.ai/) / [Repo](https://github.com/QwenLM/qwen-code) |
 | [Refact.ai](https://refact.ai/) | Coding agent for IDEs and enterprises that can automate coding, debugging, testing, and documentation tasks. | IDE · Web · Hybrid | [Website](https://refact.ai/) / [Docs](https://docs.refact.ai/) / [Repo](https://github.com/smallcloudai/refact-vscode) |
 | [Roo Code](https://roocode.com/) | Open-source coding agent for VS Code and cloud agents that can code, review, and automate repository tasks. | CLI · IDE · Web · Hybrid | [Website](https://roocode.com/) / [Docs](https://docs.roocode.com/) / [Repo](https://github.com/RooCodeInc/Roo-Code) |
@@ -551,6 +552,7 @@ Tools that help developers run or integrate local models in coding workflows.
 
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
+| [Astreus](https://astreus.pzza.works) | TypeScript framework for AI agents with memory, RAG, graph workflows, sub-agents and MCP, supporting Ollama and hosted models. | Framework · Library · Local | [Website](https://astreus.pzza.works) / [Repo](https://github.com/astreus-ai/astreus) |
 | [Atomic Agent](https://atomicagent.io) | Local-first CLI and TUI coding agent that runs open-weight models on your machine via llama.cpp, with 56 built-in tools and MCP support. | CLI · MCP · Local | [Website](https://atomicagent.io) / [Docs](https://atomicagent.io/docs) / [Repo](https://github.com/AtomicBot-ai/atomic-agent) |
 | [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ#readme) | Python library for GPTQ weight-only quantization of Transformer language models for efficient local inference. | Library · Local | [Docs](https://github.com/AutoGPTQ/AutoGPTQ#readme) / [Repo](https://github.com/AutoGPTQ/AutoGPTQ) |
 | [ChromaDB](https://www.trychroma.com) | Lightweight vector database and Python library for local embeddings storage and RAG-style similarity search. | API · Library · Local | [Website](https://www.trychroma.com) / [Docs](https://docs.trychroma.com) / [Repo](https://github.com/chroma-core/chroma) |
