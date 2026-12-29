@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 334 reviewed tools.
+This is the complete comparison matrix for all 335 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,6 +251,7 @@ This is the complete comparison matrix for all 334 reviewed tools.
 | [Playwright Code Runner](https://playwright.dev) | MCP servers | Yes | Yes | No | No | No | Yes | [Website](https://playwright.dev) / [Repo](https://github.com/exe-language/playwright-mcp) |
 | [Playwright MCP Server](https://playwright.dev/docs/getting-started-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Docs](https://playwright.dev/docs/getting-started-mcp) / [Repo](https://github.com/microsoft/playwright-mcp) |
 | [Pleng](https://pleng.dev) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Website](https://pleng.dev) / [Docs](https://github.com/mutonby/pleng#readme) / [Repo](https://github.com/mutonby/pleng) |
+| [Plex AI](https://pnet.cloud/projects/plex-ai) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Website](https://pnet.cloud/projects/plex-ai) / [Docs](https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md) / [Repo](https://github.com/pnetcloud/plex-ai) |
 | [PostHog LLM Analytics](https://posthog.com) | Agent observability | No | No | No | No | No | No | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Promptfoo](https://www.promptfoo.dev) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.promptfoo.dev) / [Docs](https://www.promptfoo.dev/docs) / [Repo](https://github.com/promptfoo/promptfoo) |
 | [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
