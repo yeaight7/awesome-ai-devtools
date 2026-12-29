@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 333 reviewed tools.
+This is the complete comparison matrix for all 336 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -158,6 +158,7 @@ This is the complete comparison matrix for all 333 reviewed tools.
 | [Jan Server](https://jan.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://jan.ai) / [Docs](https://github.com/janhq/server#readme) / [Repo](https://github.com/janhq/server) |
 | [Jules](https://jules.google/) | Coding agents | No | No | No | No | No | No | [Website](https://jules.google/) / [Docs](https://jules.google/docs/) |
 | [Junie](https://www.jetbrains.com/junie/) | Coding agents | No | No | No | Yes | Yes | No | [Website](https://www.jetbrains.com/junie/) / [Docs](https://www.jetbrains.com/help/ai-assistant/junie-agent.html) / [Repo](https://github.com/JetBrains/junie) |
+| [Kaeso](https://kaeso.app) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | Yes | [Website](https://kaeso.app) / [Docs](https://docs.kaeso.app) / [Repo](https://github.com/logicplanes/kaeso) |
 | [Keenable MCP Server](https://keenable.ai) | MCP servers | No | No | No | No | No | Yes | [Website](https://keenable.ai) / [Docs](https://docs.keenable.ai/mcp-server) / [Repo](https://github.com/keenableai/keenable-mcp) |
 | [Keywords AI](https://keywordsai.co) | Agent observability | No | No | No | No | No | No | [Website](https://keywordsai.co) / [Docs](https://docs.keywordsai.co) |
 | [KoboldCpp](https://koboldcpp.com) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Website](https://koboldcpp.com) / [Docs](https://github.com/LostRuins/koboldcpp/wiki) / [Repo](https://github.com/LostRuins/koboldcpp) |
@@ -200,6 +201,7 @@ This is the complete comparison matrix for all 333 reviewed tools.
 | [mcpscan.ai](https://mcpscan.ai) | MCP tooling | No | No | No | No | No | Yes | [Docs](https://mcpscan.ai) |
 | [Mercury CLI](https://mercury-cli.ai/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://mercury-cli.ai/) / [Docs](https://mercury-cli.ai/docs/) / [Repo](https://github.com/Whq02/MercuryCLI) |
 | [Microsoft Skills](https://github.com/microsoft/skills) | Agent skill packs | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/microsoft/skills) |
+| [MiniPerf](https://miniperf.io/) | Test generation agents | Yes | Yes | No | Yes | No | Yes | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 | [Mintlify](https://www.mintlify.com) | Documentation agents | No | No | No | No | No | No | [Website](https://www.mintlify.com) / [Docs](https://www.mintlify.com/docs) |
 | [Mistral Inference](https://github.com/mistralai/mistral-inference#readme) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/mistralai/mistral-inference#readme) / [Repo](https://github.com/mistralai/mistral-inference) |
 | [mistral.rs](https://ericlbuehler.github.io/mistral.rs/) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Docs](https://ericlbuehler.github.io/mistral.rs/) / [Repo](https://github.com/EricLBuehler/mistral.rs) |
@@ -250,6 +252,7 @@ This is the complete comparison matrix for all 333 reviewed tools.
 | [Playwright Code Runner](https://playwright.dev) | MCP servers | Yes | Yes | No | No | No | Yes | [Website](https://playwright.dev) / [Repo](https://github.com/exe-language/playwright-mcp) |
 | [Playwright MCP Server](https://playwright.dev/docs/getting-started-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Docs](https://playwright.dev/docs/getting-started-mcp) / [Repo](https://github.com/microsoft/playwright-mcp) |
 | [Pleng](https://pleng.dev) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Website](https://pleng.dev) / [Docs](https://github.com/mutonby/pleng#readme) / [Repo](https://github.com/mutonby/pleng) |
+| [Plex AI](https://pnet.cloud/projects/plex-ai) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Website](https://pnet.cloud/projects/plex-ai) / [Docs](https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md) / [Repo](https://github.com/pnetcloud/plex-ai) |
 | [PostHog LLM Analytics](https://posthog.com) | Agent observability | No | No | No | No | No | No | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Promptfoo](https://www.promptfoo.dev) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.promptfoo.dev) / [Docs](https://www.promptfoo.dev/docs) / [Repo](https://github.com/promptfoo/promptfoo) |
 | [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
