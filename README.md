@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>427 tools</code> <code>337 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (33)
+[MCP servers](#mcp-servers) (37) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (22) · [Agent skill packs](#agent-skill-packs) (33)
 
 ### Operate agents
 
@@ -82,7 +82,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Run locally/self-host
 
-[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (32) · [Local LLM developer tools](#local-llm-developer-tools) (31)
+[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (33) · [Local LLM developer tools](#local-llm-developer-tools) (31)
 
 ### Automate repo work
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 337 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -302,6 +302,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [Context7 MCP Server](https://context7.com) | MCP server for retrieving up-to-date library documentation and code examples for AI coding assistants. | MCP · Hybrid | [Website](https://context7.com) / [Repo](https://github.com/upstash/context7) |
 | [e2b-mcp](https://e2b.dev) | CLI and API for running MCP servers inside isolated E2B cloud sandboxes. | CLI · Hosted | [Website](https://e2b.dev) / [Repo](https://github.com/cased/e2b-mcp) |
 | [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) | MCP server for connecting AI assistants to Exa web search, crawling, and research tools. | MCP · Hosted | [Repo](https://github.com/exa-labs/exa-mcp-server) |
+| [Foundgine](https://foundgine.io/) | Open-source .NET and Java platform that exposes application capabilities to APIs, GraphQL, and MCP clients with application-controlled authorization. | API · Library · MCP · Self-hosted | [Website](https://foundgine.io/) / [Docs](https://github.com/Foundgine/Foundgine/blob/main/docs/wiki/index.md) / [Repo](https://github.com/Foundgine/Foundgine) |
 | [Free LLM API Hub MCP](https://freellmapihub.com/) | MCP server over a dated, sourced dataset of free-tier LLM APIs; it searches providers, checks entry freshness and returns OpenAI-client configs. | MCP · Local | [Website](https://freellmapihub.com/) / [Docs](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp) / [Repo](https://github.com/pacocartones/free-llm-api-hub) |
 | [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server) | Hosted remote MCP server that gives AI assistants YouTube transcripts, video search, and channel and playlist data through one URL. | MCP · Hosted | [Website](https://getyoutubetranscript.com/youtube-mcp-server) / [Docs](https://getyoutubetranscript.com/docs) / [Repo](https://github.com/tubeagentkit/youtube-mcp) |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official GitHub MCP server for repository access, issues, pull requests, code analysis, and workflow automation. | MCP · Hybrid | [Repo](https://github.com/github/github-mcp-server) |
@@ -347,6 +348,7 @@ Developer tools for building, testing, debugging, or managing MCP systems.
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
 | [cheqd MCP Toolkit](https://github.com/cheqd/mcp-toolkit) | Modular MCP toolkit and server framework for decentralized identity workflows on the Cheqd network. | Framework | [Docs](https://github.com/cheqd/mcp-toolkit#readme) / [Repo](https://github.com/cheqd/mcp-toolkit) |
+| [Foundgine](https://foundgine.io/) | Open-source .NET and Java platform that exposes application capabilities to APIs, GraphQL, and MCP clients with application-controlled authorization. | API · Library · MCP · Self-hosted | [Website](https://foundgine.io/) / [Docs](https://github.com/Foundgine/Foundgine/blob/main/docs/wiki/index.md) / [Repo](https://github.com/Foundgine/Foundgine) |
 | [IBM MCP CLI](https://github.com/IBM/mcp-cli) | IBM command-line interface for interacting with MCP servers from scripts and terminals. | CLI · Local | [Repo](https://github.com/IBM/mcp-cli) |
 | [MCP C# SDK](https://csharp.sdk.modelcontextprotocol.io) | Official C# SDK for MCP servers and clients, maintained with Microsoft and published to NuGet. | Library | [Docs](https://csharp.sdk.modelcontextprotocol.io) / [Repo](https://github.com/modelcontextprotocol/csharp-sdk) |
 | [MCP Clients Registry](https://github.com/TianqiZhang/mcp-client-registry) | Community-maintained registry mapping MCP client identifiers to official client names and metadata. | Library | [Repo](https://github.com/TianqiZhang/mcp-client-registry) |
@@ -521,6 +523,7 @@ Self-hostable platforms and infrastructure for AI developer workflows.
 | [ClickHouse Loom](https://loom.clickhouse.com/docs/) | Self-hosted MCP server and HTTP API that gives coding agents shared memory linked to code, a code index, cited document search, decision records and run history. | API · CLI · Library · MCP · Web · Self-hosted | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
 | [DevBox AI Dev Stack](https://github.com/gl0bal01/devbox#readme) | Zero-trust dev environment repository including an AI dev stack installer for Docker-based tools on a VPS. | CLI · Self-hosted | [Docs](https://github.com/gl0bal01/devbox#readme) / [Repo](https://github.com/gl0bal01/devbox) |
 | [Dify](https://dify.ai) | Open-source LLMOps platform with visual studio for chatbots, workflows, agents, and RAG that supports self-hosted deployment. | API · Web · Hybrid | [Website](https://dify.ai) / [Docs](https://docs.dify.ai) / [Repo](https://github.com/langgenius/dify) |
+| [Foundgine](https://foundgine.io/) | Open-source .NET and Java platform that exposes application capabilities to APIs, GraphQL, and MCP clients with application-controlled authorization. | API · Library · MCP · Self-hosted | [Website](https://foundgine.io/) / [Docs](https://github.com/Foundgine/Foundgine/blob/main/docs/wiki/index.md) / [Repo](https://github.com/Foundgine/Foundgine) |
 | [Gateway From Scratch](https://github.com/yingsuan-ai/gateway-from-scratch) | A minimal OpenAI-compatible API gateway teaching scaffold with multi-provider fallback, written in Node.js for learning gateway internals. | API · Template · Self-hosted | [Docs](https://github.com/yingsuan-ai/gateway-from-scratch/blob/main/docs/architecture.md) / [Repo](https://github.com/yingsuan-ai/gateway-from-scratch) |
 | [Harbor CLI Stack](https://github.com/harbor-ai/harbor#readme) | CLI tool that spins up a local LLM stack (Ollama, Open WebUI, others) with a single command using container orchestration. | CLI · Template · Local | [Docs](https://github.com/harbor-ai/harbor#readme) / [Repo](https://github.com/harbor-ai/harbor) |
 | [Jan Server](https://jan.ai) | Self-hosted agentic AI platform powered by local models with Docker Compose-based infrastructure files. | API · CLI · Framework · Web · Self-hosted | [Website](https://jan.ai) / [Docs](https://github.com/janhq/server#readme) / [Repo](https://github.com/janhq/server) |
@@ -709,6 +712,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-30: [Foundgine](https://foundgine.io/)
 - 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
 - 2026-12-27: [Plex AI](https://pnet.cloud/projects/plex-ai)
@@ -716,7 +720,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-23: [Prowess](https://prowess.fabwaseem.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
-- 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
 
 ## Needs review
 

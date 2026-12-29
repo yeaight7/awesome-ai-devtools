@@ -4084,6 +4084,40 @@
   sources:
     - https://github.com/stevereiner/flexible-graphrag
     - https://github.com/stevereiner/flexible-graphrag/blob/main/docs/DEVELOPER/OBSERVABILITY/OBSERVABILITY.md
+- slug: foundgine
+  name: Foundgine
+  description: Open-source .NET and Java platform that exposes application capabilities to APIs, GraphQL, and MCP clients with application-controlled authorization.
+  website_url: https://foundgine.io/
+  repo_url: https://github.com/Foundgine/Foundgine
+  docs_url: https://github.com/Foundgine/Foundgine/blob/main/docs/wiki/index.md
+  categories:
+    - mcp-servers
+    - mcp-tooling
+    - self-hosted-ai-dev-stacks
+  primary_category: mcp-tooling
+  tags:
+    - framework
+    - mcp
+    - model-context-protocol
+    - open-source
+    - security
+    - self-hosted
+    - tool-calling
+  interfaces:
+    - api
+    - library
+    - mcp
+  deployment: self-hosted
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://foundgine.io/
+    - https://foundgine.io/ai-agents/
+    - https://github.com/Foundgine/Foundgine
+    - https://github.com/Foundgine/Foundgine/blob/main/docs/wiki/index.md
 - slug: free-llm-api-hub-mcp
   name: Free LLM API Hub MCP
   description: MCP server over a dated, sourced dataset of free-tier LLM APIs; it searches providers, checks entry freshness and returns OpenAI-client configs.
