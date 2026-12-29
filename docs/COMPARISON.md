@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 328 reviewed tools.
+This is the complete comparison matrix for all 331 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -312,6 +312,9 @@ This is the complete comparison matrix for all 328 reviewed tools.
 | [traceroot](https://traceroot.ai) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://traceroot.ai) / [Docs](https://traceroot.ai/docs) / [Repo](https://github.com/traceroot-ai/traceroot) |
 | [Tree Ring Memory](https://terminallylazy.github.io/Tree-Ring-Memory/) | Terminal agents | Yes | Yes | No | Yes | No | No | [Website](https://terminallylazy.github.io/Tree-Ring-Memory/) / [Docs](https://terminallylazy.github.io/Tree-Ring-Memory/press-kit.md) / [Repo](https://github.com/TerminallyLazy/Tree-Ring-Memory) |
 | [TruLens](https://www.trulens.org) | Agent observability | Yes | Yes | No | No | No | No | [Website](https://www.trulens.org) / [Docs](https://www.trulens.org/docs) / [Repo](https://github.com/truera/trulens) |
+| [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI devtools security | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/trustabl/agent-reliability-analyzer) |
+| [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/trustabl/agent-reliability-skills) |
+| [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | AI devtools security | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/trustabl/agent-network-access-probe) |
 | [UIZZE](https://uizze.com) | Agent skill packs | No | No | No | No | No | Yes | [Website](https://uizze.com) / [Docs](https://uizze.com/docs) |
 | [Unitxt](https://www.unitxt.ai) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.unitxt.ai) / [Docs](https://www.unitxt.ai/en/main/docs/introduction.html) / [Repo](https://github.com/ibm/unitxt) |
 | [Universal Agent Plugins](https://universal-agent-plugins.com/) | Registries and curated lists | Yes | Yes | No | Yes | No | Yes | [Website](https://universal-agent-plugins.com/) / [Docs](https://universal-agent-plugins.com/docs/) / [Repo](https://github.com/777genius/universal-agent-plugins) |
