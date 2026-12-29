@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>427 tools</code> <code>337 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (33)
+[MCP servers](#mcp-servers) (37) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (33)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 337 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -319,6 +319,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [SandBase CLI](https://github.com/sandbaseai/cli) | Local CLI and MCP bridge connecting 25 AI clients to 2,000+ models and APIs with OAuth onboarding, diagnostics, and rollback. | CLI · MCP · Local | [Docs](https://github.com/sandbaseai/cli#readme) / [Repo](https://github.com/sandbaseai/cli) |
 | [Sandscale](https://sandscale.dev) | Hosted Firecracker microVM sandboxes for AI coding agents, one per run, with a remote MCP server, REST API, SDK and CLI, plus policy controls, approvals and an audit log. | API · CLI · Library · MCP · Hosted | [Website](https://sandscale.dev) / [Docs](https://sandscale.dev/docs) |
 | [ServiceGraph MCP](https://github.com/servicegraph/mcp-server) | MCP server for exposing observability data such as service metrics and logs to AI agents. | MCP · Hosted | [Repo](https://github.com/servicegraph/mcp-server) |
+| [SocialScrape MCP](https://socialscrape.dev) | Hosted MCP server that returns profiles, posts, comments, ads, and transcripts from 29 social platforms in one JSON format. | API · MCP · Hosted | [Website](https://socialscrape.dev) / [Docs](https://socialscrape.dev/docs/mcp) / [Repo](https://github.com/SocialScraper/socialscrape-mcp) |
 | [Supabase MCP Server](https://github.com/supabase-community/supabase-mcp) | Official Supabase MCP server for connecting AI assistants to Supabase projects and database operations. | MCP · Hosted | [Repo](https://github.com/supabase-community/supabase-mcp) |
 | [TestMu Embody](https://www.testmuai.com/embody/) | Hosted MCP server that leases macOS, Linux, iOS Simulator, Android emulator and real phone machines to AI coding agents. | MCP · Skill Pack · Hosted | [Website](https://www.testmuai.com/embody/) / [Repo](https://github.com/LambdaTest/embody) |
 | [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills) | MCP server that reads a repository's dependency manifests and generates a repo-specific SKILL.md of reliability rules for the agent SDKs the repository uses. | MCP · Local | [Repo](https://github.com/trustabl/agent-reliability-skills) |
@@ -709,6 +710,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-29: [SocialScrape MCP](https://socialscrape.dev)
 - 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
 - 2026-12-27: [Plex AI](https://pnet.cloud/projects/plex-ai)
@@ -716,7 +718,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-23: [Prowess](https://prowess.fabwaseem.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
-- 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
 
 ## Needs review
 

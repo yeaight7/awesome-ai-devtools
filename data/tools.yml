@@ -10133,6 +10133,31 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/smol-ai/developer
+- slug: socialscrape-mcp
+  name: SocialScrape MCP
+  description: Hosted MCP server that returns profiles, posts, comments, ads, and transcripts from 29 social platforms in one JSON format.
+  website_url: https://socialscrape.dev
+  repo_url: https://github.com/SocialScraper/socialscrape-mcp
+  docs_url: https://socialscrape.dev/docs/mcp
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - data-extraction
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - api
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-29
+  last_checked: 2026-12-29
+  sources:
+    - https://github.com/SocialScraper/socialscrape-mcp
+    - https://socialscrape.dev/docs/mcp
 - slug: source-trace
   name: Source Trace
   description: AI git blame for every commit. See which lines came from AI and which model wrote them. Compare models by code survival rate. Team dashboard for adoption and AI metrics.
