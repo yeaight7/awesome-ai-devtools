@@ -10789,8 +10789,8 @@
   website_url: https://github.com/trustabl/agent-reliability-skills
   repo_url: https://github.com/trustabl/agent-reliability-skills
   categories:
-    - mcp-servers
     - agent-skill-packs
+    - mcp-servers
   primary_category: mcp-servers
   tags:
     - agent-skills
