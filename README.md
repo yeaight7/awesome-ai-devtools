@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>419 tools</code> <code>329 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>424 tools</code> <code>334 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,11 +74,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (34) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (19) · [Agent skill packs](#agent-skill-packs) (30)
+[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (20) · [Agent skill packs](#agent-skill-packs) (32)
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (1)
+[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (3)
 
 ### Run locally/self-host
 
@@ -86,11 +86,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Automate repo work
 
-[Repo automation tools](#repo-automation-tools) (29) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (10)
+[Repo automation tools](#repo-automation-tools) (29) · [AI code review tools](#ai-code-review-tools) (12) · [Documentation agents](#documentation-agents) (24) · [Test generation agents](#test-generation-agents) (11)
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 329 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 334 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ _Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) fo
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
 | [mcp-cli (wong2)](https://www.npmjs.com/package/@wong2/mcp-cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Website](https://www.npmjs.com/package/@wong2/mcp-cli) / [Repo](https://github.com/wong2/mcp-cli) |
-| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
+| [MiniPerf](https://miniperf.io/) | Test generation agents | Yes | Yes | No | Yes | No | Yes | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 
 <p align="center"><img src="assets/awesome-ai-devtools-social-preview.gif" alt="Awesome AI Devtools ecosystem map" width="100%"></p>
 
@@ -310,6 +310,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [LogNorm](https://lognorm.com) | Hosted MCP server that hands a site's SEO and AI-visibility backlog (audits, fixes, content drafts) to coding agents. | MCP · Hosted | [Website](https://lognorm.com) / [Docs](https://lognorm.com/docs/agents) / [Repo](https://github.com/lognorm/lognorm-mcp) |
 | [Magic Hour MCP Server](https://magichour.ai/mcp) | Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP. | MCP · Hosted | [Website](https://magichour.ai/mcp) / [Docs](https://docs.magichour.ai/) / [Repo](https://github.com/magichourhq/magic-hour-mcp) |
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | CLI tool for packaging local MCP servers into installable .mcpb files. | CLI · Local | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
+| [MiniPerf](https://miniperf.io/) | TypeScript CLI and local MCP server that writes, runs, and debugs API, browser, and load tests from YAML and plain-English browser steps. | CLI · MCP · Local | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 | [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) | MCP server for exposing Next.js development tools and diagnostics to coding agents. | MCP · Local | [Repo](https://github.com/vercel/next-devtools-mcp) |
 | [Oh My Android](https://royan.se/work/oh-my-android/) | macOS app with a stdio MCP server that lets AI agents control Android emulators and phones over adb, including screenshots, UI tree in dp, taps, and logcat. | Desktop · MCP · Local | [Website](https://royan.se/work/oh-my-android/) / [Docs](https://github.com/ateymoori/oh-my-android#readme) / [Repo](https://github.com/ateymoori/oh-my-android) |
 | [PlaceCall](https://voygr.tech/placecall/) | Remote MCP server and REST API that let AI agents phone US businesses and return the call outcome and transcript. | API · MCP · Hosted | [Website](https://voygr.tech/placecall/) / [Docs](https://api.voygr.tech/docs) / [Repo](https://github.com/voygr-tech/placecall) |
@@ -320,6 +321,7 @@ Model Context Protocol servers that expose tools, resources, or prompts.
 | [ServiceGraph MCP](https://github.com/servicegraph/mcp-server) | MCP server for exposing observability data such as service metrics and logs to AI agents. | MCP · Hosted | [Repo](https://github.com/servicegraph/mcp-server) |
 | [Supabase MCP Server](https://github.com/supabase-community/supabase-mcp) | Official Supabase MCP server for connecting AI assistants to Supabase projects and database operations. | MCP · Hosted | [Repo](https://github.com/supabase-community/supabase-mcp) |
 | [TestMu Embody](https://www.testmuai.com/embody/) | Hosted MCP server that leases macOS, Linux, iOS Simulator, Android emulator and real phone machines to AI coding agents. | MCP · Skill Pack · Hosted | [Website](https://www.testmuai.com/embody/) / [Repo](https://github.com/LambdaTest/embody) |
+| [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills) | MCP server that reads a repository's dependency manifests and generates a repo-specific SKILL.md of reliability rules for the agent SDKs the repository uses. | MCP · Local | [Repo](https://github.com/trustabl/agent-reliability-skills) |
 | [UIZZE](https://uizze.com) | UI reference platform and agent skill providing web and iOS screen patterns, design contracts, and finish-gate reviews for coding agents. | MCP · Skill Pack · Web · Hosted | [Website](https://uizze.com) / [Docs](https://uizze.com/docs) |
 | [usb-rea](https://github.com/emirmrkaljevic/usb-rea) | CLI and MCP server that infers a USB device protocol from captured vendor-app traffic and generates a Python/libusb driver for Linux. | CLI · MCP · Local | [Docs](https://github.com/emirmrkaljevic/usb-rea/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/usb-rea) |
 
@@ -362,6 +364,7 @@ Developer tools for building, testing, debugging, or managing MCP systems.
 | [Smithery CLI](https://smithery.ai) | CLI to search, install, run, publish, and inspect MCP servers and skills across clients. | CLI · Local | [Website](https://smithery.ai) / [Docs](https://smithery.ai/docs/concepts/cli) / [Repo](https://github.com/smithery-ai/cli) |
 | [Smithery MCP Installer Server](https://github.com/smithery-ai/smithery-cli-mcp) | Official MCP server for Smithery CLI that finds, configures, and installs MCP servers for local clients. | MCP · Self-hosted | [Repo](https://github.com/smithery-ai/smithery-cli-mcp) |
 | [Tokenade](https://tokenade.net/en) | Freemium CLI that compacts and deduplicates tool output, file reads, and MCP responses before coding agents send them to the model. | CLI · Local | [Website](https://tokenade.net/en) / [Docs](https://github.com/pi-infected/tokenade-npm#readme) / [Repo](https://github.com/pi-infected/tokenade-npm) |
+| [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static analysis for AI agent and MCP server code that reports reliability and security misconfigurations and applies suggested fixes as targeted edits. | CLI · MCP · Local | [Repo](https://github.com/trustabl/agent-reliability-analyzer) |
 | [WebMCP JavaScript Library](https://webmcp.dev) | JavaScript library and runtime for exposing website functionality as WebMCP tools to MCP-aware agents. | Library | [Website](https://webmcp.dev) / [Docs](https://docs.mcp-b.ai/explanation/webmcp-vs-mcp) / [Repo](https://github.com/webmachinelearning/webmcp) |
 
 ### Agent skill packs
@@ -392,12 +395,14 @@ Reusable instruction, workflow, or capability packs for coding agents.
 | [helderberto/skills](https://github.com/helderberto/skills) | Reusable AI agent skills for development workflows including code review, refactoring, TDD, security audit, and git automation. | Skill Pack · Local | [Repo](https://github.com/helderberto/skills) |
 | [Invariant Testing](https://github.com/invariantlabs-ai/testing) | Lightweight library for writing debuggable unit tests for AI agent applications with localized assertions. | Library · Skill Pack · Local | [Repo](https://github.com/invariantlabs-ai/testing) |
 | [Microsoft Skills](https://github.com/microsoft/skills) | Skills, custom agents, AGENTS.md templates, and MCP configurations for AI coding agents working with Azure SDKs and Microsoft AI Foundry. | MCP · Local | [Repo](https://github.com/microsoft/skills) |
+| [Mova UI](https://mova-ui.com) | React motion component library (220+ components) paired with an offline CLI and agent skill for coding agents. | CLI · Library · Skill Pack · Local | [Website](https://mova-ui.com) / [Docs](https://mova-ui.com/skills) / [Repo](https://github.com/Undertone0809/mova-ui) |
 | [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) | Agent Skills for infrastructure-as-code workflows teaching AI assistants Pulumi migrations, components, and secrets management. | Skill Pack · Template · Local | [Repo](https://github.com/pulumi/agent-skills) |
 | [roomode](https://github.com/upamune/roomode) | CLI tool to create, list, export, and import custom modes for RooCode defined in markdown files. | CLI · Local | [Repo](https://github.com/upamune/roomode) |
 | [Superpowers](https://github.com/obra/superpowers) | Core skills library for Claude Code with TDD, debugging, collaboration patterns, and systematic problem-solving techniques. | Skill Pack · Local | [Repo](https://github.com/obra/superpowers) |
 | [Superpowers Lab](https://github.com/obra/superpowers-lab) | Experimental skills for Claude Code including semantic duplicate detection, tmux automation, and on-demand MCP server usage. | Skill Pack · Local | [Repo](https://github.com/obra/superpowers-lab) |
 | [Swarms](https://github.com/am-will/swarms) | Multi-agent orchestration skills for Claude Code and Codex with dependency-aware planning and wave-based parallel execution. | Framework · Skill Pack · Local | [Repo](https://github.com/am-will/swarms) |
 | [Tree Ring Memory](https://terminallylazy.github.io/Tree-Ring-Memory/) | Local-first Rust CLI/TUI for agent memory lifecycle with SQLite/FTS recall, audit, forgetting, and source-linked evidence. | CLI · Skill Pack · Local | [Website](https://terminallylazy.github.io/Tree-Ring-Memory/) / [Docs](https://terminallylazy.github.io/Tree-Ring-Memory/press-kit.md) / [Repo](https://github.com/TerminallyLazy/Tree-Ring-Memory) |
+| [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills) | MCP server that reads a repository's dependency manifests and generates a repo-specific SKILL.md of reliability rules for the agent SDKs the repository uses. | MCP · Local | [Repo](https://github.com/trustabl/agent-reliability-skills) |
 | [UIZZE](https://uizze.com) | UI reference platform and agent skill providing web and iOS screen patterns, design contracts, and finish-gate reviews for coding agents. | MCP · Skill Pack · Web · Hosted | [Website](https://uizze.com) / [Docs](https://uizze.com/docs) |
 | [wshobson/agents](https://github.com/wshobson/agents) | Unified repository with 185 specialized agents, 16 orchestrators, 153 skills, and 100 commands for Claude Code automation. | CLI · Local | [Repo](https://github.com/wshobson/agents) |
 
@@ -408,6 +413,8 @@ Security tools and guidance for AI-assisted software development systems.
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
 | [OpenAIDR](https://github.com/opensecurainc/openaidr) | Inventories AI coding agents and MCP servers, enforces policies at supported hooks, and tracks usage and estimated cost; model-backed checks use a hosted service. | Desktop · Web · Hybrid | [Docs](https://github.com/opensecurainc/openaidr/blob/main/docs/guide.md) / [Repo](https://github.com/opensecurainc/openaidr) |
+| [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static analysis for AI agent and MCP server code that reports reliability and security misconfigurations and applies suggested fixes as targeted edits. | CLI · MCP · Local | [Repo](https://github.com/trustabl/agent-reliability-analyzer) |
+| [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated sandbox, records the network destinations it reaches, and generates a least-privilege network policy draft from that evidence. | CLI · MCP · Local | [Repo](https://github.com/trustabl/agent-network-access-probe) |
 
 ### Agent observability
 
@@ -678,6 +685,7 @@ AI tools that create, improve, or maintain automated tests.
 | [Amazon Q Developer](https://aws.amazon.com/q/developer/) | AWS coding assistant with IDE, CLI, and GitHub agents for coding, testing, review, and transformations. | CLI · GitHub app · IDE · Hybrid | [Website](https://aws.amazon.com/q/developer/) / [Docs](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html) |
 | [behave](https://github.com/emirmrkaljevic/behave) | CLI and MCP server that records a command-line tool as a black box (cases generated from --help and the man page) and diffs a rewrite or refactor against that recording. | CLI · MCP · Local | [Docs](https://github.com/emirmrkaljevic/behave/blob/main/docs/mcp.md) / [Repo](https://github.com/emirmrkaljevic/behave) |
 | [Junie](https://www.jetbrains.com/junie/) | JetBrains coding agent for IDEs and terminal that plans, edits, tests, and reviews project changes. | CLI · IDE · Hybrid | [Website](https://www.jetbrains.com/junie/) / [Docs](https://www.jetbrains.com/help/ai-assistant/junie-agent.html) / [Repo](https://github.com/JetBrains/junie) |
+| [MiniPerf](https://miniperf.io/) | TypeScript CLI and local MCP server that writes, runs, and debugs API, browser, and load tests from YAML and plain-English browser steps. | CLI · MCP · Local | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 | [Qodo](https://www.qodo.ai/) | Code review and IDE assistant product focused on reviewing diffs, tests, and repository context. | GitHub app · IDE · Hosted | [Website](https://www.qodo.ai/) / [Docs](https://docs.qodo.ai/) |
 | [Qodo-Cover](https://github.com/qodo-ai/qodo-cover) | AI-powered tool that automatically generates unit tests and improves code coverage, runnable as a CLI or in CI. | CLI · GitHub app · Hybrid | [Docs](https://github.com/qodo-ai/qodo-cover#readme) / [Repo](https://github.com/qodo-ai/qodo-cover) |
 | [Refact.ai](https://refact.ai/) | Coding agent for IDEs and enterprises that can automate coding, debugging, testing, and documentation tasks. | IDE · Web · Hybrid | [Website](https://refact.ai/) / [Docs](https://docs.refact.ai/) / [Repo](https://github.com/smallcloudai/refact-vscode) |
@@ -699,14 +707,14 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
+- 2026-12-23: [Mova UI](https://mova-ui.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
+- 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
+- 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
+- 2026-12-22: [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe)
 - 2026-12-20: [A7s Builder](https://builder.a7s.ai/)
-- 2026-12-19: [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)
-- 2026-12-18: [traceroot](https://traceroot.ai)
-- 2026-12-17: [Magic Hour MCP Server](https://magichour.ai/mcp)
-- 2026-12-16: [TestMu Embody](https://www.testmuai.com/embody/)
-- 2026-12-15: [ClickHouse Loom](https://loom.clickhouse.com/docs/)
 
 ## Needs review
 
@@ -752,7 +760,7 @@ Use official sources, keep descriptions factual, and leave uncertain metadata as
 ## Roadmap
 
 - Review and promote 90 queued draft entries, prioritising thin shelves.
-- Expand thin reviewed shelves: AI devtools security (1 reviewed), Data and ML coding assistants (1 reviewed), Registries and curated lists (5 reviewed).
+- Expand thin reviewed shelves: Data and ML coding assistants (1 reviewed), AI devtools security (3 reviewed), Registries and curated lists (5 reviewed).
 - Populate empty shelves when quality entries are found: Prompt and workflow libraries, DevOps and SRE agents.
 - Act on the weekly maintenance reports: fix confirmed-broken links and re-verify stale entries.
 - Improve generated filter views and category-level comparisons.
