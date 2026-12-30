@@ -9666,6 +9666,33 @@
     - https://docs.roocode.com/
     - https://github.com/RooCodeInc/Roo-Code
     - https://roocode.com/
+- slug: rook
+  name: Rook
+  description: CLI that generates tests from an AI agent's code, runs them against the live agent, and statically scans agent settings, MCP definitions, hooks, and skills.
+  website_url: https://github.com/LambdaTest/rook
+  repo_url: https://github.com/LambdaTest/rook
+  docs_url: https://www.testmuai.com/support/docs/rook-scan/
+  categories:
+    - agent-evals
+    - ai-devtools-security
+  primary_category: agent-evals
+  tags:
+    - agent-evals
+    - cli
+    - red-teaming
+    - testing
+  interfaces:
+    - cli
+  deployment: hybrid
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  review_notes: Submitted by a TestMu AI employee. The repository is Apache-2.0; the CLI itself is proprietary and paid, with a 7-day free trial.
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://github.com/LambdaTest/rook
+    - https://www.testmuai.com/support/docs/rook-scan/
 - slug: roomode
   name: roomode
   description: CLI tool to create, list, export, and import custom modes for RooCode defined in markdown files.
