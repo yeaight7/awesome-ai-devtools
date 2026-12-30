@@ -3819,6 +3819,34 @@
     - https://docs.ellipsis.dev/features/code-review
     - https://docs.ellipsis.dev/introduction
     - https://www.ellipsis.dev/
+- slug: evalkeeper
+  name: Evalkeeper
+  description: TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost.
+  website_url: https://seanhudson.github.io/evalkeeper/
+  repo_url: https://github.com/seanhudson/evalkeeper
+  docs_url: https://seanhudson.github.io/evalkeeper/
+  categories:
+    - agent-evals
+  tags:
+    - evals
+    - library
+    - llm-evals
+    - open-source
+    - regression-testing
+    - testing
+  interfaces:
+    - cli
+    - library
+    - web
+  deployment: not specified
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://github.com/seanhudson/evalkeeper
+    - https://seanhudson.github.io/evalkeeper/
 - slug: everything-claude-code
   name: Everything Claude Code
   description: Agent harness performance system with skills, hooks, MCP configs, memory optimization, and cross-harness workflows.
