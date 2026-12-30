@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -145,6 +145,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [Grafana GenAI Observability](https://grafana.com) | Agent observability | Yes | No | No | No | No | No | [Website](https://grafana.com) / [Docs](https://grafana.com/docs/grafana-cloud/monitor-applications/ai-observability/genai/observability/) |
 | [Guardrails AI](https://github.com/ShreyaR/guardrails) | Agent evals | Yes | Yes | No | No | No | No | [Docs](https://www.guardrailsai.com) / [Repo](https://github.com/ShreyaR/guardrails) |
 | [Harbor CLI Stack](https://github.com/harbor-ai/harbor#readme) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/harbor-ai/harbor#readme) / [Repo](https://github.com/harbor-ai/harbor) |
+| [HarnessMap](https://harnessmap.dev/) | Registries and curated lists | No | No | No | No | No | Yes | [Website](https://harnessmap.dev/) / [Docs](https://harnessmap.dev/methodology/) |
 | [Haystack](https://github.com/deepset-ai/haystack) | Local LLM developer tools | Yes | Yes | No | No | No | No | [Docs](https://docs.haystack.deepset.ai) / [Repo](https://github.com/deepset-ai/haystack) |
 | [helderberto/skills](https://github.com/helderberto/skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/helderberto/skills) |
 | [Helicone](https://www.helicone.ai) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://www.helicone.ai) / [Docs](https://docs.helicone.ai) / [Repo](https://github.com/Helicone/helicone) |

@@ -4826,6 +4826,31 @@
     - https://github.com/harbor-ai/harbor
     - https://github.com/harbor-ai/harbor#readme
     - https://www.reddit.com/r/LocalLLM/comments/1q7qb62/harbor_manage_local_llm_stack_with_a_single/
+- slug: harnessmap
+  name: HarnessMap
+  description: Independent directory comparing AI coding agents, CLI harnesses, MCP servers, and agent skills, with compatibility, pricing, and status tracking.
+  website_url: https://harnessmap.dev/
+  docs_url: https://harnessmap.dev/methodology/
+  categories:
+    - registries
+  tags:
+    - agent-skills
+    - coding
+    - developer-experience
+    - mcp
+    - registry
+  interfaces:
+    - web
+  deployment: hosted
+  source_model: not specified
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://harnessmap.dev/
+    - https://harnessmap.dev/matrix/
+    - https://harnessmap.dev/methodology/
 - slug: haystack
   name: Haystack
   description: Open-source framework for building RAG pipelines, agents, and semantic search over private data.
