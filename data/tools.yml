@@ -1,3 +1,26 @@
+- slug: tandem
+  name: .tandem
+  description: Desktop app that runs several coding agents side by side and collects their approval requests in one queue.
+  website_url: https://github.com/mburaksayici/.tandem
+  repo_url: https://github.com/mburaksayici/.tandem
+  categories:
+    - coding-agents
+  tags:
+    - agentic-coding
+    - desktop-app
+    - multi-agent
+    - open-source
+  interfaces:
+    - desktop
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://github.com/mburaksayici/.tandem
+    - https://github.com/mburaksayici/.tandem/blob/main/LICENSE
 - slug: 100x-engineer-skill
   name: 100x Engineer Skill
   description: Skill and CLI for Claude Code, Cursor and Codex that checks formal properties and requires recorded review evidence before a run can finish.
