@@ -49,6 +49,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 - [Context7 MCP Server](https://context7.com) - MCP server for retrieving up-to-date library documentation and code examples for AI coding assistants.
 - [Browserbase MCP Server](https://browserbase.com) - MCP server that lets AI agents control cloud browsers through Browserbase and Stagehand.
 - [Agent Powerups](https://github.com/yeaight7/agent-powerups) - Curated skill packs, commands, MCP configs, hooks, templates, and workflows for coding agents.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Observability and evals
 
