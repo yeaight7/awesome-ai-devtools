@@ -2,11 +2,12 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/DeadInternetStudios/100x-engineer-skill#readme) / [Repo](https://github.com/DeadInternetStudios/100x-engineer-skill) |
+| [500Toolbox MCP](https://www.500toolbox.com/api/mcp) | MCP servers | No | No | No | No | No | Yes | [Website](https://www.500toolbox.com/api/mcp) / [Docs](https://www.500toolbox.com/api) |
 | [A7s Builder](https://builder.a7s.ai/) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | Yes | [Website](https://builder.a7s.ai/) / [Docs](https://builder.a7s.ai/docs/) / [Repo](https://github.com/A7s-AI/a7s-builder) |
 | [Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser agents | Yes | No | No | Yes | No | No | [Repo](https://github.com/vercel-labs/agent-browser) |
 | [Agent Eval Framework](https://github.com/goker/agent-eval-framework) | Agent evals | Yes | No | No | No | No | No | [Repo](https://github.com/goker/agent-eval-framework) |
