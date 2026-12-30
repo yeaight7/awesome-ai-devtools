@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,6 +277,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [Respan](https://respan.ai) | Agent observability | No | No | No | No | No | No | [Website](https://respan.ai) |
 | [Rhesis AI](https://www.rhesis.ai) | Agent evals | Yes | No | Yes | Yes | No | No | [Website](https://www.rhesis.ai) / [Docs](https://docs.rhesis.ai) / [Repo](https://github.com/rhesis-ai/rhesis) |
 | [Roo Code](https://roocode.com/) | Coding agents | Yes | No | No | Yes | Yes | Yes | [Website](https://roocode.com/) / [Docs](https://docs.roocode.com/) / [Repo](https://github.com/RooCodeInc/Roo-Code) |
+| [Rook](https://github.com/LambdaTest/rook) | Agent evals | No | No | No | Yes | No | No | [Docs](https://www.testmuai.com/support/docs/rook-scan/) / [Repo](https://github.com/LambdaTest/rook) |
 | [roomode](https://github.com/upamune/roomode) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/upamune/roomode) |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Coding agents | Yes | No | Yes | Yes | No | Yes | [Docs](https://github.com/ruvnet/ruflo#readme) / [Repo](https://github.com/ruvnet/ruflo) |
 | [SandBase CLI](https://github.com/sandbaseai/cli) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/sandbaseai/cli#readme) / [Repo](https://github.com/sandbaseai/cli) |
