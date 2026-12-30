@@ -183,6 +183,30 @@
     - https://github.com/tristan666666/agent-island
     - https://github.com/tristan666666/agent-island/blob/main/LICENSE
     - https://github.com/tristan666666/agent-island/releases/tag/v2.1.2
+- slug: agent-kanban
+  name: Agent Kanban
+  description: Local board that links selected turns across Codex chats into topic timelines and suggests when to raise or lower reasoning effort based on test results, rework, and feedback.
+  website_url: https://github.com/nickfast2025/agent-kanban
+  repo_url: https://github.com/nickfast2025/agent-kanban
+  docs_url: https://github.com/nickfast2025/agent-kanban/blob/main/docs/usage.md
+  categories:
+    - agent-observability
+  tags:
+    - local-first
+    - observability
+    - web-app
+  interfaces:
+    - web
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://github.com/nickfast2025/agent-kanban
+    - https://github.com/nickfast2025/agent-kanban/blob/main/docs/usage.md
+    - https://github.com/nickfast2025/agent-kanban/blob/main/LICENSE
 - slug: agent-notifications
   name: Agent Notifications
   description: Local notification plugin and MCP server that sends desktop attention and progress alerts from Claude Code and Codex workflows.

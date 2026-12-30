@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>427 tools</code> <code>337 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -78,7 +78,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (3)
+[Agent observability](#agent-observability) (50) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (3)
 
 ### Run locally/self-host
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 337 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -425,6 +425,7 @@ Tools for tracing, monitoring, and debugging agent or LLM application behavior.
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
 | [Agent Island](https://agent-island.dev) | Local desktop companion that shows quota, cost, and live session state for Claude Code, Codex, Antigravity, Grok, and Cursor in the macOS notch or Windows tray. | Desktop · Local | [Website](https://agent-island.dev) / [Repo](https://github.com/tristan666666/agent-island) |
+| [Agent Kanban](https://github.com/nickfast2025/agent-kanban) | Local board that links selected turns across Codex chats into topic timelines and suggests when to raise or lower reasoning effort based on test results, rework, and feedback. | Web · Local | [Docs](https://github.com/nickfast2025/agent-kanban/blob/main/docs/usage.md) / [Repo](https://github.com/nickfast2025/agent-kanban) |
 | [agent-watch](https://github.com/soul-sol/agent-watch) | POSIX shell scripts that classify background coding-agent runs and distinguish transport failures from credential failures before launch. | CLI · Local | [Docs](https://github.com/soul-sol/agent-watch#readme) / [Repo](https://github.com/soul-sol/agent-watch) |
 | [agenttrace](https://luoyuctl.github.io/agenttrace/) | Local CLI/TUI that turns AI coding agent session logs into cost, token, latency, failure, and health reports. | CLI · Local | [Website](https://luoyuctl.github.io/agenttrace/) / [Docs](https://github.com/luoyuctl/agenttrace#readme) / [Repo](https://github.com/luoyuctl/agenttrace) |
 | [Amazon CloudWatch GenAI Observability](https://aws.amazon.com/cloudwatch/) | CloudWatch capabilities for monitoring and tracing generative AI agents, workloads, and quality metrics on AWS. | API · Web · Hosted | [Website](https://aws.amazon.com/cloudwatch/) / [Docs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html) / [Repo](https://github.com/aws-samples/sample-amazon-cloudwatch-generative-ai-observability) |
@@ -709,6 +710,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-30: [Agent Kanban](https://github.com/nickfast2025/agent-kanban)
 - 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
 - 2026-12-27: [Plex AI](https://pnet.cloud/projects/plex-ai)
@@ -716,7 +718,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-23: [Prowess](https://prowess.fabwaseem.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
-- 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
 
 ## Needs review
 
