@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,6 +193,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [MCP Clients Registry](https://github.com/TianqiZhang/mcp-client-registry) | MCP tooling | Yes | No | No | No | No | Yes | [Repo](https://github.com/TianqiZhang/mcp-client-registry) |
 | [MCP Framework (QuantGeekDev)](https://mcp-framework.com/) | MCP tooling | Yes | No | No | Yes | No | Yes | [Docs](https://mcp-framework.com/) / [Repo](https://github.com/QuantGeekDev/mcp-framework) |
 | [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/tools/inspector) / [Repo](https://github.com/modelcontextprotocol/inspector) |
+| [MCP Lister](https://mcpserverlist.io) | Registries and curated lists | No | No | No | No | No | Yes | [Website](https://mcpserverlist.io) / [Docs](https://mcpserverlist.io/agents) / [Repo](https://github.com/sudomichael/mcpserverlist-mcp) |
 | [MCP Registry](https://registry.modelcontextprotocol.io) | MCP tooling | Yes | No | No | No | No | Yes | [Website](https://registry.modelcontextprotocol.io) / [Docs](https://modelcontextprotocol.io/registry/about) / [Repo](https://github.com/modelcontextprotocol/registry) |
 | [MCP Registry Server (KBB99)](https://mcpservers.org/servers/KBB99/mcp-registry-server) | MCP tooling | Yes | No | Yes | No | No | Yes | [Website](https://mcpservers.org/servers/KBB99/mcp-registry-server) / [Repo](https://github.com/KBB99/mcp-registry-server) |
 | [MCP Rust SDK (rmcp)](https://crates.io/crates/rmcp) | MCP tooling | Yes | No | No | No | No | Yes | [Docs](https://crates.io/crates/rmcp) / [Repo](https://github.com/modelcontextprotocol/rust-sdk) |
