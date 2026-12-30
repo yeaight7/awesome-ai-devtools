@@ -2732,6 +2732,31 @@
     - https://www.comet.com
     - https://www.comet.com/site/opik/
     - https://www.youtube.com/watch?v=V17CvwJK0Jc
+- slug: compose-migration-preflight
+  name: Compose Migration Preflight
+  description: Read-only skill pack for reviewing sanitized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack.
+  website_url: https://github.com/motsell/compose-migration-preflight
+  repo_url: https://github.com/motsell/compose-migration-preflight
+  docs_url: https://github.com/motsell/compose-migration-preflight/blob/main/SKILL.md
+  categories:
+    - agent-skill-packs
+  tags:
+    - agent-skills
+    - devops
+    - docker
+    - open-source
+  interfaces:
+    - skill-pack
+  deployment: local
+  source_model: open-source
+  license: MIT-0
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://github.com/motsell/compose-migration-preflight
+    - https://github.com/motsell/compose-migration-preflight/blob/main/LICENSE
+    - https://github.com/motsell/compose-migration-preflight/blob/main/SKILL.md
 - slug: concord
   name: Concord
   description: MCP server and CLI that lets coding agents such as Claude Code, Codex, Cursor and Gemini CLI message each other, claim work, share task memory and hand off.
