@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>427 tools</code> <code>337 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -78,11 +78,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (3)
+[Agent observability](#agent-observability) (50) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (3)
 
 ### Run locally/self-host
 
-[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (32) · [Local LLM developer tools](#local-llm-developer-tools) (31)
+[Self-hosted AI dev stacks](#self-hosted-ai-dev-stacks) (33) · [Local LLM developer tools](#local-llm-developer-tools) (31)
 
 ### Automate repo work
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 337 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -468,6 +468,7 @@ Tools for tracing, monitoring, and debugging agent or LLM application behavior.
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records the prompts, tool calls, responses, and raw bytes exchanged between a coding agent and its model provider, then replays the run offline. | CLI · MCP · Local | [Repo](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 | [PostHog LLM Analytics](https://posthog.com) | LLM observability product in PostHog that captures traces, spans, and sessions for AI-powered applications. | API · Web · Hosted | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Respan](https://respan.ai) | LLM engineering platform that unifies observability, evals, prompt optimization, and gateway for AI applications. | API · Web · Hosted | [Website](https://respan.ai) |
+| [Sectr](https://sectr.dev) | Open-source backend that stores, streams and resumes AI agent conversations, with human approvals, for OpenAI Agents SDK, LangGraph and Pydantic AI agents. | API · CLI · Library · Web · Hybrid | [Website](https://sectr.dev) / [Docs](https://docs.sectr.dev) / [Repo](https://github.com/sectr-dev/sectr) |
 | [traceroot](https://traceroot.ai) | Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, grouping repeated failures, and running evals. | Web · Hybrid | [Website](https://traceroot.ai) / [Docs](https://traceroot.ai/docs) / [Repo](https://github.com/traceroot-ai/traceroot) |
 | [TruLens](https://www.trulens.org) | Open-source library for tracing and evaluating AI agents, RAG systems, and LLM applications with feedback functions. | Web · Local | [Website](https://www.trulens.org) / [Docs](https://www.trulens.org/docs) / [Repo](https://github.com/truera/trulens) |
 | [Weights & Biases Weave](https://wandb.ai) | Framework and UI for debugging, tracing, and monitoring LLM applications with W&B observability. | API · Web · Hybrid | [Website](https://wandb.ai) / [Docs](https://docs.wandb.ai/guides/weave) / [Repo](https://github.com/wandb/weave) |
@@ -538,6 +539,7 @@ Self-hostable platforms and infrastructure for AI developer workflows.
 | [Refact.ai](https://refact.ai/) | Coding agent for IDEs and enterprises that can automate coding, debugging, testing, and documentation tasks. | IDE · Web · Hybrid | [Website](https://refact.ai/) / [Docs](https://docs.refact.ai/) / [Repo](https://github.com/smallcloudai/refact-vscode) |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Enterprise-grade multi-agent orchestration framework for Claude that deploys 60+ specialized AI agents with shared memory, RAG, and swarm coordination across machines and teams. | API · CLI · Web · Self-hosted | [Docs](https://github.com/ruvnet/ruflo#readme) / [Repo](https://github.com/ruvnet/ruflo) |
 | [Scalable Agentic RAG Platform (FareedKhan-dev)](https://github.com/FareedKhan-dev/scalable-rag-pipeline#readme) | Production-grade agentic RAG platform with Kubernetes, Ray, LangGraph, and multi-plane architecture. | CLI · Self-hosted | [Docs](https://github.com/FareedKhan-dev/scalable-rag-pipeline#readme) / [Repo](https://github.com/FareedKhan-dev/scalable-rag-pipeline) |
+| [Sectr](https://sectr.dev) | Open-source backend that stores, streams and resumes AI agent conversations, with human approvals, for OpenAI Agents SDK, LangGraph and Pydantic AI agents. | API · CLI · Library · Web · Hybrid | [Website](https://sectr.dev) / [Docs](https://docs.sectr.dev) / [Repo](https://github.com/sectr-dev/sectr) |
 | [Self-hosted AI Package](https://sourceforge.net/projects/self-hosted-ai-package.mirror/) | Open-source Docker Compose starter kit bundling Ollama, n8n, Supabase, Open WebUI, Flowise, Neo4j, Langfuse, and related tools. | API · Web · Self-hosted | [Website](https://sourceforge.net/projects/self-hosted-ai-package.mirror/) / [Repo](https://github.com/coleam00/ai-agents-masterclass) |
 | [Self-hosted AI Starter Kit (n8n)](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) | Docker Compose-based local AI and low-code stack bundling n8n, Ollama, Qdrant, PostgreSQL, and related services. | API · CLI · Web · Self-hosted | [Docs](https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/) / [Repo](https://github.com/n8n-io/self-hosted-ai-starter-kit) |
 | [SpaceApp](https://spaceapp.dev/) | Self-hosted web workspace that runs coding CLIs such as OpenCode, Codex, Claude Code and Gemini CLI side by side as terminal panes in persistent rooms. | CLI · MCP · Web · Self-hosted | [Website](https://spaceapp.dev/) / [Docs](https://spaceapp.dev/docs/) / [Repo](https://github.com/oll4com/spaceapp) |
