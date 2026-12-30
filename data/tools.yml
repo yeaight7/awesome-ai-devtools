@@ -45,8 +45,8 @@
   added: 2026-12-30
   last_checked: 2026-12-30
   sources:
-    - https://www.500toolbox.com/api/mcp
     - https://www.500toolbox.com/api
+    - https://www.500toolbox.com/api/mcp
 - slug: a7s-builder
   name: A7s Builder
   description: Open-source full-stack AI app stack on TanStack Start and Cloudflare Workers/D1/R2 (cf CLI) for coding agents, with payments, admin console, Admin MCP, and A7s Analytics.
