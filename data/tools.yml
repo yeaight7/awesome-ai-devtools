@@ -1092,6 +1092,29 @@
     - https://docs.useanything.com
     - https://github.com/Mintplex-Labs/anything-llm
     - https://useanything.com
+- slug: apimaster-mcp
+  name: APIMaster MCP
+  description: MCP server for listing available models, generating images and videos, and retrieving render results by task ID. Generation uses account credits.
+  website_url: https://apimaster.ai/mcp/setup
+  repo_url: https://github.com/apimaster-ai/apimaster-mcp
+  docs_url: https://apimaster.ai/docs/guides/apimaster-mcp
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - mcp
+  interfaces:
+    - mcp
+  deployment: hybrid
+  source_model: not specified
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://apimaster.ai/docs/guides/apimaster-mcp
+    - https://apimaster.ai/mcp/setup
+    - https://github.com/apimaster-ai/apimaster-mcp
 - slug: arize-ax
   name: Arize AX
   description: Commercial agent and LLM observability platform built on Phoenix for tracing, evaluation, and monitoring production AI systems.
