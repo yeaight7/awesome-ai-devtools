@@ -25,6 +25,38 @@
   last_checked: 2026-11-27
   sources:
     - https://github.com/DeadInternetStudios/100x-engineer-skill
+- slug: a7s-builder
+  name: A7s Builder
+  description: Open-source full-stack AI app stack on TanStack Start and Cloudflare Workers/D1/R2 (cf CLI) for coding agents, with payments, admin console, Admin MCP, and A7s Analytics.
+  website_url: https://builder.a7s.ai/
+  repo_url: https://github.com/A7s-AI/a7s-builder
+  docs_url: https://builder.a7s.ai/docs/
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - cli
+    - framework
+    - llm-apps
+    - mcp
+    - open-source
+    - self-hosted
+  interfaces:
+    - cli
+    - mcp
+    - template
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-20
+  last_checked: 2026-12-20
+  sources:
+    - https://builder.a7s.ai/
+    - https://builder.a7s.ai/docs/
+    - https://builder.a7s.ai/start.md
+    - https://github.com/A7s-AI/a7s-builder
+    - https://github.com/A7s-AI/a7s-builder/blob/main/LICENSE
 - slug: action-to-update-github-action-documentation
   name: Action to update GitHub Action documentation
   description: GitHub Action that updates action and workflow documentation files, such as README, from action.yml definitions.
@@ -620,6 +652,33 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/divar-ir/ai-doc-gen
+- slug: ai-panel
+  name: ai-panel
+  description: MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and usage billing.
+  website_url: https://ai.dtok.io
+  repo_url: https://github.com/ai-dashboad/ai-panel
+  docs_url: https://docs.ai.dtok.io
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - api
+    - gateway
+    - open-source
+    - openai-compatible
+    - proxy
+    - self-hosted
+  interfaces:
+    - api
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://docs.ai.dtok.io
+    - https://github.com/ai-dashboad/ai-panel
 - slug: ai-smart-doc-generator
   name: ai-smart-doc-generator
   description: Production-ready app that analyzes uploaded project archives and generates functional, technical, or architecture docs.
@@ -730,6 +789,35 @@
     - https://github.com/AIGNE-io/aigne-doc-smith
     - https://shyft.ai/skills/aigne-doc-smith
     - https://www.aigne.io
+- slug: alook
+  name: Alook
+  description: Open-source collaboration workspace where people and local coding agents such as Claude Code, Codex, Cursor, and OpenCode share rooms and channels.
+  website_url: https://alook.ai
+  repo_url: https://github.com/alookai/alook
+  docs_url: https://github.com/alookai/alook#readme
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - cli
+    - desktop-app
+    - local-first
+    - multi-agent
+    - open-source
+    - self-hosted
+  interfaces:
+    - cli
+    - desktop
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-14
+  last_checked: 2026-12-14
+  sources:
+    - https://alook.ai
+    - https://github.com/alookai/alook
+    - https://github.com/alookai/alook/blob/main/LICENSE
 - slug: alter-ego
   name: Alter Ego
   description: Hosted remote MCP server that keeps rules, profile and work history for AI chats as plain files in the user's own cloud storage.
@@ -2301,6 +2389,41 @@
   sources:
     - https://github.com/ClawixAI/clawix
     - https://github.com/ClawixAI/clawix#readme
+- slug: clickhouse-loom
+  name: ClickHouse Loom
+  description: Self-hosted MCP server and HTTP API that gives coding agents shared memory linked to code, a code index, cited document search, decision records and run history.
+  website_url: https://loom.clickhouse.com/docs/
+  repo_url: https://github.com/ClickHouse/loom
+  docs_url: https://loom.clickhouse.com/docs/getting-started/quickstart
+  categories:
+    - mcp-servers
+    - self-hosted-ai-dev-stacks
+  primary_category: mcp-servers
+  tags:
+    - mcp
+    - open-source
+    - rag
+    - repo-analysis
+    - sdk
+    - self-hosted
+  interfaces:
+    - api
+    - cli
+    - library
+    - mcp
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-15
+  last_checked: 2026-12-15
+  sources:
+    - https://github.com/ClickHouse/loom
+    - https://github.com/ClickHouse/loom/blob/main/LICENSE
+    - https://github.com/ClickHouse/loom/blob/main/server.json
+    - https://loom.clickhouse.com/docs/features/integrations/mcp-clients
+    - https://loom.clickhouse.com/docs/getting-started/quickstart
 - slug: cline
   name: Cline
   description: Open-source coding agent for editor workflows with file edits, terminal commands, browser use, and MCP-based tool extension.
@@ -2753,13 +2876,13 @@
     - self-hosted-ai-dev-stacks
   primary_category: mcp-servers
   tags:
+    - docker
     - mcp
     - multi-agent
-    - docker
     - open-source
   interfaces:
-    - web
     - api
+    - web
   deployment: self-hosted
   source_model: open-source
   license: AGPL-3.0-only
@@ -2768,8 +2891,8 @@
   added: 2026-12-10
   last_checked: 2026-12-10
   sources:
-    - https://github.com/coopwork-ai/coop
     - https://coopwork.ai
+    - https://github.com/coopwork-ai/coop
 - slug: crewai
   name: CrewAI
   description: Python framework for building multi-agent AI crews with role-based agents, tools, and process orchestration.
@@ -4161,6 +4284,29 @@
   last_checked: 2026-05-08
   sources:
     - https://github.com/marketplace/actions/generate-ai-documentation
+- slug: getyoutubetranscript-mcp
+  name: GetYouTubeTranscript MCP
+  description: Hosted remote MCP server that gives AI assistants YouTube transcripts, video search, and channel and playlist data through one URL.
+  website_url: https://getyoutubetranscript.com/youtube-mcp-server
+  repo_url: https://github.com/tubeagentkit/youtube-mcp
+  docs_url: https://getyoutubetranscript.com/docs
+  categories:
+    - mcp-servers
+  tags:
+    - data-extraction
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-19
+  last_checked: 2026-12-19
+  sources:
+    - https://getyoutubetranscript.com/docs
+    - https://getyoutubetranscript.com/youtube-mcp-server
 - slug: git-housekeeper
   name: git-housekeeper
   description: Node-based CLI utility that reviews remote branches, helps decide which to keep, and batch-deletes unused ones.
@@ -5121,6 +5267,65 @@
     - https://github.com/JetBrains/junie
     - https://www.jetbrains.com/help/ai-assistant/junie-agent.html
     - https://www.jetbrains.com/junie/
+- slug: kaeso
+  name: Kaeso
+  description: Self-hosted Rust gateway for OpenAI, Anthropic and Gemini SDKs, with budgets, SSO, request logs and an MCP portal.
+  website_url: https://kaeso.app
+  repo_url: https://github.com/logicplanes/kaeso
+  docs_url: https://docs.kaeso.app
+  categories:
+    - self-hosted-ai-dev-stacks
+  tags:
+    - cost-tracking
+    - docker
+    - gateway
+    - mcp
+    - open-source
+    - openai-compatible
+    - self-hosted
+  interfaces:
+    - api
+    - cli
+    - desktop
+    - mcp
+    - web
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-27
+  last_checked: 2026-12-27
+  sources:
+    - https://docs.kaeso.app
+    - https://docs.kaeso.app/concepts/mcp-portal
+    - https://docs.kaeso.app/console/limits-and-budgets
+    - https://github.com/logicplanes/kaeso
+    - https://kaeso.app
+- slug: keenable-mcp
+  name: Keenable MCP Server
+  description: Hosted MCP server for web search and page fetch over Keenable's own web index, returning ranked results and pages as clean markdown.
+  website_url: https://keenable.ai
+  repo_url: https://github.com/keenableai/keenable-mcp
+  docs_url: https://docs.keenable.ai/mcp-server
+  categories:
+    - mcp-servers
+  tags:
+    - ai-search
+    - api
+    - mcp
+    - search
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-14
+  last_checked: 2026-12-14
+  sources:
+    - https://docs.keenable.ai/mcp-server
+    - https://github.com/keenableai/keenable-mcp
+    - https://www.npmjs.com/package/@keenable/mcp
 - slug: keywords-ai
   name: Keywords AI
   description: LLM observability platform offering real-time traces, logs, metrics, and quality scores across many models.
@@ -6126,6 +6331,31 @@
     - https://docs.lunary.ai
     - https://github.com/lunary-ai/lunary
     - https://lunary.ai
+- slug: magic-hour-mcp
+  name: Magic Hour MCP Server
+  description: Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API over Streamable HTTP.
+  website_url: https://magichour.ai/mcp
+  repo_url: https://github.com/magichourhq/magic-hour-mcp
+  docs_url: https://docs.magichour.ai/
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - automation
+    - cloud
+    - mcp
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: not specified
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://docs.magichour.ai/
+    - https://github.com/magichourhq/magic-hour-mcp
+    - https://magichour.ai/mcp
 - slug: magnolia-mcp-framework
   name: Magnolia MCP Framework
   description: Forked TypeScript MCP framework adding features on top of mcp-framework for building MCP servers.
@@ -6789,6 +7019,38 @@
   last_checked: 2026-05-07
   sources:
     - https://github.com/microsoft/skills
+- slug: miniperf
+  name: MiniPerf
+  description: TypeScript CLI and local MCP server that writes, runs, and debugs API, browser, and load tests from YAML and plain-English browser steps.
+  website_url: https://miniperf.io/
+  repo_url: https://github.com/MaxoPerf/miniperf
+  docs_url: https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md
+  categories:
+    - mcp-servers
+    - test-generation-agents
+  primary_category: test-generation-agents
+  tags:
+    - browser-automation
+    - ci
+    - cli
+    - mcp
+    - open-source
+    - playwright
+    - testing
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-28
+  last_checked: 2026-12-28
+  sources:
+    - https://github.com/MaxoPerf/miniperf
+    - https://github.com/MaxoPerf/miniperf/blob/main/LICENSE
+    - https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md
+    - https://www.npmjs.com/package/@maxoperf/miniperf
 - slug: mintlify
   name: Mintlify
   description: AI-native documentation platform that generates and maintains docs and API references from repositories.
@@ -7145,6 +7407,35 @@
   sources:
     - https://github.com/solvyxtech/molt
     - https://solvyx.xyz/work/molt
+- slug: moltskin-browser
+  name: Moltskin Browser
+  description: Chromium desktop browser with isolated profiles and configurable browser fingerprints for testing multi-user flows via a local MCP server, CLI or Playwright.
+  website_url: https://github.com/yushui2022/Moltskin-Browser
+  repo_url: https://github.com/yushui2022/Moltskin-Browser
+  docs_url: https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md
+  categories:
+    - browser-agents
+  tags:
+    - browser-automation
+    - desktop-app
+    - mcp
+    - playwright
+    - testing
+  interfaces:
+    - api
+    - cli
+    - desktop
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-15
+  last_checked: 2026-12-15
+  sources:
+    - https://github.com/yushui2022/Moltskin-Browser
+    - https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md
+    - https://github.com/yushui2022/Moltskin-Browser/blob/main/LICENSE
 - slug: monocle
   name: Monocle
   description: Linux Foundation project providing a framework to trace GenAI app code and agent workflows with minimal code changes.
@@ -7202,6 +7493,32 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/monodoc-org/monodoc
+- slug: mova-ui
+  name: Mova UI
+  description: React motion component library (220+ components) paired with an offline CLI and agent skill for coding agents.
+  website_url: https://mova-ui.com
+  repo_url: https://github.com/Undertone0809/mova-ui
+  docs_url: https://mova-ui.com/skills
+  categories:
+    - agent-skill-packs
+  tags:
+    - agent-skills
+    - cli
+    - developer-experience
+    - open-source
+  interfaces:
+    - cli
+    - library
+    - skill-pack
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-23
+  last_checked: 2026-12-23
+  sources:
+    - https://github.com/Undertone0809/mova-ui
+    - https://mova-ui.com/skills
 - slug: mu
   name: mu
   description: Open-source coding agent built on pi in which a small judge model answers routine decisions, such as which tool output enters the context.
@@ -7231,6 +7548,32 @@
   sources:
     - https://github.com/qybaihe/mu
     - https://www.npmjs.com/package/mu-agent
+- slug: muxflow
+  name: Muxflow
+  description: A tmux workspace that groups Claude Code, Codex and pi sessions on local or SSH hosts and sends mobile notifications when an agent needs input.
+  website_url: https://gal064.github.io/muxflow/
+  repo_url: https://github.com/gal064/muxflow
+  docs_url: https://github.com/gal064/muxflow/blob/main/docs/remote-host.md
+  categories:
+    - coding-agents
+  tags:
+    - agentic-coding
+    - desktop-app
+    - multi-agent
+    - terminal
+  interfaces:
+    - desktop
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-10
+  last_checked: 2026-12-10
+  sources:
+    - https://gal064.github.io/muxflow/
+    - https://github.com/gal064/muxflow
+    - https://github.com/gal064/muxflow/blob/main/docs/remote-host.md
+    - https://github.com/gal064/muxflow/blob/main/LICENSE
 - slug: newrelic-ai-monitoring
   name: New Relic AI Monitoring
   description: Example instruments and quickstarts for sending LLM and agent telemetry into New Relic for tracing and dashboards.
@@ -8384,6 +8727,32 @@
     - https://github.com/mutonby/pleng
     - https://github.com/mutonby/pleng#readme
     - https://pleng.dev
+- slug: plex-ai
+  name: Plex AI
+  description: Configures specialist coding agents with per-role model profiles and validates task handoffs in Codex, Claude Code and Antigravity.
+  website_url: https://pnet.cloud/projects/plex-ai
+  repo_url: https://github.com/pnetcloud/plex-ai
+  docs_url: https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md
+  categories:
+    - agent-skill-packs
+  tags:
+    - agent-skills
+    - agentic-coding
+    - cli
+    - open-source
+    - orchestration
+  interfaces:
+    - cli
+    - skill-pack
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-27
+  last_checked: 2026-12-27
+  sources:
+    - https://github.com/pnetcloud/plex-ai
+    - https://github.com/pnetcloud/plex-ai/blob/main/docs/installation.md
 - slug: posthog-llm-analytics
   name: PostHog LLM Analytics
   description: LLM observability product in PostHog that captures traces, spans, and sessions for AI-powered applications.
@@ -8567,6 +8936,33 @@
     - https://github.com/integry/propr
     - https://propr.dev/
     - https://propr.dev/features/visual-previews/
+- slug: prowess
+  name: Prowess
+  description: Open-source desktop app and CLI that manages skills, MCP servers, and plugins across 30 AI coding agents, with change previews.
+  website_url: https://prowess.fabwaseem.com
+  repo_url: https://github.com/fabwaseem/prowess
+  docs_url: https://github.com/fabwaseem/prowess#readme
+  categories:
+    - mcp-tooling
+  tags:
+    - cli
+    - desktop-app
+    - local-first
+    - mcp
+    - open-source
+    - plugins
+  interfaces:
+    - cli
+    - desktop
+  deployment: local
+  source_model: open-source
+  license: AGPL-3.0-only
+  curation_status: reviewed
+  added: 2026-12-23
+  last_checked: 2026-12-23
+  sources:
+    - https://github.com/fabwaseem/prowess
+    - https://prowess.fabwaseem.com
 - slug: pull-request-labeler-actions-labeler
   name: Pull Request Labeler (actions/labeler)
   description: GitHub Action that automatically labels pull requests based on changed file paths or branch names.
@@ -9534,6 +9930,31 @@
   sources:
     - https://docs.n8n.io/hosting/starter-kits/ai-starter-kit/
     - https://github.com/n8n-io/self-hosted-ai-starter-kit
+- slug: selvedge
+  name: Selvedge
+  description: Local MCP server and CLI for recording coding decisions, rationale, and rejected approaches in SQLite and retrieving them in later sessions.
+  website_url: https://selvedge.sh/
+  repo_url: https://github.com/masondelan/selvedge
+  categories:
+    - mcp-servers
+  tags:
+    - local-first
+    - mcp
+    - open-source
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: draft
+  review_notes: Maintainer submission with verified first-party sources; awaiting catalog review.
+  added: 2026-12-17
+  last_checked: 2026-12-17
+  sources:
+    - https://pypi.org/project/selvedge/0.3.20/
+    - https://selvedge.sh/guides/evaluate-decision-memory/#try-the-offline-decision-lab
+    - https://selvedge.sh/project/faq/
 - slug: semantic-release
   name: semantic-release
   description: CLI tool that automates semantic versioning, changelog generation, tagging, and publishing from commit history.
@@ -10240,6 +10661,31 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/testcontainers/testcontainers-java
+- slug: testmu-embody
+  name: TestMu Embody
+  description: Hosted MCP server that leases macOS, Linux, iOS Simulator, Android emulator and real phone machines to AI coding agents.
+  website_url: https://www.testmuai.com/embody/
+  repo_url: https://github.com/LambdaTest/embody
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - computer-use
+    - mcp
+    - testing
+  interfaces:
+    - mcp
+    - skill-pack
+  deployment: hosted
+  source_model: proprietary
+  license: Apache-2.0
+  curation_status: reviewed
+  review_notes: Submitted by a TestMu AI employee. The hosted service is proprietary; the client repository is Apache-2.0.
+  added: 2026-12-16
+  last_checked: 2026-12-16
+  sources:
+    - https://github.com/LambdaTest/embody
+    - https://www.testmuai.com/embody/
 - slug: testsprite
   name: TestSprite
   description: Hosted AI testing agent that generates and runs end-to-end and API tests against a running web app in cloud browsers and returns results to coding agents.
@@ -10388,6 +10834,34 @@
     - https://github.com/pi-infected/tokenade-npm
     - https://tokenade.net/en
     - https://www.npmjs.com/package/@tokenade/cli
+- slug: traceroot
+  name: traceroot
+  description: Open-source platform that continuously improves AI agents by tracing runs, checking traces with LLM-judge detectors, grouping repeated failures, and running evals.
+  website_url: https://traceroot.ai
+  repo_url: https://github.com/traceroot-ai/traceroot
+  docs_url: https://traceroot.ai/docs
+  categories:
+    - agent-observability
+  tags:
+    - agents
+    - evals
+    - monitoring
+    - observability
+    - open-source
+    - opentelemetry
+    - self-hosted
+    - tracing
+  interfaces:
+    - web
+  deployment: hybrid
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-18
+  last_checked: 2026-12-18
+  sources:
+    - https://github.com/traceroot-ai/traceroot
+    - https://traceroot.ai/docs
 - slug: tree-ring-memory
   name: Tree Ring Memory
   description: Local-first Rust CLI/TUI for agent memory lifecycle with SQLite/FTS recall, audit, forgetting, and source-linked evidence.
@@ -10455,6 +10929,81 @@
     - https://www.trulens.org
     - https://www.trulens.org/cookbook/frameworks/llamaindex/llama_index_evaluate_agent_workflow_multi/
     - https://www.trulens.org/docs
+- slug: trustabl-agent-reliability-analyzer
+  name: Trustabl Agent Reliability Analyzer
+  description: Deterministic static analysis for AI agent and MCP server code that reports reliability and security misconfigurations and applies suggested fixes as targeted edits.
+  website_url: https://github.com/trustabl/agent-reliability-analyzer
+  repo_url: https://github.com/trustabl/agent-reliability-analyzer
+  categories:
+    - ai-devtools-security
+    - mcp-tooling
+  primary_category: ai-devtools-security
+  tags:
+    - agentic-coding
+    - cli
+    - mcp
+    - open-source
+    - security
+    - validation
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/trustabl/agent-reliability-analyzer
+- slug: trustabl-forge
+  name: Trustabl Forge
+  description: MCP server that reads a repository's dependency manifests and generates a repo-specific SKILL.md of reliability rules for the agent SDKs the repository uses.
+  website_url: https://github.com/trustabl/agent-reliability-skills
+  repo_url: https://github.com/trustabl/agent-reliability-skills
+  categories:
+    - agent-skill-packs
+    - mcp-servers
+  primary_category: mcp-servers
+  tags:
+    - agent-skills
+    - mcp
+    - open-source
+    - security
+  interfaces:
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/trustabl/agent-reliability-skills
+- slug: trustabl-probe
+  name: Trustabl Probe
+  description: Runs an agent tool in an isolated sandbox, records the network destinations it reaches, and generates a least-privilege network policy draft from that evidence.
+  website_url: https://github.com/trustabl/agent-network-access-probe
+  repo_url: https://github.com/trustabl/agent-network-access-probe
+  categories:
+    - ai-devtools-security
+  tags:
+    - cli
+    - local-first
+    - open-source
+    - security
+    - testing
+  interfaces:
+    - cli
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: Apache-2.0
+  curation_status: reviewed
+  added: 2026-12-22
+  last_checked: 2026-12-22
+  sources:
+    - https://github.com/trustabl/agent-network-access-probe
 - slug: uizze
   name: UIZZE
   description: UI reference platform and agent skill providing web and iOS screen patterns, design contracts, and finish-gate reviews for coding agents.
@@ -10688,6 +11237,33 @@
   sources:
     - https://github.com/vercel-labs/agent-eval
     - https://github.com/vercel-labs/agent-eval/releases
+- slug: vidmoat
+  name: Vidmoat
+  description: Hosted AI video editor exposed as a remote MCP server and REST API, so coding agents can edit, preview and render video projects on a timeline.
+  website_url: https://vidmoat.com
+  docs_url: https://developer.vidmoat.com/developer
+  categories:
+    - mcp-servers
+  tags:
+    - api
+    - cloud
+    - mcp
+    - server
+  interfaces:
+    - api
+    - mcp
+    - web-app
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: draft
+  review_notes: Submitted by the maker (Vidmoat). Test API keys are free on every plan; live keys need the paid Studio plan.
+  added: 2026-12-10
+  last_checked: 2026-12-10
+  sources:
+    - https://api.vidmoat.com/openapi.json
+    - https://developer.vidmoat.com/developer
+    - https://vidmoat.com
 - slug: vllm
   name: vLLM
   description: High-throughput LLM inference engine with an OpenAI-compatible HTTP server for serving models locally or on servers.

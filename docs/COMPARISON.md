@@ -2,11 +2,12 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 317 reviewed tools.
+This is the complete comparison matrix for all 336 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/DeadInternetStudios/100x-engineer-skill#readme) / [Repo](https://github.com/DeadInternetStudios/100x-engineer-skill) |
+| [A7s Builder](https://builder.a7s.ai/) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | Yes | [Website](https://builder.a7s.ai/) / [Docs](https://builder.a7s.ai/docs/) / [Repo](https://github.com/A7s-AI/a7s-builder) |
 | [Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser agents | Yes | No | No | Yes | No | No | [Repo](https://github.com/vercel-labs/agent-browser) |
 | [Agent Eval Framework](https://github.com/goker/agent-eval-framework) | Agent evals | Yes | No | No | No | No | No | [Repo](https://github.com/goker/agent-eval-framework) |
 | [Agent Island](https://agent-island.dev) | Agent observability | Yes | Yes | No | No | No | No | [Website](https://agent-island.dev) / [Repo](https://github.com/tristan666666/agent-island) |
@@ -23,8 +24,10 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [agenttrace](https://luoyuctl.github.io/agenttrace/) | Agent observability | Yes | Yes | No | Yes | No | No | [Website](https://luoyuctl.github.io/agenttrace/) / [Docs](https://github.com/luoyuctl/agenttrace#readme) / [Repo](https://github.com/luoyuctl/agenttrace) |
 | [AI Document Creator](https://woden-ai.com) | Documentation agents | No | No | No | No | No | No | [Website](https://woden-ai.com) / [Docs](https://github.com/marketplace/ai-document-creator) |
 | [ai-doc-gen](https://github.com/divar-ir/ai-doc-gen) | Documentation agents | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/divar-ir/ai-doc-gen) |
+| [ai-panel](https://ai.dtok.io) | Self-hosted AI dev stacks | Yes | No | Yes | No | No | No | [Website](https://ai.dtok.io) / [Docs](https://docs.ai.dtok.io) / [Repo](https://github.com/ai-dashboad/ai-panel) |
 | [Aider](https://aider.chat/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://aider.chat/) / [Docs](https://aider.chat/docs/) / [Repo](https://github.com/Aider-AI/aider) |
 | [AIGNE DocSmith](https://www.aigne.io) | Documentation agents | Yes | No | No | Yes | No | No | [Website](https://www.aigne.io) / [Repo](https://github.com/AIGNE-io/aigne-doc-smith) |
+| [Alook](https://alook.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://alook.ai) / [Docs](https://github.com/alookai/alook#readme) / [Repo](https://github.com/alookai/alook) |
 | [Alter Ego](https://cloudalterego.cafeboon.com) | MCP servers | No | No | No | No | No | Yes | [Website](https://cloudalterego.cafeboon.com) / [Docs](https://cloudalterego.cafeboon.com/docs.html) |
 | [Althar](https://althar.ai/) | Coding agents | Yes | Yes | No | No | No | No | [Website](https://althar.ai/) / [Repo](https://github.com/AltharIDE/althar) |
 | [Amazon CloudWatch GenAI Observability](https://aws.amazon.com/cloudwatch/) | Agent observability | Yes | No | No | No | No | No | [Website](https://aws.amazon.com/cloudwatch/) / [Docs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html) / [Repo](https://github.com/aws-samples/sample-amazon-cloudwatch-generative-ai-observability) |
@@ -74,6 +77,7 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [Claude Code](https://code.claude.com/docs/en/setup) | Coding agents | No | No | No | Yes | No | Yes | [Docs](https://code.claude.com/docs/en/setup) |
 | [Claude Skills](https://github.com/alirezarezvani/claude-skills) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/alirezarezvani/claude-skills) |
 | [Clawix AI Platform](https://github.com/ClawixAI/clawix#readme) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/ClawixAI/clawix#readme) / [Repo](https://github.com/ClawixAI/clawix) |
+| [ClickHouse Loom](https://loom.clickhouse.com/docs/) | MCP servers | Yes | No | Yes | Yes | No | Yes | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |
 | [Cline](https://docs.cline.bot/introduction/overview) | Coding agents | Yes | No | No | Yes | Yes | Yes | [Docs](https://docs.cline.bot/introduction/overview) / [Repo](https://github.com/cline/cline) |
 | [Code2Docs](https://github.com/code2docs-ai) | Documentation agents | Yes | No | No | Yes | No | No | [Docs](https://github.com/code2docs-ai) / [Repo](https://github.com/xKarinSan/Code2Docs) |
 | [CodeRabbit](https://coderabbit.ai/) | AI code review tools | No | No | No | Yes | Yes | No | [Website](https://coderabbit.ai/) / [Docs](https://docs.coderabbit.ai/) |
@@ -125,6 +129,7 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [Gateway From Scratch](https://github.com/yingsuan-ai/gateway-from-scratch) | Self-hosted AI dev stacks | Yes | No | Yes | No | No | No | [Docs](https://github.com/yingsuan-ai/gateway-from-scratch/blob/main/docs/architecture.md) / [Repo](https://github.com/yingsuan-ai/gateway-from-scratch) |
 | [Gemini CLI](https://developers.google.com/gemini-code-assist/docs/gemini-cli) | Coding agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://developers.google.com/gemini-code-assist/docs/gemini-cli) / [Repo](https://github.com/google-gemini/gemini-cli) |
 | [Gemini Code Assist](https://developers.google.com/gemini-code-assist) | Coding agents | No | No | No | No | Yes | No | [Website](https://developers.google.com/gemini-code-assist) / [Docs](https://developers.google.com/gemini-code-assist/docs/overview) |
+| [GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server) | MCP servers | No | No | No | No | No | Yes | [Website](https://getyoutubetranscript.com/youtube-mcp-server) / [Docs](https://getyoutubetranscript.com/docs) / [Repo](https://github.com/tubeagentkit/youtube-mcp) |
 | [GitBook AI (Assistant & Agent)](https://www.gitbook.com) | Documentation agents | No | No | No | No | No | Yes | [Website](https://www.gitbook.com) / [Docs](https://gitbook.com/docs) |
 | [GitCrafts](https://gitcrafts.pro) | Documentation agents | No | No | No | No | No | No | [Docs](https://gitcrafts.pro) |
 | [Gitdocs AI](https://www.gitdocs.cloud) | Documentation agents | No | No | No | No | No | No | [Website](https://www.gitdocs.cloud) / [Docs](https://gitdocs.space) |
@@ -152,6 +157,8 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [Jan Server](https://jan.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://jan.ai) / [Docs](https://github.com/janhq/server#readme) / [Repo](https://github.com/janhq/server) |
 | [Jules](https://jules.google/) | Coding agents | No | No | No | No | No | No | [Website](https://jules.google/) / [Docs](https://jules.google/docs/) |
 | [Junie](https://www.jetbrains.com/junie/) | Coding agents | No | No | No | Yes | Yes | No | [Website](https://www.jetbrains.com/junie/) / [Docs](https://www.jetbrains.com/help/ai-assistant/junie-agent.html) / [Repo](https://github.com/JetBrains/junie) |
+| [Kaeso](https://kaeso.app) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | Yes | [Website](https://kaeso.app) / [Docs](https://docs.kaeso.app) / [Repo](https://github.com/logicplanes/kaeso) |
+| [Keenable MCP Server](https://keenable.ai) | MCP servers | No | No | No | No | No | Yes | [Website](https://keenable.ai) / [Docs](https://docs.keenable.ai/mcp-server) / [Repo](https://github.com/keenableai/keenable-mcp) |
 | [Keywords AI](https://keywordsai.co) | Agent observability | No | No | No | No | No | No | [Website](https://keywordsai.co) / [Docs](https://docs.keywordsai.co) |
 | [KoboldCpp](https://koboldcpp.com) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Website](https://koboldcpp.com) / [Docs](https://github.com/LostRuins/koboldcpp/wiki) / [Repo](https://github.com/LostRuins/koboldcpp) |
 | [Kolega Code](https://github.com/kolega-ai/kolega-code) | Coding agents | Yes | Yes | No | Yes | No | No | [Docs](https://kolega-ai.github.io/kolega-code/) / [Repo](https://github.com/kolega-ai/kolega-code) |
@@ -178,6 +185,7 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [LocalAI](https://localai.io) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Website](https://localai.io) / [Docs](https://localai.io/docs) / [Repo](https://github.com/go-skynet/LocalAI) |
 | [LogNorm](https://lognorm.com) | MCP servers | No | No | No | No | No | Yes | [Website](https://lognorm.com) / [Docs](https://lognorm.com/docs/agents) / [Repo](https://github.com/lognorm/lognorm-mcp) |
 | [Lunary](https://lunary.ai) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://lunary.ai) / [Docs](https://docs.lunary.ai) / [Repo](https://github.com/lunary-ai/lunary) |
+| [Magic Hour MCP Server](https://magichour.ai/mcp) | MCP servers | No | No | No | No | No | Yes | [Website](https://magichour.ai/mcp) / [Docs](https://docs.magichour.ai/) / [Repo](https://github.com/magichourhq/magic-hour-mcp) |
 | [Mastra Observability](https://mastra.ai) | Agent observability | Yes | No | No | No | No | No | [Website](https://mastra.ai) / [Docs](https://mastra.ai/docs/observability) / [Repo](https://github.com/mastra-ai/mastra) |
 | [Maxim AI](https://getmaxim.ai) | Agent observability | No | No | No | No | No | No | [Website](https://getmaxim.ai) / [Docs](https://docs.getbifrost.ai/features/observability/maxim) / [Repo](https://github.com/maximhq) |
 | [MCP Bundles (MCPB)](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Docs](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills) / [Repo](https://github.com/modelcontextprotocol/mcpb) |
@@ -192,6 +200,7 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [mcpscan.ai](https://mcpscan.ai) | MCP tooling | No | No | No | No | No | Yes | [Docs](https://mcpscan.ai) |
 | [Mercury CLI](https://mercury-cli.ai/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://mercury-cli.ai/) / [Docs](https://mercury-cli.ai/docs/) / [Repo](https://github.com/Whq02/MercuryCLI) |
 | [Microsoft Skills](https://github.com/microsoft/skills) | Agent skill packs | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/microsoft/skills) |
+| [MiniPerf](https://miniperf.io/) | Test generation agents | Yes | Yes | No | Yes | No | Yes | [Website](https://miniperf.io/) / [Docs](https://github.com/MaxoPerf/miniperf/blob/main/site/guides/mcp.md) / [Repo](https://github.com/MaxoPerf/miniperf) |
 | [Mintlify](https://www.mintlify.com) | Documentation agents | No | No | No | No | No | No | [Website](https://www.mintlify.com) / [Docs](https://www.mintlify.com/docs) |
 | [Mistral Inference](https://github.com/mistralai/mistral-inference#readme) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/mistralai/mistral-inference#readme) / [Repo](https://github.com/mistralai/mistral-inference) |
 | [mistral.rs](https://ericlbuehler.github.io/mistral.rs/) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Docs](https://ericlbuehler.github.io/mistral.rs/) / [Repo](https://github.com/EricLBuehler/mistral.rs) |
@@ -202,8 +211,11 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [Model Context Protocol Specification Repo](https://modelcontextprotocol.io) | MCP tooling | Yes | No | No | No | No | Yes | [Website](https://modelcontextprotocol.io) / [Repo](https://github.com/modelcontextprotocol/modelcontextprotocol) |
 | [Model Context Protocol TypeScript SDK](https://modelcontextprotocol.io/docs/sdk) | MCP tooling | Yes | No | No | No | No | Yes | [Website](https://modelcontextprotocol.io/docs/sdk) / [Docs](https://www.npmjs.com/package/@modelcontextprotocol/sdk) / [Repo](https://github.com/modelcontextprotocol/typescript-sdk) |
 | [molt](https://solvyx.xyz/work/molt) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://solvyx.xyz/work/molt) / [Repo](https://github.com/solvyxtech/molt) |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Browser agents | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/API.md) / [Repo](https://github.com/yushui2022/Moltskin-Browser) |
 | [Monocle](https://monocle2ai.org) | Agent observability | Yes | Yes | Yes | No | No | No | [Website](https://monocle2ai.org) / [Docs](https://docs.monocle.sh) / [Repo](https://github.com/monocle2ai/monocle) |
+| [Mova UI](https://mova-ui.com) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Website](https://mova-ui.com) / [Docs](https://mova-ui.com/skills) / [Repo](https://github.com/Undertone0809/mova-ui) |
 | [mu](https://github.com/qybaihe/mu) | Coding agents | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/qybaihe/mu/tree/main/docs) / [Repo](https://github.com/qybaihe/mu) |
+| [Muxflow](https://gal064.github.io/muxflow/) | Coding agents | Yes | No | Yes | Yes | No | No | [Website](https://gal064.github.io/muxflow/) / [Docs](https://github.com/gal064/muxflow/blob/main/docs/remote-host.md) / [Repo](https://github.com/gal064/muxflow) |
 | [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/vercel/next-devtools-mcp) |
 | [Nosia](https://nosia.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://nosia.ai) / [Docs](https://nosia.ai/readme/) |
 | [Nosia Installer Stack](https://get.nosia.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://get.nosia.ai) / [Docs](https://nosia.ai/readme/) |
@@ -239,9 +251,11 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [Playwright Code Runner](https://playwright.dev) | MCP servers | Yes | Yes | No | No | No | Yes | [Website](https://playwright.dev) / [Repo](https://github.com/exe-language/playwright-mcp) |
 | [Playwright MCP Server](https://playwright.dev/docs/getting-started-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Docs](https://playwright.dev/docs/getting-started-mcp) / [Repo](https://github.com/microsoft/playwright-mcp) |
 | [Pleng](https://pleng.dev) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Website](https://pleng.dev) / [Docs](https://github.com/mutonby/pleng#readme) / [Repo](https://github.com/mutonby/pleng) |
+| [Plex AI](https://pnet.cloud/projects/plex-ai) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Website](https://pnet.cloud/projects/plex-ai) / [Docs](https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md) / [Repo](https://github.com/pnetcloud/plex-ai) |
 | [PostHog LLM Analytics](https://posthog.com) | Agent observability | No | No | No | No | No | No | [Website](https://posthog.com) / [Docs](https://posthog.com/docs/ai-engineering/llm-analytics) / [Repo](https://github.com/PostHog/posthog) |
 | [Promptfoo](https://www.promptfoo.dev) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.promptfoo.dev) / [Docs](https://www.promptfoo.dev/docs) / [Repo](https://github.com/promptfoo/promptfoo) |
 | [ProPR](https://propr.dev/) | Repo automation tools | Yes | No | Yes | Yes | No | Yes | [Website](https://propr.dev/) / [Docs](https://docs.propr.dev/) / [Repo](https://github.com/integry/propr) |
+| [Prowess](https://prowess.fabwaseem.com) | MCP tooling | Yes | Yes | No | Yes | No | Yes | [Website](https://prowess.fabwaseem.com) / [Docs](https://github.com/fabwaseem/prowess#readme) / [Repo](https://github.com/fabwaseem/prowess) |
 | [Pull Request Labeler (actions/labeler)](https://github.com/marketplace/actions/labeler) | Repo automation tools | Yes | No | No | No | No | No | [Docs](https://github.com/marketplace/actions/labeler) / [Repo](https://github.com/actions/labeler) |
 | [PulseMCP Registry](https://www.pulsemcp.com) | MCP tooling | No | No | No | No | No | Yes | [Website](https://www.pulsemcp.com) / [Docs](https://www.pulsemcp.com/api) |
 | [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/pulumi/agent-skills) |
@@ -294,13 +308,18 @@ This is the complete comparison matrix for all 317 reviewed tools.
 | [Tabby](https://www.tabbyml.com/) | Self-hosted AI dev stacks | Yes | No | Yes | No | Yes | No | [Website](https://www.tabbyml.com/) / [Docs](https://tabby.tabbyml.com/docs/) / [Repo](https://github.com/TabbyML/tabby) |
 | [TabbyAPI](https://github.com/theroyallab/tabbyAPI#readme) | Local LLM developer tools | Yes | No | Yes | No | No | No | [Docs](https://github.com/theroyallab/tabbyAPI#readme) / [Repo](https://github.com/theroyallab/tabbyAPI) |
 | [Tarsier](https://github.com/reworkd/tarsier) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/reworkd/tarsier) |
+| [TestMu Embody](https://www.testmuai.com/embody/) | MCP servers | No | No | No | No | No | Yes | [Website](https://www.testmuai.com/embody/) / [Repo](https://github.com/LambdaTest/embody) |
 | [TestSprite](https://www.testsprite.com) | Test generation agents | No | No | No | Yes | No | Yes | [Website](https://www.testsprite.com) / [Docs](https://docs.testsprite.com) |
 | [TestSprite CLI](https://github.com/TestSprite/testsprite-cli) | Test generation agents | Yes | No | No | Yes | No | No | [Docs](https://github.com/TestSprite/testsprite-cli/blob/main/DOCUMENTATION.md) / [Repo](https://github.com/TestSprite/testsprite-cli) |
 | [Text Generation Inference](https://huggingface.co/docs/text-generation-inference) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Website](https://huggingface.co/docs/text-generation-inference) / [Docs](https://huggingface.co/docs/text-generation-inference/index) / [Repo](https://github.com/huggingface/text-generation-inference) |
 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui#readme) | Local LLM developer tools | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/oobabooga/text-generation-webui#readme) / [Repo](https://github.com/oobabooga/text-generation-webui) |
 | [Tokenade](https://tokenade.net/en) | Terminal agents | No | Yes | No | Yes | No | Yes | [Website](https://tokenade.net/en) / [Docs](https://github.com/pi-infected/tokenade-npm#readme) / [Repo](https://github.com/pi-infected/tokenade-npm) |
+| [traceroot](https://traceroot.ai) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://traceroot.ai) / [Docs](https://traceroot.ai/docs) / [Repo](https://github.com/traceroot-ai/traceroot) |
 | [Tree Ring Memory](https://terminallylazy.github.io/Tree-Ring-Memory/) | Terminal agents | Yes | Yes | No | Yes | No | No | [Website](https://terminallylazy.github.io/Tree-Ring-Memory/) / [Docs](https://terminallylazy.github.io/Tree-Ring-Memory/press-kit.md) / [Repo](https://github.com/TerminallyLazy/Tree-Ring-Memory) |
 | [TruLens](https://www.trulens.org) | Agent observability | Yes | Yes | No | No | No | No | [Website](https://www.trulens.org) / [Docs](https://www.trulens.org/docs) / [Repo](https://github.com/truera/trulens) |
+| [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI devtools security | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/trustabl/agent-reliability-analyzer) |
+| [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/trustabl/agent-reliability-skills) |
+| [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | AI devtools security | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/trustabl/agent-network-access-probe) |
 | [UIZZE](https://uizze.com) | Agent skill packs | No | No | No | No | No | Yes | [Website](https://uizze.com) / [Docs](https://uizze.com/docs) |
 | [Unitxt](https://www.unitxt.ai) | Agent evals | Yes | No | No | Yes | No | No | [Website](https://www.unitxt.ai) / [Docs](https://www.unitxt.ai/en/main/docs/introduction.html) / [Repo](https://github.com/ibm/unitxt) |
 | [Universal Agent Plugins](https://universal-agent-plugins.com/) | Registries and curated lists | Yes | Yes | No | Yes | No | Yes | [Website](https://universal-agent-plugins.com/) / [Docs](https://universal-agent-plugins.com/docs/) / [Repo](https://github.com/777genius/universal-agent-plugins) |
