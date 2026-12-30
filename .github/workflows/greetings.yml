@@ -2,18 +2,63 @@ name: Greetings
 
 on:
   issues:
+    types: [opened]
   pull_request_target:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Open PR number
+        required: true
+        type: string
 
-permissions:
-  issues: write
-  pull-requests: write
+permissions: {}
 
 jobs:
-  greeting:
+  issue-greeting:
+    if: github.event_name == 'issues'
     runs-on: ubuntu-latest
+    permissions:
+      issues: write
     steps:
-      - uses: actions/first-interaction@v1
+      - uses: actions/first-interaction@3c71ce730280171fd1cfb57c00c774f8998586f7 # v1
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           issue-message: "Thanks for opening your first issue in Awesome AI Devtools. This repo is metadata-first, so please include official sources and mark uncertain metadata as `not specified`."
-          pr-message: "Thanks for your first pull request to Awesome AI Devtools. Please make sure tool metadata comes from official sources and that `npm run sort`, `npm run generate`, and `npm test` pass."
+
+  pr-greeting:
+    if: github.event_name == 'pull_request_target' || (github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    concurrency:
+      group: pr-greeting-${{ github.event.pull_request.number || inputs.pr }}
+      cancel-in-progress: false
+    permissions:
+      issues: read
+      pull-requests: write
+    steps:
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr }}
+          PR_MESSAGE: "Thanks for your first pull request to Awesome AI Devtools. Please make sure tool metadata comes from official sources and that `npm run sort`, `npm run generate`, and `npm test` pass."
+        with:
+          script: |
+            const raw = process.env.PR_NUMBER;
+            if (!/^[1-9]\d*$/.test(raw) || !Number.isSafeInteger(Number(raw))) {
+              throw new Error('PR number must be a positive integer');
+            }
+            const { owner, repo } = context.repo;
+            const pull_number = Number(raw);
+            const target = { owner, repo, pull_number };
+            const { data: pr } = await github.rest.pulls.get(target);
+            if (pr.state !== 'open') return;
+
+            const contributions = await github.paginate(github.rest.issues.listForRepo, {
+              owner, repo, creator: pr.user.login, state: 'all', per_page: 100
+            });
+            if (contributions.some(item => item.pull_request && item.number < pull_number)) return;
+
+            const message = process.env.PR_MESSAGE;
+            const reviews = await github.paginate(github.rest.pulls.listReviews, { ...target, per_page: 100 });
+            if (reviews.some(review => review.user?.login === 'github-actions[bot]' && review.body === message)) return;
+            await github.rest.pulls.createReview({ ...target, event: 'COMMENT', body: message });
