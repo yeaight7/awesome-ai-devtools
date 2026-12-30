@@ -6627,6 +6627,32 @@
   last_checked: 2026-05-15
   sources:
     - https://github.com/marcosnils/mcp-kubernetes
+- slug: mcp-lister
+  name: MCP Lister
+  description: Checks which MCP directories already list a server and submits it to the ones that fit. Free check, paid submission.
+  website_url: https://mcpserverlist.io
+  repo_url: https://github.com/sudomichael/mcpserverlist-mcp
+  docs_url: https://mcpserverlist.io/agents
+  categories:
+    - registries
+  tags:
+    - mcp
+    - model-context-protocol
+    - publishing
+    - registry
+  interfaces:
+    - mcp
+    - web
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://github.com/sudomichael/mcpserverlist-mcp
+    - https://mcpserverlist.io
+    - https://mcpserverlist.io/directories
 - slug: mcp-openapi
   name: MCP OpenAPI Bridge
   description: MCP server that generates tools from OpenAPI specs so AI assistants can call arbitrary REST APIs.
