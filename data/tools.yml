@@ -3792,6 +3792,31 @@
   sources:
     - https://e2b.dev
     - https://github.com/cased/e2b-mcp
+- slug: eazyreader
+  name: EazyReader
+  description: Hosted MCP server that lets an agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires.
+  website_url: https://eazyreader.ai
+  repo_url: https://github.com/Chiadok/eazyreader
+  docs_url: https://eazyreader.ai/agents/setup
+  categories:
+    - mcp-servers
+  tags:
+    - cloud
+    - markdown
+    - mcp
+    - model-context-protocol
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: reviewed
+  added: 2026-12-31
+  last_checked: 2026-12-31
+  sources:
+    - https://eazyreader.ai
+    - https://eazyreader.ai/agents/setup
+    - https://eazyreader.ai/mcp
 - slug: ellipsis
   name: Ellipsis
   description: GitHub agent that reviews pull requests, answers repo questions, and can generate changes or release notes.
