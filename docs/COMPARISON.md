@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,6 +171,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [Langtrace](https://langtrace.ai) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://langtrace.ai) / [Docs](https://docs.langtrace.ai) / [Repo](https://github.com/Scale3-Labs/langtrace) |
 | [LangWatch](https://langwatch.ai) | Agent observability | Yes | No | No | No | No | No | [Website](https://langwatch.ai) / [Docs](https://docs.langwatch.ai) / [Repo](https://github.com/langwatch/langwatch) |
 | [LaVague](https://github.com/lavague-ai/LaVague) | Browser agents | Yes | No | No | No | No | No | [Repo](https://github.com/lavague-ai/LaVague) |
+| [LibreSBX](https://github.com/lirazsiri/libresbx) | AI devtools security | Yes | Yes | No | Yes | No | No | [Docs](https://github.com/lirazsiri/libresbx/blob/main/docs/installation.md) / [Repo](https://github.com/lirazsiri/libresbx) |
 | [LiteLLM](https://github.com/BerriAI/litellm/) | Agent observability | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/BerriAI/litellm/README.md) / [Repo](https://github.com/BerriAI/litellm/) |
 | [llama-cpp-python](https://llama-cpp-python.readthedocs.io) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Docs](https://llama-cpp-python.readthedocs.io) / [Repo](https://github.com/abetlen/llama-cpp-python) |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/master/examples) | Local LLM developer tools | Yes | Yes | Yes | Yes | No | No | [Docs](https://github.com/ggml-org/llama.cpp/tree/master/examples) / [Repo](https://github.com/ggml-org/llama.cpp) |
