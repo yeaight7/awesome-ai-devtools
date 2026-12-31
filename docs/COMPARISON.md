@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [ChromaDB](https://www.trychroma.com) | Local LLM developer tools | Yes | Yes | Yes | No | No | No | [Website](https://www.trychroma.com) / [Docs](https://docs.trychroma.com) / [Repo](https://github.com/chroma-core/chroma) |
 | [Chrome DevTools MCP](https://developer.chrome.com/blog/chrome-devtools-mcp) | MCP servers | Yes | Yes | No | No | No | Yes | [Docs](https://developer.chrome.com/blog/chrome-devtools-mcp) / [Repo](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | [Claude Code](https://code.claude.com/docs/en/setup) | Coding agents | No | No | No | Yes | No | Yes | [Docs](https://code.claude.com/docs/en/setup) |
+| [Claude Code Breaking Changes](https://lidnight.app/en/intel/claude-code.html) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Website](https://lidnight.app/en/intel/claude-code.html) / [Docs](https://lidnight.app/en/intel/claude-code.md) / [Repo](https://github.com/whereisdw/claude-code-breaking-changes) |
 | [Claude Skills](https://github.com/alirezarezvani/claude-skills) | Agent skill packs | Yes | Yes | No | Yes | No | No | [Repo](https://github.com/alirezarezvani/claude-skills) |
 | [Clawix AI Platform](https://github.com/ClawixAI/clawix#readme) | Self-hosted AI dev stacks | Yes | No | Yes | Yes | No | No | [Docs](https://github.com/ClawixAI/clawix#readme) / [Repo](https://github.com/ClawixAI/clawix) |
 | [ClickHouse Loom](https://loom.clickhouse.com/docs/) | MCP servers | Yes | No | Yes | Yes | No | Yes | [Website](https://loom.clickhouse.com/docs/) / [Docs](https://loom.clickhouse.com/docs/getting-started/quickstart) / [Repo](https://github.com/ClickHouse/loom) |

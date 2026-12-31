@@ -2336,6 +2336,31 @@
   last_checked: 2026-05-07
   sources:
     - https://code.claude.com/docs/en/setup
+- slug: claude-code-breaking-changes
+  name: Claude Code Breaking Changes
+  description: Claude Code skill and primary-source version tracker that filters official breaking changes, removals, and default shifts from your installed version.
+  website_url: https://lidnight.app/en/intel/claude-code.html
+  repo_url: https://github.com/whereisdw/claude-code-breaking-changes
+  docs_url: https://lidnight.app/en/intel/claude-code.md
+  categories:
+    - agent-skill-packs
+  tags:
+    - agent-skills
+    - changelog
+    - claude
+    - cli
+  interfaces:
+    - cli
+    - skill-pack
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-31
+  last_checked: 2026-12-31
+  sources:
+    - https://github.com/whereisdw/claude-code-breaking-changes
+    - https://lidnight.app/en/intel/claude-code.html
 - slug: claude-skills
   name: Claude Skills
   description: Repository of 232+ Claude Code skills and agent plugins convertible to 12 AI coding tools including Codex, Cursor, and Windsurf.
