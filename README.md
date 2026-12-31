@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>427 tools</code> <code>337 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (33)
+[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (34)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 337 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,6 +400,7 @@ Reusable instruction, workflow, or capability packs for coding agents.
 | [Plex AI](https://pnet.cloud/projects/plex-ai) | Configures specialist coding agents with per-role model profiles and validates task handoffs in Codex, Claude Code and Antigravity. | CLI · Skill Pack · Local | [Website](https://pnet.cloud/projects/plex-ai) / [Docs](https://github.com/pnetcloud/plex-ai/blob/main/docs/README.md) / [Repo](https://github.com/pnetcloud/plex-ai) |
 | [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) | Agent Skills for infrastructure-as-code workflows teaching AI assistants Pulumi migrations, components, and secrets management. | Skill Pack · Template · Local | [Repo](https://github.com/pulumi/agent-skills) |
 | [roomode](https://github.com/upamune/roomode) | CLI tool to create, list, export, and import custom modes for RooCode defined in markdown files. | CLI · Local | [Repo](https://github.com/upamune/roomode) |
+| [Spiral](https://github.com/krautdawg/spiral-self-improvement-loops) | Agent skill that analyses a code repository and ranks the self-improvement loops worth building, or reports that none is. | Skill Pack · Local | [Repo](https://github.com/krautdawg/spiral-self-improvement-loops) |
 | [Superpowers](https://github.com/obra/superpowers) | Core skills library for Claude Code with TDD, debugging, collaboration patterns, and systematic problem-solving techniques. | Skill Pack · Local | [Repo](https://github.com/obra/superpowers) |
 | [Superpowers Lab](https://github.com/obra/superpowers-lab) | Experimental skills for Claude Code including semantic duplicate detection, tmux automation, and on-demand MCP server usage. | Skill Pack · Local | [Repo](https://github.com/obra/superpowers-lab) |
 | [Swarms](https://github.com/am-will/swarms) | Multi-agent orchestration skills for Claude Code and Codex with dependency-aware planning and wave-based parallel execution. | Framework · Skill Pack · Local | [Repo](https://github.com/am-will/swarms) |
@@ -709,6 +710,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-31: [Spiral](https://github.com/krautdawg/spiral-self-improvement-loops)
 - 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
 - 2026-12-27: [Plex AI](https://pnet.cloud/projects/plex-ai)
@@ -716,7 +718,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-23: [Prowess](https://prowess.fabwaseem.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
-- 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
 
 ## Needs review
 
