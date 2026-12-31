@@ -5697,6 +5697,31 @@
     - https://github.com/lavague-ai
     - https://github.com/lavague-ai/LaVague
     - https://sumbits.ai/links/176
+- slug: libresbx
+  name: LibreSBX
+  description: Runs coding agents in local Linux microVMs and fetches their Git commits for review on the host.
+  website_url: https://github.com/lirazsiri/libresbx
+  repo_url: https://github.com/lirazsiri/libresbx
+  docs_url: https://github.com/lirazsiri/libresbx/blob/main/docs/installation.md
+  categories:
+    - ai-devtools-security
+  tags:
+    - agentic-coding
+    - cli
+    - open-source
+    - security
+  interfaces:
+    - cli
+  deployment: local
+  source_model: open-source
+  license: GPL-3.0-or-later
+  curation_status: reviewed
+  added: 2026-12-31
+  last_checked: 2026-12-31
+  sources:
+    - https://github.com/lirazsiri/libresbx
+    - https://github.com/lirazsiri/libresbx/blob/main/docs/git-demo.md
+    - https://github.com/lirazsiri/libresbx/blob/main/pyproject.toml
 - slug: litellm
   name: LiteLLM
   description: LiteLLM OpenTelemetry/Gateway exporter for tracing LLM and agent calls across providers with standardized spans.
