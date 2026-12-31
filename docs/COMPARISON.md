@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -316,6 +316,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [Tokenade](https://tokenade.net/en) | Terminal agents | No | Yes | No | Yes | No | Yes | [Website](https://tokenade.net/en) / [Docs](https://github.com/pi-infected/tokenade-npm#readme) / [Repo](https://github.com/pi-infected/tokenade-npm) |
 | [traceroot](https://traceroot.ai) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://traceroot.ai) / [Docs](https://traceroot.ai/docs) / [Repo](https://github.com/traceroot-ai/traceroot) |
 | [Tree Ring Memory](https://terminallylazy.github.io/Tree-Ring-Memory/) | Terminal agents | Yes | Yes | No | Yes | No | No | [Website](https://terminallylazy.github.io/Tree-Ring-Memory/) / [Docs](https://terminallylazy.github.io/Tree-Ring-Memory/press-kit.md) / [Repo](https://github.com/TerminallyLazy/Tree-Ring-Memory) |
+| [Treecreeper](https://treecreeper.dev) | AI devtools security | Yes | No | No | Yes | No | Yes | [Website](https://treecreeper.dev) / [Repo](https://github.com/treecreeper-dev/check) |
 | [TruLens](https://www.trulens.org) | Agent observability | Yes | Yes | No | No | No | No | [Website](https://www.trulens.org) / [Docs](https://www.trulens.org/docs) / [Repo](https://github.com/truera/trulens) |
 | [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI devtools security | Yes | Yes | No | Yes | No | Yes | [Repo](https://github.com/trustabl/agent-reliability-analyzer) |
 | [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills) | MCP servers | Yes | Yes | No | No | No | Yes | [Repo](https://github.com/trustabl/agent-reliability-skills) |
