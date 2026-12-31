@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>427 tools</code> <code>337 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,11 +74,11 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (33)
+[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (22) · [Agent skill packs](#agent-skill-packs) (33)
 
 ### Operate agents
 
-[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (3)
+[Agent observability](#agent-observability) (49) · [Agent evals](#agent-evals) (25) · [AI devtools security](#ai-devtools-security) (4)
 
 ### Run locally/self-host
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 337 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,6 +365,7 @@ Developer tools for building, testing, debugging, or managing MCP systems.
 | [Smithery CLI](https://smithery.ai) | CLI to search, install, run, publish, and inspect MCP servers and skills across clients. | CLI · Local | [Website](https://smithery.ai) / [Docs](https://smithery.ai/docs/concepts/cli) / [Repo](https://github.com/smithery-ai/cli) |
 | [Smithery MCP Installer Server](https://github.com/smithery-ai/smithery-cli-mcp) | Official MCP server for Smithery CLI that finds, configures, and installs MCP servers for local clients. | MCP · Self-hosted | [Repo](https://github.com/smithery-ai/smithery-cli-mcp) |
 | [Tokenade](https://tokenade.net/en) | Freemium CLI that compacts and deduplicates tool output, file reads, and MCP responses before coding agents send them to the model. | CLI · Local | [Website](https://tokenade.net/en) / [Docs](https://github.com/pi-infected/tokenade-npm#readme) / [Repo](https://github.com/pi-infected/tokenade-npm) |
+| [Treecreeper](https://treecreeper.dev) | Keeps a change history of agent skills, plugins and MCP servers, reviews changes for security problems and reports when one in use has changed. | CLI · MCP · Hybrid | [Website](https://treecreeper.dev) / [Repo](https://github.com/treecreeper-dev/check) |
 | [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static analysis for AI agent and MCP server code that reports reliability and security misconfigurations and applies suggested fixes as targeted edits. | CLI · MCP · Local | [Repo](https://github.com/trustabl/agent-reliability-analyzer) |
 | [WebMCP JavaScript Library](https://webmcp.dev) | JavaScript library and runtime for exposing website functionality as WebMCP tools to MCP-aware agents. | Library | [Website](https://webmcp.dev) / [Docs](https://docs.mcp-b.ai/explanation/webmcp-vs-mcp) / [Repo](https://github.com/webmachinelearning/webmcp) |
 
@@ -415,6 +416,7 @@ Security tools and guidance for AI-assisted software development systems.
 | Tool | Good for | Experience | Links |
 | --- | --- | --- | --- |
 | [OpenAIDR](https://github.com/opensecurainc/openaidr) | Inventories AI coding agents and MCP servers, enforces policies at supported hooks, and tracks usage and estimated cost; model-backed checks use a hosted service. | Desktop · Web · Hybrid | [Docs](https://github.com/opensecurainc/openaidr/blob/main/docs/guide.md) / [Repo](https://github.com/opensecurainc/openaidr) |
+| [Treecreeper](https://treecreeper.dev) | Keeps a change history of agent skills, plugins and MCP servers, reviews changes for security problems and reports when one in use has changed. | CLI · MCP · Hybrid | [Website](https://treecreeper.dev) / [Repo](https://github.com/treecreeper-dev/check) |
 | [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static analysis for AI agent and MCP server code that reports reliability and security misconfigurations and applies suggested fixes as targeted edits. | CLI · MCP · Local | [Repo](https://github.com/trustabl/agent-reliability-analyzer) |
 | [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated sandbox, records the network destinations it reaches, and generates a least-privilege network policy draft from that evidence. | CLI · MCP · Local | [Repo](https://github.com/trustabl/agent-network-access-probe) |
 
@@ -709,6 +711,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-30: [Treecreeper](https://treecreeper.dev)
 - 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
 - 2026-12-27: [Plex AI](https://pnet.cloud/projects/plex-ai)
@@ -716,7 +719,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-23: [Prowess](https://prowess.fabwaseem.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
-- 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
 
 ## Needs review
 
@@ -762,7 +764,7 @@ Use official sources, keep descriptions factual, and leave uncertain metadata as
 ## Roadmap
 
 - Review and promote 90 queued draft entries, prioritising thin shelves.
-- Expand thin reviewed shelves: Data and ML coding assistants (1 reviewed), AI devtools security (3 reviewed), Registries and curated lists (5 reviewed).
+- Expand thin reviewed shelves: Data and ML coding assistants (1 reviewed), AI devtools security (4 reviewed), Registries and curated lists (5 reviewed).
 - Populate empty shelves when quality entries are found: Prompt and workflow libraries, DevOps and SRE agents.
 - Act on the weekly maintenance reports: fix confirmed-broken links and re-verify stale entries.
 - Improve generated filter views and category-level comparisons.
