@@ -8,7 +8,7 @@
 
 <p align="center">Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stacks.</p>
 
-<p align="center"><code>426 tools</code> <code>336 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
+<p align="center"><code>427 tools</code> <code>337 reviewed</code> <code>90 draft</code> <code>19 active reviewed shelves</code></p>
 
 ## Why this exists
 
@@ -74,7 +74,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ### Extend agents
 
-[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (33)
+[MCP servers](#mcp-servers) (36) · [MCP clients](#mcp-clients) (8) · [MCP tooling](#mcp-tooling) (21) · [Agent skill packs](#agent-skill-packs) (34)
 
 ### Operate agents
 
@@ -90,7 +90,7 @@ No rankings. No launch hype. Just a clean storefront for discovering tools worth
 
 ## Comparison Matrix
 
-_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 336 reviewed tools._
+_Showing a curated top 50 tools. See [docs/COMPARISON.md](docs/COMPARISON.md) for the full matrix of all 337 reviewed tools._
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,6 +384,7 @@ Reusable instruction, workflow, or capability packs for coding agents.
 | [Astronomer Agents](https://github.com/astronomer/agents) | AI agent tooling for data engineering workflows with Airflow MCP server and skills for DAG development, lineage, and dbt integration. | MCP · Local | [Repo](https://github.com/astronomer/agents) |
 | [Azure DevOps Skills](https://github.com/microsoft/azure-devops-skills) | Example skills for GitHub Copilot integrating with Azure DevOps via MCP server for work items, iterations, and builds. | MCP · Local | [Repo](https://github.com/microsoft/azure-devops-skills) |
 | [CC DevOps Skills](https://github.com/akin-ozer/cc-devops-skills) | Practical agent skill pack with 31 skills for DevOps work in Claude Code and Codex including generators, validators, and debuggers. | CLI · Local | [Repo](https://github.com/akin-ozer/cc-devops-skills) |
+| [Claude Code Breaking Changes](https://lidnight.app/en/intel/claude-code.html) | Claude Code skill and primary-source version tracker that filters official breaking changes, removals, and default shifts from your installed version. | CLI · Skill Pack · Local | [Website](https://lidnight.app/en/intel/claude-code.html) / [Docs](https://lidnight.app/en/intel/claude-code.md) / [Repo](https://github.com/whereisdw/claude-code-breaking-changes) |
 | [Claude Skills](https://github.com/alirezarezvani/claude-skills) | Repository of 232+ Claude Code skills and agent plugins convertible to 12 AI coding tools including Codex, Cursor, and Windsurf. | CLI · Local | [Repo](https://github.com/alirezarezvani/claude-skills) |
 | [Context Guru](https://rossoctl.github.io/context-guru/) | Local proxy and Claude Code/Codex plugin that trims redundant tool output and keeps prompt caches warm to cut agent token costs. | CLI · Skill Pack · Local | [Docs](https://rossoctl.github.io/context-guru/) / [Repo](https://github.com/rossoctl/context-guru) |
 | [Cursor Rules](https://github.com/survivorforge/cursor-rules) | Curated collection of .cursorrules files for Cursor IDE covering React, Next.js, Python, Node.js, and more frameworks. | Template · Local | [Repo](https://github.com/survivorforge/cursor-rules) |
@@ -709,6 +710,7 @@ Directories, curated lists, and registries of AI developer tools and resources.
 
 ## New Arrivals
 
+- 2026-12-31: [Claude Code Breaking Changes](https://lidnight.app/en/intel/claude-code.html)
 - 2026-12-28: [MiniPerf](https://miniperf.io/)
 - 2026-12-27: [Kaeso](https://kaeso.app)
 - 2026-12-27: [Plex AI](https://pnet.cloud/projects/plex-ai)
@@ -716,7 +718,6 @@ Directories, curated lists, and registries of AI developer tools and resources.
 - 2026-12-23: [Prowess](https://prowess.fabwaseem.com)
 - 2026-12-22: [ai-panel](https://ai.dtok.io)
 - 2026-12-22: [Trustabl Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)
-- 2026-12-22: [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills)
 
 ## Needs review
 
