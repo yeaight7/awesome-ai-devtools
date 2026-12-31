@@ -10186,6 +10186,28 @@
     - https://github.com/oll4com/spaceapp
     - https://spaceapp.dev/
     - https://spaceapp.dev/docs/
+- slug: spiral
+  name: Spiral
+  description: Agent skill that analyses a code repository and ranks the self-improvement loops worth building, or reports that none is.
+  website_url: https://github.com/krautdawg/spiral-self-improvement-loops
+  repo_url: https://github.com/krautdawg/spiral-self-improvement-loops
+  categories:
+    - agent-skill-packs
+  tags:
+    - agent-skills
+    - evals
+    - open-source
+    - repo-analysis
+  interfaces:
+    - skill-pack
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2026-12-31
+  last_checked: 2026-12-31
+  sources:
+    - https://github.com/krautdawg/spiral-self-improvement-loops
 - slug: stack-attack
   name: stack-attack
   description: CLI tool that helps developers create, manipulate, and land stacks of pull requests instead of single large PRs.
