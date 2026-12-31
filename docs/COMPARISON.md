@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -114,6 +114,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [dotskills](https://github.com/vincentkoc/dotskills) | Agent skill packs | Yes | Yes | No | No | No | No | [Repo](https://github.com/vincentkoc/dotskills) |
 | [Dunetrace](https://dunetrace.dev) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://dunetrace.dev) / [Docs](https://github.com/dunetrace/dunetrace#readme) / [Repo](https://github.com/dunetrace/dunetrace) |
 | [e2b-mcp](https://e2b.dev) | MCP servers | Yes | No | No | Yes | No | Yes | [Website](https://e2b.dev) / [Repo](https://github.com/cased/e2b-mcp) |
+| [EazyReader](https://eazyreader.ai) | MCP servers | No | No | No | No | No | Yes | [Website](https://eazyreader.ai) / [Docs](https://eazyreader.ai/agents/setup) / [Repo](https://github.com/Chiadok/eazyreader) |
 | [Ellipsis](https://www.ellipsis.dev/) | Coding agents | No | No | No | No | No | No | [Website](https://www.ellipsis.dev/) / [Docs](https://docs.ellipsis.dev/introduction) |
 | [Everything Claude Code](https://github.com/affaan-m/everything-claude-code) | Agent skill packs | Yes | Yes | No | Yes | No | Yes | [Docs](https://github.com/affaan-m/everything-claude-code#readme) / [Repo](https://github.com/affaan-m/everything-claude-code) |
 | [Evidently AI](https://www.evidentlyai.com) | Agent observability | Yes | No | Yes | No | No | No | [Website](https://www.evidentlyai.com) / [Docs](https://docs.evidentlyai.com) / [Repo](https://github.com/evidentlyai/evidently) |
