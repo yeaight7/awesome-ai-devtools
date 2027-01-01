@@ -11847,3 +11847,31 @@
   sources:
     - https://zenity.io
     - https://zenity.io/platform/ai-observability
+
+- slug: loop-city
+  name: Loop City
+  description: Self-hosted status view that draws running AI agents as a live city, showing which are working, stopped or waiting on a person.
+  website_url: https://loopcity.ai
+  repo_url: https://github.com/dcblack87/LoopCity
+  docs_url: https://github.com/dcblack87/LoopCity/tree/main/docs
+  categories:
+    - agent-observability
+  tags:
+    - agents
+    - monitoring
+    - observability
+    - open-source
+    - opentelemetry
+  interfaces:
+    - web
+    - api
+  deployment: self-hosted
+  source_model: open-source
+  license: AGPL-3.0
+  added: 2027-01-02
+  last_checked: 2027-01-02
+  sources:
+    - https://loopcity.ai
+    - https://github.com/dcblack87/LoopCity
+    - https://github.com/dcblack87/LoopCity/blob/main/LICENSE
+    - https://github.com/dcblack87/LoopCity/blob/main/docs/opentelemetry.md
