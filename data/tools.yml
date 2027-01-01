@@ -11847,3 +11847,27 @@
   sources:
     - https://zenity.io
     - https://zenity.io/platform/ai-observability
+- slug: zipline
+  name: Zipline
+  description: Hosted MCP server that lets agents list GitHub Actions runs, read job logs, re-run jobs, and check run costs on Zipline's hosted runners.
+  website_url: https://zipline.fast
+  docs_url: https://zipline.fast/docs/mcp
+  categories:
+    - mcp-servers
+  tags:
+    - ci
+    - devops
+    - github
+    - mcp
+  interfaces:
+    - mcp
+  deployment: hosted
+  source_model: proprietary
+  license: not specified
+  curation_status: draft
+  review_notes: Submitted by the Zipline team with first-party sources; awaiting catalog review.
+  added: 2026-12-30
+  last_checked: 2026-12-30
+  sources:
+    - https://zipline.fast
+    - https://zipline.fast/docs/mcp
