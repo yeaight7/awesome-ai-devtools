@@ -2,7 +2,7 @@
 
 # Full Comparison Matrix
 
-This is the complete comparison matrix for all 336 reviewed tools.
+This is the complete comparison matrix for all 337 reviewed tools.
 
 | Tool | Main shelf | OSS | Local | Self-hosted | CLI | IDE | MCP | Links |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ This is the complete comparison matrix for all 336 reviewed tools.
 | [ai-panel](https://ai.dtok.io) | Self-hosted AI dev stacks | Yes | No | Yes | No | No | No | [Website](https://ai.dtok.io) / [Docs](https://docs.ai.dtok.io) / [Repo](https://github.com/ai-dashboad/ai-panel) |
 | [Aider](https://aider.chat/) | Coding agents | Yes | Yes | No | Yes | No | No | [Website](https://aider.chat/) / [Docs](https://aider.chat/docs/) / [Repo](https://github.com/Aider-AI/aider) |
 | [AIGNE DocSmith](https://www.aigne.io) | Documentation agents | Yes | No | No | Yes | No | No | [Website](https://www.aigne.io) / [Repo](https://github.com/AIGNE-io/aigne-doc-smith) |
+| [AkiTTY MCP approval bridge](https://akitty.automatosx.com/) | MCP servers | Yes | Yes | No | Yes | No | Yes | [Website](https://akitty.automatosx.com/) / [Docs](https://github.com/defai-digital/akitty/blob/main/docs/MCP.md) / [Repo](https://github.com/defai-digital/akitty) |
 | [Alook](https://alook.ai) | Self-hosted AI dev stacks | Yes | Yes | Yes | Yes | No | No | [Website](https://alook.ai) / [Docs](https://github.com/alookai/alook#readme) / [Repo](https://github.com/alookai/alook) |
 | [Alter Ego](https://cloudalterego.cafeboon.com) | MCP servers | No | No | No | No | No | Yes | [Website](https://cloudalterego.cafeboon.com) / [Docs](https://cloudalterego.cafeboon.com/docs.html) |
 | [Althar](https://althar.ai/) | Coding agents | Yes | Yes | No | No | No | No | [Website](https://althar.ai/) / [Repo](https://github.com/AltharIDE/althar) |

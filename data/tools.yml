@@ -789,6 +789,31 @@
     - https://github.com/AIGNE-io/aigne-doc-smith
     - https://shyft.ai/skills/aigne-doc-smith
     - https://www.aigne.io
+- slug: akitty
+  name: AkiTTY MCP approval bridge
+  description: Local MCP server that lets a coding agent request a shell command for approval in an AkiTTY pane and check its status without reading terminal output.
+  website_url: https://akitty.automatosx.com/
+  repo_url: https://github.com/defai-digital/akitty
+  docs_url: https://github.com/defai-digital/akitty/blob/main/docs/MCP.md
+  categories:
+    - mcp-servers
+  tags:
+    - local-first
+    - mcp
+    - terminal
+  interfaces:
+    - desktop
+    - mcp
+  deployment: local
+  source_model: open-source
+  license: MIT
+  curation_status: reviewed
+  added: 2027-01-02
+  last_checked: 2027-01-02
+  sources:
+    - https://github.com/defai-digital/akitty
+    - https://github.com/defai-digital/akitty/blob/main/docs/MCP.md
+    - https://github.com/defai-digital/akitty/blob/main/LICENSE
 - slug: alook
   name: Alook
   description: Open-source collaboration workspace where people and local coding agents such as Claude Code, Codex, Cursor, and OpenCode share rooms and channels.
