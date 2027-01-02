@@ -11847,3 +11847,32 @@
   sources:
     - https://zenity.io
     - https://zenity.io/platform/ai-observability
+
+- slug: superblood
+  name: superblood
+  description: Pre-alpha coding-agent harness in Blood with quota-aware 429 fallback, Telegram supervision, scope-lock, and secret redaction.
+  website_url: https://yanstd.dev/superblood/
+  repo_url: https://github.com/yanstd888/superblood
+  categories:
+    - coding-agents
+    - terminal-agents
+  primary_category: coding-agents
+  tags:
+    - agentic-coding
+    - cli
+    - open-source
+    - safety
+    - self-hosted
+    - terminal-agent
+  interfaces:
+    - cli
+  deployment: self-hosted
+  source_model: open-source
+  license: MIT
+  curation_status: draft
+  review_notes: "Draft: maintainer-disclosed submission (Yan, maintainer of superblood); pre-alpha, not yet safe for real API keys, not official Anomaly."
+  added: 2027-01-02
+  last_checked: 2027-01-02
+  sources:
+    - https://github.com/yanstd888/superblood
+    - https://yanstd.dev/superblood/
